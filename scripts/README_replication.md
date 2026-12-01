@@ -49,6 +49,71 @@ operationalisations. Output: `Hemp_summary_both_definitions.csv`.
 critical slowing down tests (Test 1, Test 2, Test 3), placebo permutations,
 and pre-collapse trend analysis. Output: `early_warning_results.csv`.
 
+**`hl_ratio_of_sums.R`** (and the identical **`hl_ratio_of_sums.py`** for
+readers without R) — reproduces the headline figure ℋ = 1.724 shown on
+fieldshift.org: the sum of all annual increases of `v2x_libdem` divided by
+the sum of all annual decreases, 1789–2024. Output: `HL_ratio_of_sums.csv`.
+See the next section for why this number differs from the ones above.
+
+## Which number is ℋ = 1.724? Three estimators of one question
+
+All three ask the same question – *is democratic recovery larger than the
+erosion before it?* – but they measure it in different ways, so they give
+different numbers. None of them is wrong; they answer slightly different
+versions of the question.
+
+| Estimator | What is divided by what | Script | Result |
+|---|---|---|---|
+| **D4, ratio of sums** (most likely source of the headline 1.724, see note) | all annual increases ÷ all annual decreases, every country and year 1789–2024 | `hl_ratio_of_sums.R` / `.py` | 109.38 / 63.46 = **1.724** (published) |
+| **D3, paired episodes** | mean size of a recovery episode ÷ mean size of the erosion episode just before it | `hemp_calculation_v3.R` | **1.55–1.96** depending on episode definition (table above) |
+| **Same as D4, Freedom House data** | as D4, on Freedom House instead of V-Dem | (dashboard, FIW comparison) | **0.97** – no asymmetry |
+
+**Note on the source of 1.724.** The two source documents describe the
+same pair of numbers differently: K1 as a ratio of mean episode sizes (D3),
+K2 as 109.38 / 63.46, a ratio of sums of annual changes (D4). Proposition
+S1 in `hl_calc.html` shows that one pair of numbers cannot be both unless
+the number of recovery and erosion episodes is equal. `hl_ratio_of_sums`
+tests the K2 reading. If it reproduces 109.38 / 63.46, the headline figure
+is D4; if not, the source of 1.724 remains unresolved and is reported as
+such.
+
+### Definition, proposition and proof
+
+**Definition (D4).** For country *c* with an unbroken series of years
+*t₀, …, t₁*, let Δ(c,t) = D(c,t) − D(c,t−1). Then
+ℋ₂ = Σ Δ⁺ / Σ |Δ⁻|, where Δ⁺ are the positive and Δ⁻ the negative changes,
+pooled over all countries and years.
+
+**Proposition.** Σ Δ⁺ − Σ |Δ⁻| = Σ_c [D(c,t₁) − D(c,t₀)], so
+ℋ₂ = 1 + N / Σ |Δ⁻|, where N is the net change summed over countries.
+
+**Proof.** For each country the annual changes telescope:
+Σ_t Δ(c,t) = D(c,t₁) − D(c,t₀). Every Δ is either positive, negative or
+zero, so Σ_t Δ(c,t) = Σ Δ⁺(c) − Σ |Δ⁻(c)|. Summing over countries gives the
+first identity; dividing by Σ |Δ⁻| gives the second. ∎
+
+### What this means in plain words
+
+- ℋ₂ = 1.724 says that, added up over two centuries and about 200 countries,
+  democracy rose by 109 index points and fell by 63. Because the world as a
+  whole became more democratic over 1789–2024, the rises must outweigh the
+  falls. **D4 therefore measures the long-run upward trend at least as much
+  as an asymmetry between falling and recovering.**
+- D3 is closer to the question "after a country falls, does it climb back
+  further than it fell?", because it compares each erosion with the recovery
+  that follows. With V-Dem it gives 1.55–1.96, all above 1, which is the
+  stronger evidence for the asymmetry.
+- With Freedom House data the asymmetry disappears (0.97). The result
+  depends on how democracy is measured, and that is an open question.
+- The scripts print a check of the identity above, so anyone can see it
+  hold in the data.
+
+**Status of the reproduction.** The Python version has been tested on
+synthetic data (the identity check holds). Neither version has yet been run
+on V-Dem v16 by anyone other than the author; if your run does not give
+109.38 / 63.46 = 1.7236, please report the difference (V-Dem version, year
+range or handling of gaps in a country's series) via REPLICATION_CALL.md.
+
 ## Reproducing the analysis
 
 ### Prerequisites
@@ -64,6 +129,7 @@ and pre-collapse trend analysis. Output: `early_warning_results.csv`.
 1. Place `V-Dem-CY-Full+Others-v16.csv` in the working directory.
 2. Run `hemp_calculation_v3.R` to produce `Hemp_summary_both_definitions.csv`.
 3. Run `Demshift_analysis.R` to produce `early_warning_results.csv`.
+4. Run `hl_ratio_of_sums.R` (or `python hl_ratio_of_sums.py`) to reproduce ℋ = 1.724.
 
 Each script is self-contained and reads V-Dem v16 directly.
 
