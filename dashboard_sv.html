@@ -1899,7 +1899,7 @@ function fs34Line(e){var sv=(document.documentElement.lang||'').slice(0,2)==='sv
         <div class="ben-sub">Hedlund-Leijon-principen förklarar demokratisk förändring genom en mätbar asymmetri: demokratisk återhämtning är svårare och tar längre tid än demokratisk nedgång. Den här fliken ger snabba begreppsförklaringar, verktyg för landrapporter och direkt navigering för forskning och allmän förståelse.</div>
       </div>
       <div class="ben-const-card">
-        <div class="ben-const"><small>Kärnkonstanter</small>ℋ = 1.724<br>κ = ℋ/8 = 0.216</div>
+        <div class="ben-const"><small>Kärnkonstanter</small>ℋ = 1,724 (V-Dem)<br>κ = ℋ/8 = 0.216</div>
       </div>
     </div>
 
@@ -1976,7 +1976,7 @@ function fs34Line(e){var sv=(document.documentElement.lang||'').slice(0,2)==='sv
         </div>
 
         <div class="ben-footer">
-          FieldShift.org | Hedlund-Leijon-principen | ℋ = 1.724 | κ = 0.216<br>
+          FieldShift.org | Hedlund-Leijon-principen | ℋ = 1,724 (V-Dem; Freedom House 0,970) | κ = 0,216<br>
           Öppen vetenskap: data från V-Dem, Freedom House och Polity V | Kod och data tillgängliga för replikering
         </div>
       </div>
@@ -3130,7 +3130,7 @@ function fs34Line(e){var sv=(document.documentElement.lang||'').slice(0,2)==='sv
     <div style="background:var(--paper);padding:24px;border-left:1px solid var(--rule)">
       <div style="font-family:var(--mono);font-size:10px;text-transform:uppercase;letter-spacing:.12em;color:var(--gold);margin-bottom:8px">Definition D3 · Antagande A1</div>
       <div style="font-family:var(--serif);font-size:16px;font-weight:700;margin-bottom:10px;color:var(--ink)">ℋ: HL-kvoten</div>
-      <div style="font-size:13px;color:var(--ink-soft);line-height:1.75">ℋ = genomsnittlig återhämtningsstorlek ÷ genomsnittlig erosionsstorlek. Det är en enda empiriskt skattad konstant: ℋ̂ = 1,724 (95 %: 1,53–1,96). Den räknas inte fram per land, och den är en kvot mellan storlekar, inte tider. <a href="#hlCalcBlock" data-hlref="D3" style="font-family:var(--mono);font-size:11px;color:var(--info)">D3</a> <a href="#hlCalcBlock" data-hlref="A1" style="font-family:var(--mono);font-size:11px;color:var(--info)">A1</a> <a href="#hlCalcBlock" data-hlref="S6" style="font-family:var(--mono);font-size:11px;color:var(--info)">S6</a></div>
+      <div style="font-size:13px;color:var(--ink-soft);line-height:1.75">ℋ = genomsnittlig återhämtningsstorlek ÷ genomsnittlig erosionsstorlek. Det är en enda empiriskt skattad konstant: ℋ̂ = 1,724 (95 %: 1,53–1,96). Den räknas inte fram per land, och den är en kvot mellan storlekar, inte tider. <strong>Förbehåll:</strong> skattningen kommer från V-Dems index för liberal demokrati, 1789–2024. Med Freedom House-data blir samma kvot 0,970, alltså ingen asymmetri, och replikeringspaketet, som använder fasta episoddefinitioner, ger 1,55–1,96 beroende på definition. ℋ beror därför på vilket mått som används och har inte validerats utanför urvalet. <a href="#hlCalcBlock" data-hlref="D3" style="font-family:var(--mono);font-size:11px;color:var(--info)">D3</a> <a href="#hlCalcBlock" data-hlref="A1" style="font-family:var(--mono);font-size:11px;color:var(--info)">A1</a> <a href="#hlCalcBlock" data-hlref="S6" style="font-family:var(--mono);font-size:11px;color:var(--info)">S6</a></div>
     </div>
     <div style="background:var(--ink);padding:24px;border-left:1px solid var(--rule)">
       <div style="font-family:var(--mono);font-size:10px;text-transform:uppercase;letter-spacing:.12em;color:var(--gold);margin-bottom:8px">D5 · S3 · S4</div>
@@ -7476,7 +7476,7 @@ function researchTab(tab) {
 }
 
 var BENEFIT_CONCEPTS = {
-  hconstant:{title:'ℋ = 1.724',text:'Hedlund-Leijon-konstanten. För varje steg demokratin faller krävs 1.724 steg för att återhämta sig. Validerad på 200 år av V-Dem-data (1789–2024, 200 länder, 25,709 observationer).'},
+  hconstant:{title:'ℋ = 1,724',text:'Hedlund-Leijon-kvoten. På V-Dems index för liberal demokrati (1789–2024, 200 länder, 25 709 observationer) är återhämtningar i genomsnitt ungefär 1,72 gånger så stora som erosionen före dem. Förbehåll: med Freedom House-data blir kvoten 0,970 (ingen asymmetri), och replikeringspaketet ger 1,55–1,96 beroende på episoddefinition. Beror på måttet; inte validerad utanför urvalet.'},
   kappa:{title:'κ = 0,2155',text:'Den kritiska tröskeln κ = ℋ/8 = 0,2155 på demokratinivån: D ≤ κ (D5, S3). Om CDRS ≈ 1 − D motsvarar den CDRS ≥ 0,7845. Att länder accelererar mot autokrati under κ är en hypotes som inte har visats.'},
   asymmetry:{title:'Asymmetri',text:'Två olika kvoter. Kärnan i Hedlund-Leijon-principen är ℋ = 1,724: genomsnittlig återhämtningsstorlek delat med genomsnittlig erosionsstorlek (D3). Därutöver varar erosionsepisoder i genomsnitt 4,7 år och återhämtningsepisoder 8,3 år i V-Dems data om regimförändringsepisoder (ERT; Lührmann och Lindberg 2019) (en tidskvot på ungefär 1,77). Tidskvoten är inte ℋ.'},
   earlywarning:{title:'Tidig varning',text:'FieldShift-systemet identifierar länder i riskzonen 3–5 år före en demokratisk kollaps. Varningsgräns på CDRS-skalan: 0,26; ledtidsgräns c_L = 0,21 (kalibrerade på regimövergångar 1996–2009, AUC 0,82; prövade på 2024–2025: AUC 0,80, 7 av 7 övergångar fångade). Ingen av dem är κ (A6, S18). κ = ℋ/8 = 0,2155 hör till demokratinivån och motsvarar CDRS ≈ 0,78 (S3). Tidigare dataserie (JoD-manuset): test utanför urvalet (träning 2010–2018, test 2019–2023): 13 av 15 länders utfall rätt (86,7 %; precision 1,00, recall 0,75, F1 0,857; AUC 0,96). Studien omfattar 17 bekräftade kollapsepisoder 2010–2023 (JoD-manuset v8, tabell 1 och slutnot 4). Testmängden är liten (n = 15).'},

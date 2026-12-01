@@ -1877,7 +1877,7 @@ function fs34Line(e){var sv=(document.documentElement.lang||'').slice(0,2)==='sv
         <div class="ben-sub">The Hedlund-Leijon Principle explains democratic change through a measurable asymmetry: democratic recovery is harder and takes longer than democratic decline. This tab provides quick concept explanations, country reporting tools, and direct navigation for research and public understanding.</div>
       </div>
       <div class="ben-const-card">
-        <div class="ben-const"><small>Core constants</small>ℋ = 1.724<br>κ = ℋ/8 = 0.216</div>
+        <div class="ben-const"><small>Core constants</small>ℋ = 1.724 (V-Dem)<br>κ = ℋ/8 = 0.216</div>
       </div>
     </div>
 
@@ -1954,7 +1954,7 @@ function fs34Line(e){var sv=(document.documentElement.lang||'').slice(0,2)==='sv
         </div>
 
         <div class="ben-footer">
-          FieldShift.org | The Hedlund-Leijon Principle | ℋ = 1.724 | κ = 0.216<br>
+          FieldShift.org | The Hedlund-Leijon Principle | ℋ = 1.724 (V-Dem; Freedom House 0.970) | κ = 0.216<br>
           Open science: Data from V-Dem, Freedom House, and Polity V | Code and data available for replication
         </div>
       </div>
@@ -3127,7 +3127,7 @@ function fs34Line(e){var sv=(document.documentElement.lang||'').slice(0,2)==='sv
     <div style="background:var(--paper);padding:24px;border-left:1px solid var(--rule)">
       <div style="font-family:var(--mono);font-size:10px;text-transform:uppercase;letter-spacing:.12em;color:var(--gold);margin-bottom:8px">Definition D3 · Assumption A1</div>
       <div style="font-family:var(--serif);font-size:16px;font-weight:700;margin-bottom:10px;color:var(--ink)">ℋ: the HL ratio</div>
-      <div style="font-size:13px;color:var(--ink-soft);line-height:1.75">ℋ = mean recovery magnitude ÷ mean erosion magnitude. It is one empirically estimated constant: ℋ̂ = 1.724 (95%: 1.53–1.96). It is not computed per country, and it is a ratio of magnitudes, not of time. <a href="#hlCalcBlock" data-hlref="D3" style="font-family:var(--mono);font-size:11px;color:var(--info)">D3</a> <a href="#hlCalcBlock" data-hlref="A1" style="font-family:var(--mono);font-size:11px;color:var(--info)">A1</a> <a href="#hlCalcBlock" data-hlref="S6" style="font-family:var(--mono);font-size:11px;color:var(--info)">S6</a></div>
+      <div style="font-size:13px;color:var(--ink-soft);line-height:1.75">ℋ = mean recovery magnitude ÷ mean erosion magnitude. It is one empirically estimated constant: ℋ̂ = 1.724 (95%: 1.53–1.96). It is not computed per country, and it is a ratio of magnitudes, not of time. <strong>Caveat:</strong> the estimate comes from V-Dem’s liberal democracy index, 1789–2024. With Freedom House data the same ratio is 0.970, which means no asymmetry, and the replication package, which uses fixed episode definitions, gives 1.55–1.96 depending on the definition. ℋ is therefore measure-dependent and has not been validated out of sample. <a href="#hlCalcBlock" data-hlref="D3" style="font-family:var(--mono);font-size:11px;color:var(--info)">D3</a> <a href="#hlCalcBlock" data-hlref="A1" style="font-family:var(--mono);font-size:11px;color:var(--info)">A1</a> <a href="#hlCalcBlock" data-hlref="S6" style="font-family:var(--mono);font-size:11px;color:var(--info)">S6</a></div>
     </div>
     <div style="background:var(--ink);padding:24px;border-left:1px solid var(--rule)">
       <div style="font-family:var(--mono);font-size:10px;text-transform:uppercase;letter-spacing:.12em;color:var(--gold);margin-bottom:8px">D5 · S3 · S4</div>
@@ -7473,7 +7473,7 @@ function researchTab(tab) {
 }
 
 var BENEFIT_CONCEPTS = {
-  hconstant:{title:'ℋ = 1.724',text:'The Hedlund-Leijon constant. For every step that democracy falls, it takes 1.724 steps to recover. Validated on 200 years of V-Dem data (1789–2024, 200 countries, 25,709 observations).'},
+  hconstant:{title:'ℋ = 1.724',text:'The Hedlund-Leijon ratio. On V-Dem’s liberal democracy index (1789–2024, 200 countries, 25,709 observations), recoveries are on average about 1.72 times as large as the erosions before them. Caveat: with Freedom House data the ratio is 0.970 (no asymmetry), and the replication package gives 1.55–1.96 depending on episode definition. Measure-dependent; not validated out of sample.'},
   kappa:{title:'κ = 0.2155',text:'The critical threshold κ = ℋ/8 = 0.2155 on the democracy level: D ≤ κ (D5, S3). If CDRS ≈ 1 − D, it corresponds to CDRS ≥ 0.7845. That countries accelerate toward autocracy below κ is a hypothesis that has not been shown.'},
   asymmetry:{title:'Asymmetry',text:'Two different ratios. The core of the Hedlund-Leijon Principle is ℋ = 1.724: mean recovery magnitude divided by mean erosion magnitude (D3). Separately, in V-Dem’s Episodes of Regime Transformation (ERT) data (Lührmann and Lindberg 2019) erosion episodes last 4.7 years and recovery episodes 8.3 years on average (a time ratio of about 1.77). The time ratio is not ℋ.'},
   earlywarning:{title:'Early Warning',text:'The FieldShift system identifies countries at risk 3–5 years before democratic collapse. Warning threshold on the CDRS scale: 0.26; lead-time threshold c_L = 0.21 (calibrated on regime transitions 1996–2009, AUC 0.82; tested on 2024–2025: AUC 0.80, 7 of 7 transitions caught). Neither is κ (A6, S18). κ = ℋ/8 = 0.2155 belongs to the democracy level and corresponds to CDRS ≈ 0.78 (S3). Earlier data series (JoD manuscript): out-of-sample test (trained 2010–2018, tested 2019–2023): 13 of 15 country outcomes correct (86.7%; precision 1.00, recall 0.75, F1 0.857; AUC 0.96). The study covers 17 confirmed collapse episodes 2010–2023 (JoD manuscript v8, Table 1 and endnote 4). The test set is small (n = 15).'},
