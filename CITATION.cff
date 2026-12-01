@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this software or data, please cite it as below."
+title: "FieldShift Early Warning System for Democratic Erosion"
+type: software
+authors:
+  - family-names: "Hedlund Leijon"
+    given-names: "Thomas"
+    affiliation: "FieldShift.org"
+repository-code: "https://github.com/ThomasHedlundLeijon/fieldshift-democratic-stress-threshold"
+url: "https://fieldshift.org"
+abstract: >-
+  Open code, data and locked forecasts for the FieldShift research programme:
+  the Composite Democratic Risk Score (CDRS) early warning, the
+  recovery–erosion asymmetry ℋ, VoteShift election forecasts and the
+  FEWS-PF prototype. Every result carries a status label, and negative
+  results are published alongside positive ones.
+keywords:
+  - democratic erosion
+  - early warning
+  - forecasting
+  - preregistration
+  - V-Dem
+  - open science

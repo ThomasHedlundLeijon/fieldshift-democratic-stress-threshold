@@ -1,0 +1,13 @@
+{
+  "title": "FieldShift Early Warning System for Democratic Erosion",
+  "upload_type": "software",
+  "creators": [
+    {"name": "Hedlund Leijon, Thomas", "affiliation": "FieldShift.org"}
+  ],
+  "description": "Open code, data and locked forecasts for the FieldShift research programme: the Composite Democratic Risk Score (CDRS) early warning, the recovery–erosion asymmetry ℋ, VoteShift election forecasts and the FEWS-PF prototype. Every result carries a status label, and negative results are published alongside positive ones. Website: https://fieldshift.org",
+  "keywords": ["democratic erosion", "early warning", "forecasting", "preregistration", "V-Dem", "open science"],
+  "related_identifiers": [
+    {"identifier": "https://fieldshift.org", "relation": "isDocumentedBy", "resource_type": "other"},
+    {"identifier": "10.5281/zenodo.24531159", "relation": "isSupplementedBy", "resource_type": "publication"}
+  ]
+}
