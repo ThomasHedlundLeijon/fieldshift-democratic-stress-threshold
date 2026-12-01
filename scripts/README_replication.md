@@ -79,6 +79,20 @@ ratio 8.3 / 4.7 = 1.77 comes from V-Dem's ERT episodes. The scripts use the
 0.01 threshold by default; V-Dem v16 revises earlier years, so a small
 difference from 1.724 is expected.
 
+**Reproduction on V-Dem v16 (run 2026-12-01, `hl_ratio_of_sums.py`).**
+
+| Setting | Σ increases | Σ declines | ℋ | 95 % country bootstrap |
+|---|---|---|---|---|
+| Source method: changes ≥ 0.01 | 103.77 | 61.63 | **1.684** | 1.577–1.809 |
+| Every change counted | 120.01 | 72.65 | 1.652 | 1.558–1.759 |
+| Published (V-Dem v15) | 109.38 | 63.46 | 1.724 | 1.53–1.96 |
+
+The published 1.724 lies inside the interval from v16, so the figure is
+reproduced within its uncertainty but not to the third decimal. The likely
+reason is the data version: v16 revises earlier years. With V-Dem data the
+asymmetry is clearly above 1 in every setting tried (1.62–1.78 across
+year ranges, indices and gap handling).
+
 **Earlier note on the source of 1.724.** The two source documents describe the
 same pair of numbers differently: K1 as a ratio of mean episode sizes (D3),
 K2 as 109.38 / 63.46, a ratio of sums of annual changes (D4). Proposition
