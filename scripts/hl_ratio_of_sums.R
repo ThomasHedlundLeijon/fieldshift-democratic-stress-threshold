@@ -30,7 +30,8 @@
 # INPUT  : V-Dem Country-Year Full+Others v16 (V-Dem-CY-Full+Others-v16.csv),
 #          free after registration at https://v-dem.net/data/
 # OUTPUT : HL_ratio_of_sums.csv in the working directory
-# RUN    : Rscript hl_ratio_of_sums.R  [path/to/V-Dem-CY-Full+Others-v16.csv]
+# RUN    : Rscript hl_ratio_of_sums.R  [path/to/V-Dem-CY-Full+Others-v16.csv] [min_change]
+# NOTE   : the original figure used V-Dem v15; v16 revises earlier years.
 ###############################################################################
 
 suppressPackageStartupMessages(library(tidyverse))
@@ -39,6 +40,9 @@ args  <- commandArgs(trailingOnly = TRUE)
 path  <- if (length(args) >= 1) args[1] else "V-Dem-CY-Full+Others-v16.csv"
 FIRST <- 1789
 LAST  <- 2024
+# Changes smaller than MIN_CHANGE are ignored. The original analysis (March 2026)
+# used 0.01, "one percentage point", following Lührmann and Lindberg (2019).
+MIN_CHANGE <- if (length(args) >= 2) as.numeric(args[2]) else 0.01
 
 # ---------------------------------------------------------------------------
 # Step 1. Load the liberal democracy index
@@ -56,7 +60,7 @@ chg <- vdem %>%
   group_by(country_text_id) %>%
   mutate(delta = if_else(year - lag(year) == 1, v2x_libdem - lag(v2x_libdem), NA_real_)) %>%
   ungroup() %>%
-  filter(!is.na(delta))
+  filter(!is.na(delta), abs(delta) >= MIN_CHANGE)
 
 # ---------------------------------------------------------------------------
 # Step 3. The ratio of sums
@@ -67,7 +71,7 @@ H2   <- up / down
 
 # ---------------------------------------------------------------------------
 # Step 4. Check the identity  up − down = Σ net change per country
-#         (summed over the unbroken runs of each country's series)
+#         (exact only when MIN_CHANGE = 0)
 # ---------------------------------------------------------------------------
 net_total <- sum(chg$delta)
 cat(sprintf("Identity check: up − down = %.4f, sum of all Δ = %.4f\n", up - down, net_total))

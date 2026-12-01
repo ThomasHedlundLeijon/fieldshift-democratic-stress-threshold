@@ -6,12 +6,19 @@ decreases, pooled over all countries, 1789–2024 (definition D4 in hl_calc.html
 
 Uses only the Python standard library, so it can stream the large V-Dem file.
 
-Run:  python hl_ratio_of_sums.py path/to/V-Dem-CY-Full+Others-v16.csv
+Run:  python hl_ratio_of_sums.py path/to/V-Dem-CY-Full+Others-v16.csv [min_change, default 0.01]
+
+The original figure was computed on V-Dem v15; v16 revises earlier years, so a
+small difference from 1.724 is expected.
 """
 import csv, random, sys
 from collections import defaultdict
 
 FIRST, LAST = 1789, 2024
+# Changes smaller than MIN_CHANGE are ignored. The original analysis (March 2026)
+# used 0.01, "one percentage point", following Lührmann and Lindberg (2019).
+# Set MIN_CHANGE = 0 to count every change.
+MIN_CHANGE = float(sys.argv[2]) if len(sys.argv) > 2 else 0.01
 path = sys.argv[1] if len(sys.argv) > 1 else "V-Dem-CY-Full+Others-v16.csv"
 csv.field_size_limit(10**8)
 
@@ -38,6 +45,8 @@ for c, s in series.items():
     for y in sorted(s):
         if y - 1 in s:
             d = s[y] - s[y - 1]
+            if abs(d) < MIN_CHANGE:
+                continue
             n_changes += 1
             if d > 0:
                 cu += d

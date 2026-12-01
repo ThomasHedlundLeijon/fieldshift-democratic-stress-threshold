@@ -68,7 +68,18 @@ versions of the question.
 | **D3, paired episodes** | mean size of a recovery episode ÷ mean size of the erosion episode just before it | `hemp_calculation_v3.R` | **1.55–1.96** depending on episode definition (table above) |
 | **Same as D4, Freedom House data** | as D4, on Freedom House instead of V-Dem | (dashboard, FIW comparison) | **0.97** – no asymmetry |
 
-**Note on the source of 1.724.** The two source documents describe the
+**Source of 1.724 (found 2026-12-01).** The earliest document, "The
+Hedlund-Leijon Law of Democracy" (20 March 2026), states the method: every
+year-to-year change in `v2x_libdem`, V-Dem **v15**, 1789–2024 (202 countries,
+25,709 observations), ignoring changes smaller than **0.01**; all increases
+summed (109.4) and all declines summed (63.5). 1.724 is the **median of a
+country bootstrap** (point ratio 1.73). This is definition D4 with a 0.01
+threshold, and it is a ratio of magnitudes, not of time. The separate time
+ratio 8.3 / 4.7 = 1.77 comes from V-Dem's ERT episodes. The scripts use the
+0.01 threshold by default; V-Dem v16 revises earlier years, so a small
+difference from 1.724 is expected.
+
+**Earlier note on the source of 1.724.** The two source documents describe the
 same pair of numbers differently: K1 as a ratio of mean episode sizes (D3),
 K2 as 109.38 / 63.46, a ratio of sums of annual changes (D4). Proposition
 S1 in `hl_calc.html` shows that one pair of numbers cannot be both unless
