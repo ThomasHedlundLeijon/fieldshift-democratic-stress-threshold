@@ -1,0 +1,99 @@
+{
+ "competitive": true,
+ "country": "Gambia",
+ "date": "2026-12-05",
+ "group": "b",
+ "id": "2026-12-05_GMB_presidential",
+ "input_sha256": "db2ddcc1203c023f2759f59632686ff92a428fb7ebad39457ca6656d16a49247",
+ "iso3": "GMB",
+ "lock_date": "2026-11-28",
+ "locked_utc": "2026-12-02T01:08:23Z",
+ "models": {
+  "M0_previous": {
+   "interval80": {
+    "BARROW": [
+     46.42,
+     59.41
+    ],
+    "BENSOUDA": [
+     0.0,
+     2.02
+    ],
+    "DARBOE": [
+     21.81,
+     33.27
+    ],
+    "OTH": [
+     13.9,
+     23.91
+    ]
+   },
+   "shares": {
+    "BARROW": 53.23,
+    "BENSOUDA": 0.0,
+    "DARBOE": 27.72,
+    "OTH": 19.05
+   },
+   "winner_probs": {
+    "BARROW": 0.9975,
+    "BENSOUDA": 0.0,
+    "DARBOE": 0.0025,
+    "OTH": 0.0
+   }
+  },
+  "M2_markets": [
+   {
+    "capture_note": "Read 2026-12-02 (UTC time of day not available; page summary marked 'Updated Dec 1, 2026, 2:00 AM UTC'). Displayed implied probabilities used. Total volume USD 30,046. Market lists some names not on the IEC list (Bah, Faal, Badjie, Kandeh, each below 1 %); summed into OTH.",
+    "captured_utc": "2026-12-02",
+    "source": "Polymarket",
+    "url": "https://polymarket.com/event/gambia-presidential-election-winner",
+    "winner_probs": {
+     "BARROW": 0.93,
+     "BENSOUDA": 0.021,
+     "DARBOE": 0.06,
+     "OTH": 0.011
+    }
+   }
+  ],
+  "VoteShift": {
+   "interval80": {
+    "BARROW": [
+     46.5,
+     59.4
+    ],
+    "BENSOUDA": [
+     0.0,
+     2.03
+    ],
+    "DARBOE": [
+     21.73,
+     33.26
+    ],
+    "OTH": [
+     13.91,
+     24.04
+    ]
+   },
+   "kind": "fallback",
+   "label": "reservmodell – inga mätningar",
+   "shares": {
+    "BARROW": 53.23,
+    "BENSOUDA": 0.0,
+    "DARBOE": 27.72,
+    "OTH": 19.05
+   },
+   "winner_probs": {
+    "BARROW": 0.9971,
+    "BENSOUDA": 0.0,
+    "DARBOE": 0.0029,
+    "OTH": 0.0001
+   }
+  }
+ },
+ "notes": [
+  "publiceringsdatum saknas för vissa mätningar: fältperiodens slut + 1 dag används"
+ ],
+ "office": "presidential",
+ "protocol_sha256": "9b0e6b1ac82c3b7183b860d94297c2109eb57cfd2ef0a129e70a2afbea28f5b4",
+ "sha256": "970ca322e0481b376b2964e48af1ee74250ffbf6f4f2874fc04110a61842237c"
+}

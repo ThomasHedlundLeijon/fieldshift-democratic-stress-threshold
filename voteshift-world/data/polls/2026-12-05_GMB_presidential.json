@@ -1,0 +1,39 @@
+{
+ "id": "2026-12-05_GMB_presidential",
+ "country": "Gambia",
+ "iso3": "GMB",
+ "office": "presidential",
+ "date": "2026-12-05",
+ "threshold": null,
+ "competitive": true,
+ "competitive_note": "Nine approved candidates including the main opposition (UDP); polls show a contested race. No assessment of non-competitiveness found in the election article.",
+ "parties": [
+  {"id": "BARROW", "name": "Adama Barrow (National People's Party, NPP), incumbent"},
+  {"id": "DARBOE", "name": "Ousainou Darboe (United Democratic Party, UDP)"},
+  {"id": "BENSOUDA", "name": "Talib Ahmed Bensouda (Unite for Nation, Integrity, Transformation and Equality)"},
+  {"id": "OTH", "name": "Others: Lamin J. Darbo, Almameh Gibba, Ebrima Tabora Manneh, Ansu Sanneh, Modou Lamin Sima, Isatou Touray"}
+ ],
+ "parties_rule": "Protocol Q1: candidates with at least 2 % in the previous election or in the poll average, plus 'others'. Barrow and Darboe stood in 2021; Bensouda is new (18.5 % poll average). 2021 candidates not standing (Kandeh 12.32, Sallah 3.77, Faal 2.00, Jammeh 0.96) are counted in OTH for the previous result.",
+ "previous": {
+  "date": "2021-12-04",
+  "source": "Independent Electoral Commission, https://iec.gm/wp-content/uploads/2025/07/Presidential-Election-Results-4th-December-2021.pdf (via https://en.wikipedia.org/wiki/2021_Gambian_presidential_election)",
+  "shares": {"BARROW": 53.23, "DARBOE": 27.72, "BENSOUDA": 0.0, "OTH": 19.05}
+ },
+ "polls": [
+  {"pollster": "Gambia Participates", "field_end": "2026-08-10", "published": null, "n": 1556,
+   "shares": {"BARROW": 32, "DARBOE": 25, "BENSOUDA": 19, "OTH": 7},
+   "note": "Date of polling as given in https://en.wikipedia.org/wiki/2026_Gambian_presidential_election#Opinion_polling; Kandeh 2, Faal 3 and others 2 summed into OTH; undecided 17 excluded."},
+  {"pollster": "CepRass for Gambia Participates", "field_end": "2025-07-31", "published": null, "n": 1556,
+   "shares": {"BARROW": 31, "DARBOE": 12, "BENSOUDA": 18, "OTH": 9},
+   "note": "Wikipedia gives 'July 2025' only; last day of the month used. Kandeh 3, Faal 3 and others 3 summed into OTH; undecided 29 excluded."}
+ ],
+ "markets": [
+  {"source": "Polymarket", "url": "https://polymarket.com/event/gambia-presidential-election-winner",
+   "captured_utc": "2026-12-02",
+   "capture_note": "Read 2026-12-02 (UTC time of day not available; page summary marked 'Updated Dec 1, 2026, 2:00 AM UTC'). Displayed implied probabilities used. Total volume USD 30,046. Market lists some names not on the IEC list (Bah, Faal, Badjie, Kandeh, each below 1 %); summed into OTH.",
+   "winner_probs": {"BARROW": 0.93, "DARBOE": 0.06, "BENSOUDA": 0.021, "OTH": 0.011}}
+ ],
+ "forecasters": [],
+ "forecasters_note": "No published forecasts found at lock time.",
+ "lock_note": "Locked after the nominal lock day (2026-11-28) but before the protocol deadline (one day before polling). Only polls with field end on or before 2026-11-28 are eligible; the market price is read at the run, which can only disadvantage VoteShift (README, 'Rättvisa')."
+}
