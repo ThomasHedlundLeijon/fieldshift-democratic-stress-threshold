@@ -2,6 +2,12 @@
    Tokens follow the FSRI brand book (navy, gold, paper). System font stacks only: no external font service,
    so the site makes no third-party requests. Contrast pairs are checked for WCAG 2.2 AA in website/tests. */
 :root {
+  /* FSRI logo lockup (brand book 3.6): FieldShift™ 1 : RESEARCH INSTITUTE 0.62 : tagline 0.52; ™ 0.42 of the word. */
+  --lockup-size: clamp(1.15rem, 1rem + 0.5vw, 1.4rem);
+  --lockup-ri-scale: 0.62;
+  --lockup-tagline-scale: 0.52;
+  --lockup-ri-color: #f0ece4;
+  --lockup-tagline-color: #e8c96e;
   --navy: #0d2247;
   --navy-mid: #1a3a6b;
   --navy-accent: #1e4a8a;
@@ -78,15 +84,17 @@ p { margin: 0 0 var(--space-4); max-width: var(--measure); }
 .site-header .container { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--space-3) var(--space-5); padding-block: var(--space-4); }
 .brand { display: flex; flex-direction: column; text-decoration: none; color: var(--paper); line-height: 1.15; }
 .brand:hover { color: var(--white); }
-.brand-name { font-family: var(--font-serif); font-weight: 700; font-size: clamp(1.05rem, 0.95rem + 0.5vw, 1.35rem); letter-spacing: 0.005em; }
+.brand-name { font-family: var(--font-serif); font-weight: 700; font-size: var(--lockup-size); letter-spacing: 0.005em; }
 /* Word logo (brand book): "Field" and "Research Institute" light, only "Shift" gold. Libre Baskerville when installed locally. */
 .wordmark { font-family: "Libre Baskerville", var(--font-serif); font-weight: 700; color: #f0ece4; letter-spacing: -0.01em; }
 .wordmark-shift { color: var(--gold-light); }
 /* Trademark sign (FSRI-B16): discreetly raised, never changes the line height. */
 sup.tm { font-size: 0.42em; font-weight: 400; vertical-align: baseline; position: relative; top: -1.05em; margin-left: 0.06em; line-height: 0; letter-spacing: 0; }
 /* Stacked variant (dark background): second line in small spaced sans-serif capitals. */
-.wordmark--stacked .wordmark-ri { display: block; font-family: var(--font-sans); font-weight: 600; font-size: 0.62em; text-transform: uppercase; letter-spacing: 0.24em; color: #c8c2b6; margin-top: 0.2em; }
-.brand-tagline { font-family: var(--font-serif); font-style: italic; color: var(--gold-light); font-size: var(--step--1); }
+/* Lockup row 2: RESEARCH INSTITUTE, second in rank after FieldShift™ (spaced bold capitals, light). */
+.wordmark--stacked .wordmark-ri { display: block; font-family: var(--font-sans); font-weight: 700; font-size: calc(var(--lockup-ri-scale) * 1em); text-transform: uppercase; letter-spacing: 0.2em; color: var(--lockup-ri-color); margin-top: 0.25em; }
+/* Lockup row 3: the tagline, clearly smaller than RESEARCH INSTITUTE. */
+.brand-tagline { font-family: var(--font-serif); font-style: italic; color: var(--lockup-tagline-color); font-size: calc(var(--lockup-size) * var(--lockup-tagline-scale)); margin-top: 0.2em; letter-spacing: 0.01em; }
 .nav-toggle { display: none; }
 .site-nav ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: var(--space-1) var(--space-4); }
 .site-nav a { color: var(--paper); text-decoration: none; padding: var(--space-2) 0; display: inline-block; border-bottom: 2px solid transparent; font-size: 0.97rem; }
@@ -102,7 +110,7 @@ sup.tm { font-size: 0.42em; font-weight: 400; vertical-align: baseline; position
   .site-nav ul { flex-direction: column; gap: 0; }
   .site-nav a { display: block; padding: 0.7rem 0; min-height: 44px; border-bottom: 1px solid rgba(249,246,241,0.15); }
   /* Narrow header: the stacked word logo. */
-  .site-header .wordmark-ri { display: block; font-family: var(--font-sans); font-weight: 600; font-size: 0.62em; text-transform: uppercase; letter-spacing: 0.24em; color: #c8c2b6; margin-top: 0.2em; }
+  .site-header .wordmark-ri { display: block; font-family: var(--font-sans); font-weight: 700; font-size: calc(var(--lockup-ri-scale) * 1em); text-transform: uppercase; letter-spacing: 0.2em; color: var(--lockup-ri-color); margin-top: 0.25em; }
 }
 
 /* Hero */
