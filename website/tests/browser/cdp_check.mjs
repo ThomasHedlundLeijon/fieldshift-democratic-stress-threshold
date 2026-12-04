@@ -20,14 +20,27 @@ const url = (p) => pathToFileURL(resolve(siteDir, p)).href;
 mkdirSync(join(outDir, "screenshots"), { recursive: true });
 
 const profile = mkdtempSync(join(tmpdir(), "fsri-cdp-"));
-const proc = spawn(chrome, ["--headless=new", "--remote-debugging-port=0", `--user-data-dir=${profile}`,
+const args = ["--headless=new", "--remote-debugging-port=0", `--user-data-dir=${profile}`,
   "--no-first-run", "--no-default-browser-check", "--disable-extensions", "--disable-background-networking",
   "--disable-component-update", "--disable-sync", "--hide-scrollbars", "--force-color-profile=srgb",
-  "--host-resolver-rules=MAP * ~NOTFOUND", "about:blank"], { stdio: ["ignore", "ignore", "pipe"] });
+  "--host-resolver-rules=MAP * ~NOTFOUND"];
+// Linux CI runners (Ubuntu 24.04 AppArmor) refuse Chrome's user-namespace sandbox, and /dev/shm is small in
+// containers. The pages are local static files and all network access is blocked, so the sandbox adds nothing.
+if (process.platform === "linux") args.push("--no-sandbox", "--disable-dev-shm-usage", "--disable-gpu");
+const startMs = Number(process.env.FSRI_CHROME_START_TIMEOUT_MS || 60000);
+const proc = spawn(chrome, [...args, "about:blank"], { stdio: ["ignore", "ignore", "pipe"] });
 const wsUrl = await new Promise((ok, bad) => {
-  let buf = ""; const t = setTimeout(() => bad(new Error("chrome did not start")), 20000);
-  proc.stderr.on("data", (d) => { buf += d; const m = buf.match(/DevTools listening on (ws:\/\/\S+)/); if (m) { clearTimeout(t); ok(m[1]); } });
-});
+  let buf = "", ready = false;
+  const tail = () => buf.slice(-1500);
+  const t = setTimeout(() => { proc.kill(); bad(new Error(`chrome did not start within ${startMs} ms (${chrome}); stderr: ${tail()}`)); }, startMs);
+  proc.on("error", (e) => { clearTimeout(t); bad(new Error(`chrome could not be launched (${chrome}): ${e.message}`)); });
+  proc.on("exit", (code, sig) => { if (!ready) { clearTimeout(t); bad(new Error(`chrome exited before DevTools was ready (code ${code}, signal ${sig}); stderr: ${tail()}`)); } });
+  proc.stderr.on("data", (d) => {
+    if (ready) return;
+    buf += d; const m = buf.match(/DevTools listening on (ws:\/\/\S+)/);
+    if (m) { ready = true; clearTimeout(t); ok(m[1]); }
+  });
+}).catch((e) => { console.error(String(e.message || e)); process.exit(3); });
 const port = new URL(wsUrl).port;
 const targets = await (await fetch(`http://127.0.0.1:${port}/json/list`)).json();
 const ws = new WebSocket(targets.find((t) => t.type === "page").webSocketDebuggerUrl);

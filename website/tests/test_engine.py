@@ -479,10 +479,20 @@ class T07_Leaks(unittest.TestCase):
 
 
 def _chrome():
+    """CHROME_PATH first; then a local Playwright Chromium (Windows); then Chrome or Chromium on PATH.
+
+    google-chrome-stable comes before chromium because on Ubuntu `chromium-browser` can be a snap shim.
+    """
+    env = os.environ.get("CHROME_PATH")
+    if env:
+        return env
     base = Path(os.environ.get("LOCALAPPDATA", "")) / "ms-playwright"
     for p in sorted(base.glob("chromium_headless_shell-*/*/headless_shell.exe")) + sorted(base.glob("chromium-*/*/chrome.exe")):
         return str(p)
-    return shutil.which("chromium") or shutil.which("google-chrome")
+    for name in ("google-chrome-stable", "google-chrome", "chromium", "chromium-browser"):
+        if shutil.which(name):
+            return shutil.which(name)
+    return None
 
 
 class T07b_NameForm(unittest.TestCase):
@@ -528,12 +538,17 @@ class T08_Browser(unittest.TestCase):
     def setUpClass(cls):
         chrome, node = _chrome(), shutil.which("node")
         if not chrome or not node:
-            raise unittest.SkipTest("no headless Chromium or Node.js: browser cases NOT RUN (not a pass)")
+            missing = f"no headless Chromium ({chrome!r}) or Node.js ({node!r})"
+            if os.environ.get("CI"):
+                raise AssertionError(f"{missing} on CI: the browser cases must run here")
+            raise unittest.SkipTest(f"{missing}: browser cases NOT RUN (not a pass)")
         out = TMP / "browser"
+        (out / "browser-report.json").unlink(missing_ok=True)
         res = subprocess.run([node, str(WEBSITE / "tests" / "browser" / "cdp_check.mjs"), chrome, str(SITE), str(out)],
-                             capture_output=True, text=True, timeout=600)
+                             capture_output=True, text=True, timeout=900)
         if not (out / "browser-report.json").exists():
-            raise AssertionError(f"browser check did not run: {res.stderr[-800:]}")
+            raise AssertionError(f"browser check did not run (exit {res.returncode}, chrome {chrome}): "
+                                 f"{res.stderr[-1500:]}")
         cls.report = read_json(out / "browser-report.json")
 
     def test_40_keyboard_navigation(self):
@@ -563,6 +578,24 @@ class T08_Browser(unittest.TestCase):
         self.assertEqual(self.report["errors"], [])
         self.assertTrue(all(v.split("#")[1] == "voteshift" for v in self.report["lang_redirect"].values()))
         self.assertEqual(self.report["failures"], [])
+
+
+class T08b_BrowserLaunchFailsLoudly(unittest.TestCase):
+    """A browser that cannot start must fail with a clear message, never hang or pass silently."""
+
+    def test_missing_browser_binary_fails_clearly(self):
+        node = shutil.which("node")
+        if not node:
+            if os.environ.get("CI"):
+                self.fail("Node.js missing on CI")
+            self.skipTest("no Node.js: NOT RUN (not a pass)")
+        out = TMP / "browser-missing"
+        res = subprocess.run([node, str(WEBSITE / "tests" / "browser" / "cdp_check.mjs"),
+                              str(TMP / "no-such-chrome-binary"), str(SITE), str(out)],
+                             capture_output=True, text=True, timeout=120)
+        self.assertEqual(res.returncode, 3, res.stderr)
+        self.assertIn("chrome could not be launched", res.stderr)
+        self.assertFalse((out / "browser-report.json").exists())
 
 
 class T09_External(unittest.TestCase):
