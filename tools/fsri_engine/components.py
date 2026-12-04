@@ -89,14 +89,18 @@ def header(ctx, alt_path):
 WORDMARK = ("Field", "Shift", " Research Institute")
 
 
-def wordmark(tag):
+def wordmark(tag, stacked=False):
     """The FSRI word logo: "FieldShift" as one word with only "Shift" in gold, then "Research Institute".
 
-    Used wherever the institute appears in logo position (site header, footer). The full name
+    Horizontal (one line) is first choice in headers. The stacked variant puts "RESEARCH INSTITUTE" in
+    small spaced capitals on a second line, for narrow places such as the footer (and, through CSS,
+    the header on small screens). Both read "FieldShift Research Institute" as text. The full name
     "Field Shift Research Institute" (FSRI-B08) stays in titles, metadata and running text.
     """
     a, b, c = WORDMARK
-    return f'<{tag} class="brand-name wordmark">{esc(a)}<span class="wordmark-shift">{esc(b)}</span>{esc(c)}</{tag}>'
+    cls = "brand-name wordmark wordmark--stacked" if stacked else "brand-name wordmark"
+    return (f'<{tag} class="{cls}">{esc(a)}<span class="wordmark-shift">{esc(b)}</span>'
+            f'<span class="wordmark-ri">{esc(c)}</span></{tag}>')
 
 
 def footer(ctx):
@@ -104,7 +108,7 @@ def footer(ctx):
     inst = site["institute"]
     return (
         '<footer class="site-footer"><div class="container">'
-        f'<div>{wordmark("p")}<p class="brand-tagline">{esc(inst["tagline"])}</p>'
+        f'<div>{wordmark("p", stacked=True)}<p class="brand-tagline">{esc(inst["tagline"])}</p>'
         f'<p>{esc(t["ui"]["footer_note"])}</p></div>'
         f'<div><p><strong>{esc(t["ui"]["contact"])}</strong></p><p>{esc(site["contact"]["display"])}</p>'
         f'<p>{link(ctx, site["repository_url"], t["ui"]["repository"])}</p></div>'
