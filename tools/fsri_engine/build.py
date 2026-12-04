@@ -111,6 +111,11 @@ class Builder:
             state = t.get("publication_status")
             if self.mode == "production" and state not in pol.PRODUCTION_STATES:
                 raise BuildBlocked(f"interface text content/{lang}/site.json is {state}: owner approval needed")
+            if self.mode == "production":
+                ui = pol.interface_entry(lang, t)
+                d = pol.decide(ui, "production", self.approvals, self.policy, lambda e: (False, "not verbatim"))
+                if not d.publish:
+                    raise BuildBlocked(f"interface text content/{lang}/site.json ({ui['id']}): {d.reason}")
             if state in pol.NEVER_PUBLIC:
                 raise BuildBlocked(f"interface text content/{lang}/site.json is {state}")
 

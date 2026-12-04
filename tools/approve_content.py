@@ -1,6 +1,7 @@
 """Record an owner approval for one registry entry, bound to the SHA-256 of its current public content.
 
   python tools/approve_content.py --id FSRI-PRJ-DEMSHIFT --reference FSRI-B15 [--dry-run]
+  python tools/approve_content.py --id FSRI-UI-EN --reference FSRI-B19   (interface text, also FSRI-UI-SV)
 
 Owner only. The tool refuses to run without an interactive terminal (so CI, scheduled jobs and agents cannot use
 it), asks the owner to type the entry ID and the content hash prefix shown on screen, and records
@@ -15,7 +16,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from fsri_engine import policy as pol  # noqa: E402
 from fsri_engine import registry as regmod  # noqa: E402
-from fsri_engine.util import REGISTRY, dump_json, read_json, write_atomic  # noqa: E402
+from fsri_engine.util import CONTENT, REGISTRY, dump_json, read_json, write_atomic  # noqa: E402
 
 OWNER = "Thomas Hedlund Leijon"
 
@@ -37,6 +38,13 @@ def record(entry, reference, kind="OWNER_DECISION", approved_by=OWNER, flow=None
     return rec
 
 
+def interface_entry(eid):
+    for lang, ui_id in pol.INTERFACE_IDS.items():
+        if ui_id == eid:
+            return pol.interface_entry(lang, read_json(CONTENT / lang / "site.json"))
+    return None
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("--id", required=True)
@@ -48,7 +56,7 @@ def main(argv=None):
     if errors:
         print("REFUSED: registry invalid:", errors[:5])
         return 2
-    entry = reg.get(a.id)
+    entry = reg.get(a.id) or interface_entry(a.id)
     if not entry:
         print(f"REFUSED: unknown id {a.id}")
         return 2

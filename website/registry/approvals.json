@@ -1,6 +1,24 @@
 {
  "approvals": [
   {
+   "approved_by": "quotes.py verification under owner mandate FSRI-B19",
+   "change_category": "C",
+   "content_sha256": "0f0a6a60866dd3ba38ab747484922058567d27645c6990d3b4f59a7f243b3a9d",
+   "date": "2026-12-04",
+   "entry_id": "FS-004",
+   "kind": "PUBLISHED_SOURCE_VERBATIM",
+   "reference": "FSRI-B19"
+  },
+  {
+   "approved_by": "quotes.py verification under owner mandate FSRI-B19",
+   "change_category": "C",
+   "content_sha256": "ea604c62f7e404b26493a07ce69d7fdba8bf93ec35e9526a7486804a0e735161",
+   "date": "2026-12-04",
+   "entry_id": "FS-ADS-006",
+   "kind": "PUBLISHED_SOURCE_VERBATIM",
+   "reference": "FSRI-B19"
+  },
+  {
    "approved_by": "Thomas Hedlund Leijon",
    "change_category": "C",
    "content_sha256": "a56561a622fd633124f78d8c90486c3544183703282dc3da501d0774bb394710",
@@ -8,6 +26,15 @@
    "entry_id": "FS-ADS-007",
    "kind": "OWNER_DECISION",
    "reference": "FSRI-B17"
+  },
+  {
+   "approved_by": "quotes.py verification under owner mandate FSRI-B19",
+   "change_category": "C",
+   "content_sha256": "3dd599a9c1a7b2c6e8f716b4a63101ebc76590203d3505b1d5d4a4eaabbc7c5e",
+   "date": "2026-12-04",
+   "entry_id": "FS-ADS-008",
+   "kind": "PUBLISHED_SOURCE_VERBATIM",
+   "reference": "FSRI-B19"
   },
   {
    "approved_by": "Thomas Hedlund Leijon",
@@ -55,6 +82,78 @@
    "reference": "FSRI-B17"
   },
   {
+   "approved_by": "quotes.py verification under owner mandate FSRI-B19",
+   "change_category": "A",
+   "content_sha256": "afca31fcddfc0d587c54e6ac2d28f93dd7572b6046c9381d4c21d6bb57442960",
+   "date": "2026-12-04",
+   "entry_id": "FSRI-DATA-REPOSITORY",
+   "kind": "PUBLISHED_SOURCE_VERBATIM",
+   "reference": "FSRI-B19"
+  },
+  {
+   "approved_by": "quotes.py verification under owner mandate FSRI-B19",
+   "change_category": "C",
+   "content_sha256": "6ca8e9ba2a828a0eae9426b9c4194385f559aa5c2338784eb2214da738e3746f",
+   "date": "2026-12-04",
+   "entry_id": "FSRI-PRG-001",
+   "kind": "PUBLISHED_SOURCE_VERBATIM",
+   "reference": "FSRI-B19"
+  },
+  {
+   "approved_by": "quotes.py verification under owner mandate FSRI-B19",
+   "change_category": "C",
+   "content_sha256": "80ed5b8cb8e2ed77374cce3707ca0cc8ceccf00fbd1b02b96d1b5ebe507d3e78",
+   "date": "2026-12-04",
+   "entry_id": "FSRI-PRG-002",
+   "kind": "PUBLISHED_SOURCE_VERBATIM",
+   "reference": "FSRI-B19"
+  },
+  {
+   "approved_by": "quotes.py verification under owner mandate FSRI-B19",
+   "change_category": "C",
+   "content_sha256": "234b57a691e48ee58e78657782cafda24bf8636cd021d14b6ae0ae2e73197d43",
+   "date": "2026-12-04",
+   "entry_id": "FSRI-PRJ-CAPACITYSHIFT",
+   "kind": "PUBLISHED_SOURCE_VERBATIM",
+   "reference": "FSRI-B19"
+  },
+  {
+   "approved_by": "quotes.py verification under owner mandate FSRI-B19",
+   "change_category": "C",
+   "content_sha256": "0e6d575693bee50b0a2fd98540c31a6654b21d8252b53cf844df1524d93d8056",
+   "date": "2026-12-04",
+   "entry_id": "FSRI-PRJ-DEMSHIFT",
+   "kind": "PUBLISHED_SOURCE_VERBATIM",
+   "reference": "FSRI-B19"
+  },
+  {
+   "approved_by": "quotes.py verification under owner mandate FSRI-B19",
+   "change_category": "C",
+   "content_sha256": "6f685fce17c43f5de7fa6a141461f9dccd1a3dabdaa070932f5641349a9309d6",
+   "date": "2026-12-04",
+   "entry_id": "FSRI-PRJ-ECONOSHIFT",
+   "kind": "PUBLISHED_SOURCE_VERBATIM",
+   "reference": "FSRI-B19"
+  },
+  {
+   "approved_by": "quotes.py verification under owner mandate FSRI-B19",
+   "change_category": "C",
+   "content_sha256": "df3136480d9e28390351964233d803265014782e1a8a4432e4fd997539b62636",
+   "date": "2026-12-04",
+   "entry_id": "FSRI-PRJ-FEWS-PF",
+   "kind": "PUBLISHED_SOURCE_VERBATIM",
+   "reference": "FSRI-B19"
+  },
+  {
+   "approved_by": "quotes.py verification under owner mandate FSRI-B19",
+   "change_category": "C",
+   "content_sha256": "861e83ddd074b328c0c396d956e45f407e06e234908926ddfa1fa45992c30a8b",
+   "date": "2026-12-04",
+   "entry_id": "FSRI-PRJ-FRACTAL-STATE",
+   "kind": "PUBLISHED_SOURCE_VERBATIM",
+   "reference": "FSRI-B19"
+  },
+  {
    "approved_by": "Thomas Hedlund Leijon",
    "change_category": "C",
    "content_sha256": "c702ac12b39c8dcda8ba88d575bc46dbd3686281e889bfb4bdd5c8c8d63bdfd8",
@@ -73,6 +172,78 @@
    "reference": "FSRI-B15"
   },
   {
+   "approved_by": "quotes.py verification under owner mandate FSRI-B19",
+   "change_category": "C",
+   "content_sha256": "15d13976cf3c19a08699f8ca00175b01bdf01eff5c345b176db08e4c0367cb78",
+   "date": "2026-12-04",
+   "entry_id": "FSRI-PRJ-HL-ASYMMETRY",
+   "kind": "PUBLISHED_SOURCE_VERBATIM",
+   "reference": "FSRI-B19"
+  },
+  {
+   "approved_by": "quotes.py verification under owner mandate FSRI-B19",
+   "change_category": "C",
+   "content_sha256": "c63efea91db8dfe67453393d8a361e4ab3d739ff6457f8217628fac59813f811",
+   "date": "2026-12-04",
+   "entry_id": "FSRI-PRJ-MANDATE-GAP",
+   "kind": "PUBLISHED_SOURCE_VERBATIM",
+   "reference": "FSRI-B19"
+  },
+  {
+   "approved_by": "quotes.py verification under owner mandate FSRI-B19",
+   "change_category": "C",
+   "content_sha256": "c4fa5c4db84cd99b6e05d30ed4a412ef15419d7a9b612eb6c0efe6b8ff1f8f0e",
+   "date": "2026-12-04",
+   "entry_id": "FSRI-PRJ-MOVING-MAP",
+   "kind": "PUBLISHED_SOURCE_VERBATIM",
+   "reference": "FSRI-B19"
+  },
+  {
+   "approved_by": "quotes.py verification under owner mandate FSRI-B19",
+   "change_category": "C",
+   "content_sha256": "7d86eab1a8593c1ba9d44d6c82010e5b944670081adb487a86dd6a7a56c390d9",
+   "date": "2026-12-04",
+   "entry_id": "FSRI-PRJ-PF-INDEX",
+   "kind": "PUBLISHED_SOURCE_VERBATIM",
+   "reference": "FSRI-B19"
+  },
+  {
+   "approved_by": "quotes.py verification under owner mandate FSRI-B19",
+   "change_category": "C",
+   "content_sha256": "23b28872d5fab743e02dc4debb0a48e42b7fb7ce6bdbfcdb181cc1bfdba86c21",
+   "date": "2026-12-04",
+   "entry_id": "FSRI-PRJ-VOTESHIFT",
+   "kind": "PUBLISHED_SOURCE_VERBATIM",
+   "reference": "FSRI-B19"
+  },
+  {
+   "approved_by": "quotes.py verification under owner mandate FSRI-B19",
+   "change_category": "C",
+   "content_sha256": "8ae394d7db88f3c862ce2bb143274651d493ad39e63b103e4ab5795a3d92f90d",
+   "date": "2026-12-04",
+   "entry_id": "FSRI-PRJ-VSWORLD",
+   "kind": "PUBLISHED_SOURCE_VERBATIM",
+   "reference": "FSRI-B19"
+  },
+  {
+   "approved_by": "quotes.py verification under owner mandate FSRI-B19",
+   "change_category": "C",
+   "content_sha256": "c5995d883da60386dbc1d890edb2299933bd9396ede3472e06fae329473b3992",
+   "date": "2026-12-04",
+   "entry_id": "FSRI-PRJ-WATER-STAIRCASE",
+   "kind": "PUBLISHED_SOURCE_VERBATIM",
+   "reference": "FSRI-B19"
+  },
+  {
+   "approved_by": "quotes.py verification under owner mandate FSRI-B19",
+   "change_category": "A",
+   "content_sha256": "5fea5ae4f3f1c41c494d4cdf7015fb8f1b46bcb6ca6fa051c8128adbcef37ee1",
+   "date": "2026-12-04",
+   "entry_id": "FSRI-PROT-CDRS-V16",
+   "kind": "PUBLISHED_SOURCE_VERBATIM",
+   "reference": "FSRI-B19"
+  },
+  {
    "approved_by": "Thomas Hedlund Leijon",
    "change_category": "A",
    "content_sha256": "9314a77e64769591765e989f5e68461a1187fe9f3aef1743b9c7bdeb63d5f0a5",
@@ -82,6 +253,24 @@
    "reference": "FSRI-B17"
   },
   {
+   "approved_by": "quotes.py verification under owner mandate FSRI-B19",
+   "change_category": "A",
+   "content_sha256": "7a4c925126f68bf48c487fba5b161456ea79cb092147ce907134d5ce88aa9558",
+   "date": "2026-12-04",
+   "entry_id": "FSRI-PROT-METHODOLOGY-V1",
+   "kind": "PUBLISHED_SOURCE_VERBATIM",
+   "reference": "FSRI-B19"
+  },
+  {
+   "approved_by": "quotes.py verification under owner mandate FSRI-B19",
+   "change_category": "A",
+   "content_sha256": "2c8b147df8b170050bcdbb3b40a8dadd5d5efe8e61aa98bccf3c67423fda6682",
+   "date": "2026-12-04",
+   "entry_id": "FSRI-PROT-PRINCIPLE",
+   "kind": "PUBLISHED_SOURCE_VERBATIM",
+   "reference": "FSRI-B19"
+  },
+  {
    "approved_by": "Thomas Hedlund Leijon",
    "change_category": "E",
    "content_sha256": "506201f69c94f50350fbb3e6b19c21e15a7f33150de5bf33f8af93ef4c9e5393",
@@ -89,6 +278,213 @@
    "entry_id": "FSRI-PROT-VSWORLD",
    "kind": "OWNER_DECISION",
    "reference": "FSRI-B17"
+  },
+  {
+   "approved_by": "quotes.py verification under owner mandate FSRI-B19",
+   "change_category": "A",
+   "content_sha256": "39f1864dfca9d87100d8e5f023fe9c5c60bfb50d7e604ec243dc4aa97dcf9659",
+   "date": "2026-12-04",
+   "entry_id": "FSRI-STM-CONTACT",
+   "kind": "PUBLISHED_SOURCE_VERBATIM",
+   "reference": "FSRI-B19"
+  },
+  {
+   "approved_by": "quotes.py verification under owner mandate FSRI-B19",
+   "change_category": "E",
+   "content_sha256": "f4bbd274630082bf1b23eb1c74413cf0592877f3e107cfbd35ec42ad26315553",
+   "date": "2026-12-04",
+   "entry_id": "FSRI-STM-HOW-WE-WORK",
+   "kind": "PUBLISHED_SOURCE_VERBATIM",
+   "reference": "FSRI-B19"
+  },
+  {
+   "approved_by": "quotes.py verification under owner mandate FSRI-B19",
+   "change_category": "C",
+   "content_sha256": "12a622adb399fb2fb1cb9fbb22dd5f31d127ce9f7a4a563540a5b58f5098ca52",
+   "date": "2026-12-04",
+   "entry_id": "FSRI-STM-INSTITUTE",
+   "kind": "PUBLISHED_SOURCE_VERBATIM",
+   "reference": "FSRI-B19"
+  },
+  {
+   "approved_by": "quotes.py verification under owner mandate FSRI-B19",
+   "change_category": "F",
+   "content_sha256": "a694e000096c8f51d09619298d5ee22005582fe759ad2b73c220e02dac6e1d36",
+   "date": "2026-12-04",
+   "entry_id": "FSRI-STM-MISSION",
+   "kind": "PUBLISHED_SOURCE_VERBATIM",
+   "reference": "FSRI-B19"
+  },
+  {
+   "approved_by": "quotes.py verification under owner mandate FSRI-B19",
+   "change_category": "C",
+   "content_sha256": "2e93b4d453ae0eaec81e19a614ca6441e423b5364fb0fb793905b935027659b3",
+   "date": "2026-12-04",
+   "entry_id": "FSRI-STM-NEXT-MAPS",
+   "kind": "PUBLISHED_SOURCE_VERBATIM",
+   "reference": "FSRI-B19"
+  },
+  {
+   "approved_by": "quotes.py verification under owner mandate FSRI-B19",
+   "change_category": "F",
+   "content_sha256": "5ed7276d9fc71d16dd6817f198bad135605ed53b9de959a52bc7ee03e0419a58",
+   "date": "2026-12-04",
+   "entry_id": "FSRI-STM-PRINCIPLE",
+   "kind": "PUBLISHED_SOURCE_VERBATIM",
+   "reference": "FSRI-B19"
+  },
+  {
+   "approved_by": "quotes.py verification under owner mandate FSRI-B19",
+   "change_category": "C",
+   "content_sha256": "60d45efda83ad4541bf54ed72ca7a2fe9636ab3c546da2b6cd7b40719885843c",
+   "date": "2026-12-04",
+   "entry_id": "FSRI-STM-PROGRAMMES",
+   "kind": "PUBLISHED_SOURCE_VERBATIM",
+   "reference": "FSRI-B19"
+  },
+  {
+   "approved_by": "quotes.py verification under owner mandate FSRI-B19",
+   "change_category": "E",
+   "content_sha256": "0db1f4774b67e6472bad317beef1784500dcf5d1e3ebb52c913f131cbf0a863f",
+   "date": "2026-12-04",
+   "entry_id": "FSRI-STM-REGISTRY",
+   "kind": "PUBLISHED_SOURCE_VERBATIM",
+   "reference": "FSRI-B19"
+  },
+  {
+   "approved_by": "quotes.py verification under owner mandate FSRI-B19",
+   "change_category": "E",
+   "content_sha256": "e179e20579dd39522094c1895fec7ef007c15edf258089577c64a755ef3932e0",
+   "date": "2026-12-04",
+   "entry_id": "FSRI-STM-RULES",
+   "kind": "PUBLISHED_SOURCE_VERBATIM",
+   "reference": "FSRI-B19"
+  },
+  {
+   "approved_by": "quotes.py verification under owner mandate FSRI-B19",
+   "change_category": "C",
+   "content_sha256": "eb67cf94ff983c53d11816718c5adc08e91f049db41f3d00a6b00abb93889ff6",
+   "date": "2026-12-04",
+   "entry_id": "FSRI-STM-SOURCES",
+   "kind": "PUBLISHED_SOURCE_VERBATIM",
+   "reference": "FSRI-B19"
+  },
+  {
+   "approved_by": "quotes.py verification under owner mandate FSRI-B19",
+   "change_category": "F",
+   "content_sha256": "a4487afc974cb7526f93b2b427b922345304f33b144250766b3d50524f139c4e",
+   "date": "2026-12-04",
+   "entry_id": "FSRI-STM-VISION",
+   "kind": "PUBLISHED_SOURCE_VERBATIM",
+   "reference": "FSRI-B19"
+  },
+  {
+   "approved_by": "quotes.py verification under owner mandate FSRI-B19",
+   "change_category": "F",
+   "content_sha256": "cddfa8bba1c8a7b63986cb34e5a49f6be180aba30b6a5343394e0f93064e1de3",
+   "date": "2026-12-04",
+   "entry_id": "FSRI-STM-WHO",
+   "kind": "PUBLISHED_SOURCE_VERBATIM",
+   "reference": "FSRI-B19"
+  },
+  {
+   "approved_by": "quotes.py verification under owner mandate FSRI-B19",
+   "change_category": "A",
+   "content_sha256": "1f8492c972654f5779966310a2c9ed6a7f519ce16dc809f0f78c507bf5559dc4",
+   "date": "2026-12-04",
+   "entry_id": "FSRI-TOOL-CAPACITYSHIFT",
+   "kind": "PUBLISHED_SOURCE_VERBATIM",
+   "reference": "FSRI-B19"
+  },
+  {
+   "approved_by": "quotes.py verification under owner mandate FSRI-B19",
+   "change_category": "A",
+   "content_sha256": "f2885463a244f6e9f899f1f4a8cac82b660e132331ef44cb29e688989aa37bd5",
+   "date": "2026-12-04",
+   "entry_id": "FSRI-TOOL-DASHBOARD",
+   "kind": "PUBLISHED_SOURCE_VERBATIM",
+   "reference": "FSRI-B19"
+  },
+  {
+   "approved_by": "quotes.py verification under owner mandate FSRI-B19",
+   "change_category": "A",
+   "content_sha256": "5db912cc1193adfe11c6f71515cfcd2e0cf9ece10b5a5a519f778ac84b8f85d8",
+   "date": "2026-12-04",
+   "entry_id": "FSRI-TOOL-FEWS-PF",
+   "kind": "PUBLISHED_SOURCE_VERBATIM",
+   "reference": "FSRI-B19"
+  },
+  {
+   "approved_by": "quotes.py verification under owner mandate FSRI-B19",
+   "change_category": "A",
+   "content_sha256": "674d2fe6223de745c16eb3e6562911e7c5ad53878be926b73791c25de85eec7a",
+   "date": "2026-12-04",
+   "entry_id": "FSRI-TOOL-GIGI",
+   "kind": "PUBLISHED_SOURCE_VERBATIM",
+   "reference": "FSRI-B19"
+  },
+  {
+   "approved_by": "quotes.py verification under owner mandate FSRI-B19",
+   "change_category": "A",
+   "content_sha256": "1a74dfea46cd64fd88329c9c5ce7ef0b57bef007a83a9b1f3480036266553432",
+   "date": "2026-12-04",
+   "entry_id": "FSRI-TOOL-HL-CALC",
+   "kind": "PUBLISHED_SOURCE_VERBATIM",
+   "reference": "FSRI-B19"
+  },
+  {
+   "approved_by": "quotes.py verification under owner mandate FSRI-B19",
+   "change_category": "A",
+   "content_sha256": "ae795cebd08b0b4c184d39a04113405977a91e5af8de99c1b9ccb494adc658d8",
+   "date": "2026-12-04",
+   "entry_id": "FSRI-TOOL-PF-INDEX",
+   "kind": "PUBLISHED_SOURCE_VERBATIM",
+   "reference": "FSRI-B19"
+  },
+  {
+   "approved_by": "quotes.py verification under owner mandate FSRI-B19",
+   "change_category": "A",
+   "content_sha256": "bf7e772d447eee6ab01c358d93fb0f92371a7bebc0aabdc435dc93bb6f1b4540",
+   "date": "2026-12-04",
+   "entry_id": "FSRI-TOOL-POLLSHIFT",
+   "kind": "PUBLISHED_SOURCE_VERBATIM",
+   "reference": "FSRI-B19"
+  },
+  {
+   "approved_by": "quotes.py verification under owner mandate FSRI-B19",
+   "change_category": "A",
+   "content_sha256": "2165b85761ffa5d96b6a99a4ea5379178700979f040970a0973c3b5c3dab203a",
+   "date": "2026-12-04",
+   "entry_id": "FSRI-TOOL-SCIENCE",
+   "kind": "PUBLISHED_SOURCE_VERBATIM",
+   "reference": "FSRI-B19"
+  },
+  {
+   "approved_by": "quotes.py verification under owner mandate FSRI-B19",
+   "change_category": "A",
+   "content_sha256": "8e58d5084f5add82cdc4d8d55b5ff4088400056a6c183529f19b6d3a50b63d5c",
+   "date": "2026-12-04",
+   "entry_id": "FSRI-TOOL-VOTESHIFT",
+   "kind": "PUBLISHED_SOURCE_VERBATIM",
+   "reference": "FSRI-B19"
+  },
+  {
+   "approved_by": "quotes.py verification under owner mandate FSRI-B19",
+   "change_category": "C",
+   "content_sha256": "044e4665ef6902b648c5132c08276a8de940490963b29015e9e5badb9201681f",
+   "date": "2026-12-04",
+   "entry_id": "FSRI-WRK-BREAKING-DEMOCRACY",
+   "kind": "PUBLISHED_SOURCE_VERBATIM",
+   "reference": "FSRI-B19"
+  },
+  {
+   "approved_by": "quotes.py verification under owner mandate FSRI-B19",
+   "change_category": "C",
+   "content_sha256": "88bb55280f51090c9ee0f9cd9997f76d2b90cc8c912a9d0d00fc02ce6de7364f",
+   "date": "2026-12-04",
+   "entry_id": "FSRI-WRK-VITAL-SIGNS",
+   "kind": "PUBLISHED_SOURCE_VERBATIM",
+   "reference": "FSRI-B19"
   }
  ],
  "rule": "Each approval is bound to the SHA-256 of the entry's public content (policy.content_hash). A changed entry needs a new approval. Kinds: OWNER_DECISION (recorded only by the owner with tools/approve_content.py), PUBLISHED_SOURCE_VERBATIM (recorded by tools/record_verbatim_approvals.py only when quotes.py proves every text field is quoted word for word from a published source), AUTOMATED_FLOW (recorded by the sync engine for an active flow).",

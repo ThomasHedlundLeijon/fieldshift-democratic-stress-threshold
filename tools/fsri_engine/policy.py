@@ -37,6 +37,19 @@ def content_hash(entry):
     return sha256_obj(public_content(entry))
 
 
+# Interface text (website/content/<lang>/site.json) is approved like a registry entry: as an owner
+# decision (category F) bound to the SHA-256 of the file's public content.
+INTERFACE_IDS = {"en": "FSRI-UI-EN", "sv": "FSRI-UI-SV"}
+
+
+def interface_entry(lang, text):
+    """Pseudo registry entry for the interface text of one language (owner decision only)."""
+    entry = dict(text)
+    entry["id"] = INTERFACE_IDS[lang]
+    entry["change_category"] = "F"
+    return entry
+
+
 def load_policy():
     return read_json(REGISTRY / "policy.json")
 
