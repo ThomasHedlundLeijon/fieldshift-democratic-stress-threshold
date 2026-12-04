@@ -259,7 +259,12 @@ class T05_Blocking(unittest.TestCase):
         self.assertFalse(policy.decide(e2, "production", flow, INACTIVE, quotes.verify_entry).publish)
         ai = owner_approval(e, approved_by="Claude (assessment)")
         self.assertFalse(policy.decide(e, "production", ai, INACTIVE, quotes.verify_entry).publish)
+        # The real policy now carries the FSRI-B19 mandate and the interface text is
+        # approved, so take the mandate away and put the text back in review:
+        # production must then refuse to build.
         b = Builder("production", TMP / "prod")
+        b.policy = INACTIVE
+        b.text = {lang: dict(t, publication_status="OWNER_REVIEW") for lang, t in b.text.items()}
         self.assertRaises(BuildBlocked, b.build)
 
     def test_22_changed_content_old_approval_blocked(self):
