@@ -1,7 +1,7 @@
 {
  "schema": "fsri-content/1",
  "lang": "sv",
- "publication_status": "OWNER_REVIEW",
+ "publication_status": "APPROVED_FOR_PUBLICATION",
  "note": "Gränssnittstext och sidintroduktioner. Institutets namn och tagline är beslutade (FSRI-B08, FSRI-B14). Introduktionen är ägarens föreslagna formulering i FSRI-WEB-AUTOMATION-001 avsnitt 10. Övrig text är ny och väntar på ägarens granskning.",
  "nav": {"home": "Startsida", "research": "Forskning", "publications": "Publikationer", "data_tools": "Data och verktyg",
          "methodology": "Metodologi", "about": "Om institutet"},

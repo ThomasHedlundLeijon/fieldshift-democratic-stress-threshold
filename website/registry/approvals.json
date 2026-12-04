@@ -91,6 +91,15 @@
    "reference": "FSRI-B19"
   },
   {
+   "approved_by": "Thomas Hedlund Leijon",
+   "change_category": "B",
+   "content_sha256": "ebebd6d8b28a380df4de505bc8fc98f212542bd445088448fadcbd97eeb84d36",
+   "date": "2026-12-04",
+   "entry_id": "FSRI-FC-2026-12-05-GMB-PRESIDENTIAL",
+   "kind": "OWNER_DECISION",
+   "reference": "FSRI-B19"
+  },
+  {
    "approved_by": "quotes.py verification under owner mandate FSRI-B19",
    "change_category": "C",
    "content_sha256": "6ca8e9ba2a828a0eae9426b9c4194385f559aa5c2338784eb2214da738e3746f",
@@ -280,6 +289,24 @@
    "reference": "FSRI-B17"
   },
   {
+   "approved_by": "Thomas Hedlund Leijon",
+   "change_category": "B",
+   "content_sha256": "86b8e645281bbfa6b49d1097da87e40b81465e60c5bf778ef1b44b9252f89389",
+   "date": "2026-12-04",
+   "entry_id": "FSRI-PUB-CAPACITYSHIFT-CASEBOOK",
+   "kind": "OWNER_DECISION",
+   "reference": "FSRI-B19"
+  },
+  {
+   "approved_by": "Thomas Hedlund Leijon",
+   "change_category": "B",
+   "content_sha256": "400cb457a776e5c671fcbb337e51c122159ed7135c8960a4ec4824fbf4ebebf5",
+   "date": "2026-12-04",
+   "entry_id": "FSRI-PUB-VOTESHIFT-SE-2026",
+   "kind": "OWNER_DECISION",
+   "reference": "FSRI-B19"
+  },
+  {
    "approved_by": "quotes.py verification under owner mandate FSRI-B19",
    "change_category": "A",
    "content_sha256": "39f1864dfca9d87100d8e5f023fe9c5c60bfb50d7e604ec243dc4aa97dcf9659",
@@ -295,6 +322,15 @@
    "date": "2026-12-04",
    "entry_id": "FSRI-STM-HOW-WE-WORK",
    "kind": "PUBLISHED_SOURCE_VERBATIM",
+   "reference": "FSRI-B19"
+  },
+  {
+   "approved_by": "Thomas Hedlund Leijon",
+   "change_category": "E",
+   "content_sha256": "f4bbd274630082bf1b23eb1c74413cf0592877f3e107cfbd35ec42ad26315553",
+   "date": "2026-12-04",
+   "entry_id": "FSRI-STM-HOW-WE-WORK",
+   "kind": "OWNER_DECISION",
    "reference": "FSRI-B19"
   },
   {
@@ -316,6 +352,15 @@
    "reference": "FSRI-B19"
   },
   {
+   "approved_by": "Thomas Hedlund Leijon",
+   "change_category": "F",
+   "content_sha256": "a694e000096c8f51d09619298d5ee22005582fe759ad2b73c220e02dac6e1d36",
+   "date": "2026-12-04",
+   "entry_id": "FSRI-STM-MISSION",
+   "kind": "OWNER_DECISION",
+   "reference": "FSRI-B19"
+  },
+  {
    "approved_by": "quotes.py verification under owner mandate FSRI-B19",
    "change_category": "C",
    "content_sha256": "2e93b4d453ae0eaec81e19a614ca6441e423b5364fb0fb793905b935027659b3",
@@ -331,6 +376,15 @@
    "date": "2026-12-04",
    "entry_id": "FSRI-STM-PRINCIPLE",
    "kind": "PUBLISHED_SOURCE_VERBATIM",
+   "reference": "FSRI-B19"
+  },
+  {
+   "approved_by": "Thomas Hedlund Leijon",
+   "change_category": "F",
+   "content_sha256": "5ed7276d9fc71d16dd6817f198bad135605ed53b9de959a52bc7ee03e0419a58",
+   "date": "2026-12-04",
+   "entry_id": "FSRI-STM-PRINCIPLE",
+   "kind": "OWNER_DECISION",
    "reference": "FSRI-B19"
   },
   {
@@ -352,12 +406,30 @@
    "reference": "FSRI-B19"
   },
   {
+   "approved_by": "Thomas Hedlund Leijon",
+   "change_category": "E",
+   "content_sha256": "0db1f4774b67e6472bad317beef1784500dcf5d1e3ebb52c913f131cbf0a863f",
+   "date": "2026-12-04",
+   "entry_id": "FSRI-STM-REGISTRY",
+   "kind": "OWNER_DECISION",
+   "reference": "FSRI-B19"
+  },
+  {
    "approved_by": "quotes.py verification under owner mandate FSRI-B19",
    "change_category": "E",
    "content_sha256": "e179e20579dd39522094c1895fec7ef007c15edf258089577c64a755ef3932e0",
    "date": "2026-12-04",
    "entry_id": "FSRI-STM-RULES",
    "kind": "PUBLISHED_SOURCE_VERBATIM",
+   "reference": "FSRI-B19"
+  },
+  {
+   "approved_by": "Thomas Hedlund Leijon",
+   "change_category": "E",
+   "content_sha256": "e179e20579dd39522094c1895fec7ef007c15edf258089577c64a755ef3932e0",
+   "date": "2026-12-04",
+   "entry_id": "FSRI-STM-RULES",
+   "kind": "OWNER_DECISION",
    "reference": "FSRI-B19"
   },
   {
@@ -379,12 +451,30 @@
    "reference": "FSRI-B19"
   },
   {
+   "approved_by": "Thomas Hedlund Leijon",
+   "change_category": "F",
+   "content_sha256": "a4487afc974cb7526f93b2b427b922345304f33b144250766b3d50524f139c4e",
+   "date": "2026-12-04",
+   "entry_id": "FSRI-STM-VISION",
+   "kind": "OWNER_DECISION",
+   "reference": "FSRI-B19"
+  },
+  {
    "approved_by": "quotes.py verification under owner mandate FSRI-B19",
    "change_category": "F",
    "content_sha256": "cddfa8bba1c8a7b63986cb34e5a49f6be180aba30b6a5343394e0f93064e1de3",
    "date": "2026-12-04",
    "entry_id": "FSRI-STM-WHO",
    "kind": "PUBLISHED_SOURCE_VERBATIM",
+   "reference": "FSRI-B19"
+  },
+  {
+   "approved_by": "Thomas Hedlund Leijon",
+   "change_category": "F",
+   "content_sha256": "cddfa8bba1c8a7b63986cb34e5a49f6be180aba30b6a5343394e0f93064e1de3",
+   "date": "2026-12-04",
+   "entry_id": "FSRI-STM-WHO",
+   "kind": "OWNER_DECISION",
    "reference": "FSRI-B19"
   },
   {
@@ -466,6 +556,24 @@
    "date": "2026-12-04",
    "entry_id": "FSRI-TOOL-VOTESHIFT",
    "kind": "PUBLISHED_SOURCE_VERBATIM",
+   "reference": "FSRI-B19"
+  },
+  {
+   "approved_by": "Thomas Hedlund Leijon",
+   "change_category": "F",
+   "content_sha256": "a31c4507e78171e8ac9ba3b3f5246a44fa34ce19140f0319402fd3934078818c",
+   "date": "2026-12-04",
+   "entry_id": "FSRI-UI-EN",
+   "kind": "OWNER_DECISION",
+   "reference": "FSRI-B19"
+  },
+  {
+   "approved_by": "Thomas Hedlund Leijon",
+   "change_category": "F",
+   "content_sha256": "cba5425d71f0b2e8d90dfe3b6d4d53d480a398f41c4db34558f52bf5ab48c5c6",
+   "date": "2026-12-04",
+   "entry_id": "FSRI-UI-SV",
+   "kind": "OWNER_DECISION",
    "reference": "FSRI-B19"
   },
   {

@@ -1,7 +1,7 @@
 {
  "schema": "fsri-content/1",
  "lang": "en",
- "publication_status": "OWNER_REVIEW",
+ "publication_status": "APPROVED_FOR_PUBLICATION",
  "note": "Interface text and page introductions. Institute name and tagline are decided (FSRI-B08, FSRI-B14). The introduction is the owner's proposed wording from FSRI-WEB-AUTOMATION-001 section 10. Everything else is new wording for owner review.",
  "nav": {"home": "Home", "research": "Research", "publications": "Publications", "data_tools": "Data & Tools",
          "methodology": "Methodology", "about": "About"},
