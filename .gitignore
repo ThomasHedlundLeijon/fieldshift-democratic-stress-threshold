@@ -3,3 +3,5 @@ __pycache__/
 *.pyo
 .pytest_cache/
 pollshift/data_store/
+site-manifest.json
+quality-gate-report.json
