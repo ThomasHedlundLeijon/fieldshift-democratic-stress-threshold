@@ -44,3 +44,7 @@ summary{cursor:pointer;font-weight:bold}
 footer{background:#191919;color:#f4f0e7;padding:1.1rem 0}
 footer a{color:inherit}
 @media(max-width:42rem){.bar .wrap{align-items:flex-start}.bar nav a,.actions a{padding-block:.55rem}.prose .table-scroll table{min-width:34rem}}
+/* FSRI word logo: "FieldShift" with only "Shift" gold, then "Research Institute"; stacked on narrow screens. */
+.brand{color:#f0ece4;font-weight:700}.bar a.brand{color:#f0ece4}.wm-shift{color:#e8c96e}
+footer a.brand{color:#f0ece4;font-family:"Libre Baskerville",Georgia,serif;font-weight:700}
+@media(max-width:42rem){.bar .wm-ri{display:block;font-family:"Source Sans 3",system-ui,sans-serif;font-weight:600;font-size:.62em;text-transform:uppercase;letter-spacing:.24em;color:#c8c2b6;margin-top:.2em}}

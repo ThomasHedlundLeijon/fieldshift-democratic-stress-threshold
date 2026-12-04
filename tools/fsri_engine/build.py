@@ -16,7 +16,7 @@ from . import ENGINE_VERSION
 from . import policy as pol
 from . import quotes
 from . import registry as regmod
-from .components import (Ctx, empty, entry_links, footer, header, kind_badge, link, maturity_badge, page_head,
+from .components import (Ctx, empty, wordmark, entry_links, footer, header, kind_badge, link, maturity_badge, page_head,
                          preview_mark, programme_card, project_card, section, simple_card)
 from .sanitize import esc, site_config
 from .util import CONTENT, LANGS, REGISTRY, ROOT, TEMPLATES, ASSETS, WEBSITE, read_json, run_lock, sha256_bytes, sha256_obj
@@ -239,7 +239,7 @@ class Builder:
         t = ctx.t["pages"]["home"]
         inst = self.site["institute"]
         hero = (f'<div class="hero"><div class="container"><p class="eyebrow">{esc(inst["tagline"])}</p>'
-                f'<h1>{esc(inst["name"])}</h1><p class="lead">{esc(t["intro"])}</p></div></div>')
+                f'{wordmark("h1")}<p class="lead">{esc(t["intro"])}</p></div></div>')
         parts = [hero]
         inst_body = self.stm(ctx, "FSRI-STM-INSTITUTE") + self.stm(ctx, "FSRI-STM-PROGRAMMES")
         inst_body += self.cards(ctx, self.visible("programmes"), programme_card)
