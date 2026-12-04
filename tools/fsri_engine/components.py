@@ -76,7 +76,7 @@ def header(ctx, alt_path):
     return (
         '<header class="site-header"><div class="container">'
         f'<a class="brand" href="{ctx.href(ctx.page_url("index"))}">'
-        f'<span class="brand-name">{esc(inst["name"])}</span>'
+        f'{wordmark("span")}'
         f'<span class="brand-tagline">{esc(inst["tagline"])}</span></a>'
         f'<button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">{esc(t["ui"]["menu"])}</button>'
         f'<nav id="site-nav" class="site-nav" aria-label="{esc(t["ui"]["main_nav"])}"><ul>{"".join(items)}</ul></nav>'
@@ -86,12 +86,25 @@ def header(ctx, alt_path):
     )
 
 
+WORDMARK = ("Field", "Shift", " Research Institute")
+
+
+def wordmark(tag):
+    """The FSRI word logo: "FieldShift" as one word with only "Shift" in gold, then "Research Institute".
+
+    Used wherever the institute appears in logo position (site header, footer). The full name
+    "Field Shift Research Institute" (FSRI-B08) stays in titles, metadata and running text.
+    """
+    a, b, c = WORDMARK
+    return f'<{tag} class="brand-name wordmark">{esc(a)}<span class="wordmark-shift">{esc(b)}</span>{esc(c)}</{tag}>'
+
+
 def footer(ctx):
     t, site = ctx.t, ctx.site
     inst = site["institute"]
     return (
         '<footer class="site-footer"><div class="container">'
-        f'<div><p class="brand-name">{esc(inst["name"])}</p><p class="brand-tagline">{esc(inst["tagline"])}</p>'
+        f'<div>{wordmark("p")}<p class="brand-tagline">{esc(inst["tagline"])}</p>'
         f'<p>{esc(t["ui"]["footer_note"])}</p></div>'
         f'<div><p><strong>{esc(t["ui"]["contact"])}</strong></p><p>{esc(site["contact"]["display"])}</p>'
         f'<p>{link(ctx, site["repository_url"], t["ui"]["repository"])}</p></div>'
