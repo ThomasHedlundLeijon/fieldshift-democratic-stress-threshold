@@ -13,7 +13,8 @@ Checks:
   a11y        every <img> has an alt attribute; <html lang> is set (WCAG 2.2: 1.1.1, 3.1.1)
   identity    no university or school affiliation names anywhere (decision FSRI-B05)
   language    index.html links to index_sv.html and back (section 9)
-  institute   start pages name "Field Shift Research Institute" and "Expanding Humanity's Atlas" (FSRI-B08)
+  institute   start pages name "FieldShift Research Institute" and "Expanding Humanity's Atlas", and never
+              write the two-word form "Field Shift" (FSRI-B16, which replaces the name form in FSRI-B08)
   separation  no identifiers of other organisations; the pattern comes from the environment variable
               FSRI_SEPARATION_PATTERN (a GitHub Actions secret), so this public repository never lists
               them. Locally the owner runs 00_Styrning/kontrollera_separation.py instead. Reviewed false
@@ -177,11 +178,13 @@ def main():
     missing = []
     for name in ("index.html", "index_sv.html"):
         text = (ROOT / name).read_text(encoding="utf-8") if (ROOT / name).exists() else ""
-        for needle in ("Field Shift Research Institute", "Expanding Humanity"):
+        for needle in ("FieldShift Research Institute", "Expanding Humanity"):
             if needle.lower() not in text.lower():
                 missing.append(f"{name}: '{needle}' missing")
+        for m in re.finditer(r"Field[\s\-]+[Ss]hift", text):
+            missing.append(f"{name}: two-word form '{m.group(0)}' (FSRI-B16)")
     missing = known_filter("institute", missing)
-    checks["institute"] = result("FAIL" if missing else "PASS", "institute name and tagline (FSRI-B08)", missing)
+    checks["institute"] = result("FAIL" if missing else "PASS", "institute name, tagline and one-word FieldShift (FSRI-B16)", missing)
     pattern = os.environ.get("FSRI_SEPARATION_PATTERN", "")
     if not pattern:
         checks["separation"] = result("BLOCKED", "FSRI_SEPARATION_PATTERN is not set; run kontrollera_separation.py locally")

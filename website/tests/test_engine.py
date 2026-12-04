@@ -97,7 +97,7 @@ class T01_Identity(unittest.TestCase):
     def test_01_name_and_tagline_both_languages(self):
         for p in ("index.html", "index_sv.html", "about.html", "about_sv.html"):
             html = page(p)
-            self.assertIn("Field Shift Research Institute", html, p)
+            self.assertIn("FieldShift Research Institute", html, p)
             self.assertIn("Expanding Humanity&#x27;s Atlas", html, p)
 
 
@@ -483,6 +483,41 @@ def _chrome():
     for p in sorted(base.glob("chromium_headless_shell-*/*/headless_shell.exe")) + sorted(base.glob("chromium-*/*/chrome.exe")):
         return str(p)
     return shutil.which("chromium") or shutil.which("google-chrome")
+
+
+class T07b_NameForm(unittest.TestCase):
+    """FSRI-B16: FieldShift is one word, marked with a raised trademark sign."""
+
+    def test_two_word_form_fails_the_gate(self):
+        self.assertEqual(REPORT["checks"]["name_form"]["status"], "PASS", REPORT["checks"]["name_form"]["items"])
+        s = tampered_site("t16a")
+        (s / "about.html").write_text(page("about.html").replace("</main>", "<p>Field Shift Research Institute</p></main>"),
+                                      encoding="utf-8")
+        rewrite_manifest(s)
+        res = gate.run(s, PROTECTED_BEFORE)["checks"]["name_form"]
+        self.assertEqual(res["status"], "FAIL")
+        self.assertTrue(any("about.html" in i for i in res["items"]))
+
+    def test_start_pages_carry_name_and_tagline(self):
+        for p in ("index.html", "index_sv.html"):
+            html = page(p)
+            self.assertIn("FieldShift Research Institute", html, p)
+            self.assertNotRegex(html, r"Field[ -]Shift")
+
+    def test_trademark_in_logo_and_first_mention(self):
+        from fsri_engine.components import mark_first_mention, wordmark
+        self.assertIn('Shift</span><sup class="tm">™</sup>', wordmark("span"))
+        out, changed = mark_first_mention('<header><p>FieldShift</p></header><p>See FieldShift.org and the FieldShift idea, '
+                                          'FieldShift again.</p>')
+        self.assertTrue(changed)
+        self.assertEqual(out.count("™"), 1)
+        self.assertIn('the FieldShift<sup class="tm">™</sup> idea', out)
+        self.assertEqual(mark_first_mention(out), (out, False))
+        self.assertIn("© 2026 FieldShift.org", page("about.html"))
+
+    def test_verbatim_accepts_only_the_name_form(self):
+        self.assertEqual(quotes.normalise("Field Shift Research Institute"), quotes.normalise("FieldShift™ Research Institute"))
+        self.assertNotEqual(quotes.normalise("Field Shift Research Institute"), quotes.normalise("FieldShift Research Centre"))
 
 
 class T08_Browser(unittest.TestCase):

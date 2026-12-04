@@ -204,6 +204,31 @@ def check_content(site, generated, legacy, cfg):
     return out
 
 
+TWO_WORD_NAME = re.compile(r"Field[\s\-]+[Ss]hift")
+INSTITUTE_NAME, TAGLINE = "FieldShift Research Institute", "Expanding Humanity's Atlas"
+
+
+def check_name_form(site, generated, legacy, allow):
+    """FSRI-B16: FieldShift is one word everywhere, and both start pages carry the institute name and tagline.
+
+    The archived start pages from 2026-12-02 are frozen and are only counted, never changed.
+    """
+    archived = set(allow["archived_copies"].values())
+    live = [p for p in generated + legacy if p not in archived]
+    hits = scan_text(site, live, TWO_WORD_NAME)
+    frozen = scan_text(site, sorted(archived), TWO_WORD_NAME)
+    missing = []
+    for name in ("index.html", "index_sv.html"):
+        text = (site / name).read_text(encoding="utf-8") if (site / name).exists() else ""
+        plain = re.sub(r"<[^>]+>", "", text).replace("™", "").replace("&#x27;", "'").replace("&#39;", "'")
+        for needle in (INSTITUTE_NAME, TAGLINE):
+            if needle not in plain:
+                missing.append(f"{name}: '{needle}' missing")
+    status = "FAIL" if hits or missing else "PASS"
+    return result(status, f"FieldShift written as one word (FSRI-B16); {len(frozen)} two-word forms in frozen archives",
+                  missing + hits)
+
+
 def check_verbatim(reg, approvals=None, policy_doc=None):
     from . import policy as pol
     approvals = pol.load_approvals() if approvals is None else approvals
@@ -332,6 +357,7 @@ def run(site_dir, protected_before=None):
     from .sanitize import site_config
     checks.update(check_content(site, generated, legacy, site_config()))
     checks["verbatim"] = check_verbatim(reg)
+    checks["name_form"] = check_name_form(site, generated, legacy, allow)
     url_res, rows = url_matrix(site, allow, ids.get("index.html", set()), ids.get("index_sv.html", set()))
     checks["url_compatibility"] = url_res
     checks["research_integrity"] = check_integrity(protected_before if protected_before is not None else protected_hashes(), site)

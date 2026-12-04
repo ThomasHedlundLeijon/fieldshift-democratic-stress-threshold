@@ -82,6 +82,8 @@ p { margin: 0 0 var(--space-4); max-width: var(--measure); }
 /* Word logo (brand book): "Field" and "Research Institute" light, only "Shift" gold. Libre Baskerville when installed locally. */
 .wordmark { font-family: "Libre Baskerville", var(--font-serif); font-weight: 700; color: #f0ece4; letter-spacing: -0.01em; }
 .wordmark-shift { color: var(--gold-light); }
+/* Trademark sign (FSRI-B16): discreetly raised, never changes the line height. */
+sup.tm { font-size: 0.42em; font-weight: 400; vertical-align: baseline; position: relative; top: -1.05em; margin-left: 0.06em; line-height: 0; letter-spacing: 0; }
 /* Stacked variant (dark background): second line in small spaced sans-serif capitals. */
 .wordmark--stacked .wordmark-ri { display: block; font-family: var(--font-sans); font-weight: 600; font-size: 0.62em; text-transform: uppercase; letter-spacing: 0.24em; color: #c8c2b6; margin-top: 0.2em; }
 .brand-tagline { font-family: var(--font-serif); font-style: italic; color: var(--gold-light); font-size: var(--step--1); }

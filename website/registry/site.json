@@ -1,6 +1,6 @@
 {
  "schema": "fsri-registry/site/1",
- "institute": {"name": "Field Shift Research Institute", "short": "FSRI", "tagline": "Expanding Humanity's Atlas",
+ "institute": {"name": "FieldShift Research Institute", "short": "FSRI", "tagline": "Expanding Humanity's Atlas",
                "domain": "fieldshift.org", "basis": "FSRI-B08, FSRI-B14 (Ä-4)"},
  "base_url": "https://fieldshift.org/",
  "languages": {"en": {"suffix": "", "html_lang": "en", "primary": true}, "sv": {"suffix": "_sv", "html_lang": "sv"}},

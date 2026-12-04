@@ -14,12 +14,18 @@ from .util import ROOT, REGISTRY, read_json, sha256_file
 
 WS = re.compile(r"\s+")
 TAG = re.compile(r"<[^>]+>")
+# FSRI-B16: the name is always written "FieldShift" (one word). Text the owner published earlier as
+# "Field Shift" is compared in the one-word form. Only the name form and the trademark sign are mapped;
+# any other change to the words still fails.
+NAME_FORM = re.compile(r"Field[\s\-]+[Ss]hift")
+TM = "™"
 
 
 def normalise(text):
     text = html.unescape(text)
     text = text.replace(" ", " ").replace(" ", " ").replace(" ", " ")
-    return WS.sub(" ", text).strip()
+    text = text.replace(TM, "")
+    return NAME_FORM.sub("FieldShift", WS.sub(" ", text)).strip()
 
 
 @lru_cache(maxsize=None)
