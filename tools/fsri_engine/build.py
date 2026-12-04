@@ -426,17 +426,19 @@ class Builder:
                   .replace('<link rel="canonical" href="https://fieldshift.org/404.html">\n', ""))
 
     # ---------- legacy ----------
-    def git_bytes(self, path):
-        res = subprocess.run(["git", "-C", str(ROOT), "show", f"{self.git_ref}:{path}"], capture_output=True)
+    def git_bytes(self, path, ref=None):
+        ref = ref or self.git_ref
+        res = subprocess.run(["git", "-C", str(ROOT), "show", f"{ref}:{path}"], capture_output=True)
         if res.returncode:
-            raise BuildBlocked(f"allowlisted file {path} is not in {self.git_ref}: {res.stderr.decode(errors='ignore').strip()}")
+            raise BuildBlocked(f"allowlisted file {path} is not in {ref}: {res.stderr.decode(errors='ignore').strip()}")
         return res.stdout
 
     def legacy(self):
         for path in self.allow["files"]:
             self.emit(path, self.git_bytes(path))
+        # Archived start pages are the dated versions that were live at the baseline, not later edits.
         for src, dst in sorted(self.allow["archived_copies"].items()):
-            self.emit(dst, self.git_bytes(src))
+            self.emit(dst, self.git_bytes(src, self.allow["baseline_commit"]))
 
     # ---------- run ----------
     def build(self):

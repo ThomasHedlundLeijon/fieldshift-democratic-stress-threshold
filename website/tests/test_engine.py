@@ -131,6 +131,10 @@ class T02_Structure(unittest.TestCase):
         self.assertGreater(len(rows), 200)
         self.assertEqual([r["old"] for r in rows if not r["ok"]], [])
         self.assertTrue((SITE / "start-2026-12-02.html").exists())
+        for src, dst in read_json(WEBSITE / "publish_allowlist.json")["archived_copies"].items():
+            base = subprocess.run(["git", "-C", str(ROOT), "show", f"{BASELINE_MAIN}:{src}"],
+                                  capture_output=True, check=True).stdout
+            self.assertEqual((SITE / dst).read_bytes(), base, f"{dst} must be the baseline {src}, byte for byte")
 
     def test_07_anchors_and_relative_links(self):
         self.assertEqual(REPORT["checks"]["html"]["status"], "PASS", REPORT["checks"]["html"]["items"])
