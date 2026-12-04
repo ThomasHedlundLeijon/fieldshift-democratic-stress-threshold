@@ -16,7 +16,9 @@ Checks:
   institute   start pages name "Field Shift Research Institute" and "Expanding Humanity's Atlas" (FSRI-B08)
   separation  no identifiers of other organisations; the pattern comes from the environment variable
               FSRI_SEPARATION_PATTERN (a GitHub Actions secret), so this public repository never lists
-              them. Locally the owner runs 00_Styrning/kontrollera_separation.py instead.
+              them. Locally the owner runs 00_Styrning/kontrollera_separation.py instead. Reviewed false
+              positives in website/separation_exceptions.json pass only while the file's SHA-256 and
+              match count are exactly as recorded.
   vsworld     the VS-WORLD lock files still match their SHA-256 (python vsworld.py verify)
   manifest    writes a SHA-256 manifest of every published file (site-manifest.json)
 """
@@ -74,6 +76,39 @@ class Page(HTMLParser):
 
 def result(status, detail, items=None):
     return {"status": status, "detail": detail, "items": (items or [])[:200], "count": len(items or [])}
+
+
+SEPARATION_EXCEPTIONS_FILE = ROOT / "website" / "separation_exceptions.json"
+
+
+def load_separation_exceptions(path=None):
+    """Reviewed false positives, shared with the website gate (tools/fsri_engine/gate.py)."""
+    path = path or SEPARATION_EXCEPTIONS_FILE
+    return json.loads(path.read_text(encoding="utf-8"))["files"] if path.exists() else {}
+
+
+def separation_hits(files, rx, exceptions, root=None):
+    """Return (hard, reviewed). A file listed in `exceptions` is a reviewed false positive only if its
+    SHA-256 and its number of matches are exactly as recorded; any edit or any extra match is a FAIL."""
+    root = root or ROOT
+    hard, reviewed = [], []
+    for p in files:
+        if p.stat().st_size >= 50_000_000:
+            continue
+        data = p.read_bytes()
+        n = sum(1 for _ in rx.finditer(data.decode("utf-8", "ignore")))
+        if not n:
+            continue
+        rel = p.relative_to(root).as_posix()
+        ex = exceptions.get(rel)
+        # Hash as committed (LF): a Windows checkout with core.autocrlf turns LF into CRLF in the working
+        # copy. A blob that itself contains CRLF gets a different hash here, so it fails closed.
+        digest = hashlib.sha256(data.replace(b"\r\n", b"\n")).hexdigest()
+        if ex and ex.get("matches") == n and ex.get("sha256") == digest:
+            reviewed.append(f"{rel}: {n} reviewed false positives, hash-locked ({ex.get('status', '?')})")
+        else:
+            hard.append(f"{rel}: {n} matches")
+    return hard, reviewed
 
 
 def main():
@@ -152,9 +187,10 @@ def main():
         checks["separation"] = result("BLOCKED", "FSRI_SEPARATION_PATTERN is not set; run kontrollera_separation.py locally")
     else:
         rx = re.compile(pattern, re.IGNORECASE)
-        hits = [p.relative_to(ROOT).as_posix() for p in files
-                if p.stat().st_size < 50_000_000 and rx.search(p.read_bytes().decode("utf-8", "ignore"))]
-        checks["separation"] = result("FAIL" if hits else "PASS", "no cross-organisation identifiers", hits)
+        hard, reviewed = separation_hits(files, rx, load_separation_exceptions())
+        checks["separation"] = result("FAIL" if hard else "PASS",
+                                      f"no cross-organisation identifiers; {len(reviewed)} hash-locked reviewed false positives",
+                                      hard + reviewed)
     vs = subprocess.run([sys.executable, "-I", "vsworld.py", "verify"], cwd=ROOT / "voteshift-world",
                         capture_output=True, text=True)
     checks["vsworld"] = result("PASS" if vs.returncode == 0 and vs.stdout.strip().endswith("True") else "FAIL",
