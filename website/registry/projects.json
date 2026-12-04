@@ -219,16 +219,16 @@
    "programme": "FSRI-PRG-001",
    "kind": "mathematical-model",
    "order": 110,
-   "name": {"en": "The Hexagon law", "sv": "Hexagonens lag"},
+   "name": {"en": "The Hexagon principle", "sv": "Hexagonens princip"},
    "maturity_code": "PARTLY_WITHDRAWN",
    "maturity_label": {"en": "Hypothesis · partly withdrawn", "sv": "Hypotes · delvis tillbakadragen"},
    "summary": {
     "en": "The √3 geometry is exact mathematics. Universal numerical collapse thresholds are not supported by the evidence and are kept only as competing candidates to be tested. Several earlier claims have been withdrawn.",
     "sv": "Geometrin med √3 är exakt matematik. Universella numeriska kollapsgränser stöds inte av underlaget och behålls bara som konkurrerande kandidater att pröva. Flera tidigare påståenden har dragits tillbaka."
    },
-   "verbatim": ["name.en", "name.sv", "maturity_label.en", "maturity_label.sv", "summary.en", "summary.sv"],
+   "verbatim": ["maturity_label.en", "maturity_label.sv", "summary.en", "summary.sv"],
    "source_refs": ["fieldshift-org-2026-12-02"],
-   "publication_status": "PUBLISHED",
+   "publication_status": "OWNER_REVIEW",
    "change_category": "C",
    "last_verified": "2026-12-04"
   },
