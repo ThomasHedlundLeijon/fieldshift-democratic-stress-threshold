@@ -1,0 +1,14 @@
+{
+ "schema": "fsri-registry/zenodo-allowlist/1",
+ "rule": "Only these verified FSRI concept records are read. No search by author name. A new version of a listed concept is added automatically (category B). A record outside this list is never published automatically.",
+ "api": "https://zenodo.org/api/records/",
+ "concepts": [
+  {"concept_recid": "24530793", "concept_doi": "10.5281/zenodo.24530793", "series_id": "FSRI-PUB-CAPACITYSHIFT-CASEBOOK",
+   "project": "FSRI-PRJ-CAPACITYSHIFT", "known_versions": ["24530794", "24531159"], "verified": "2026-12-04",
+   "evidence": "FSRI-INFRA-001 fas B: 19 av 19 filer kontrollerade mot Zenodos MD5; FSRI-B01"},
+  {"concept_recid": "22128982", "concept_doi": "10.5281/zenodo.22128982", "series_id": "FSRI-PUB-VOTESHIFT-SE-2026",
+   "project": "FSRI-PRJ-VOTESHIFT", "known_versions": ["22131202"], "verified": "2026-12-04",
+   "evidence": "FSRI-INFRA-001 fas B: record.json och filer kontrollerade"}
+ ],
+ "expected_creators": ["Hedlund Leijon, Thomas"]
+}

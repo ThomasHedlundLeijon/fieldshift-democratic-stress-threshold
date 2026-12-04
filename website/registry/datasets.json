@@ -1,0 +1,83 @@
+{
+ "schema": "fsri-registry/datasets/1",
+ "entries": [
+  {
+   "id": "FSRI-DATA-COUNTRY-SCORES",
+   "type": "dataset",
+   "order": 10,
+   "project": "FSRI-PRJ-DEMSHIFT",
+   "url": "fieldshift-country-scores.csv",
+   "name": {
+    "en": "fieldshift-country-scores.csv",
+    "sv": "fieldshift-country-scores.csv"
+   },
+   "source_refs": [],
+   "format": "CSV",
+   "checksum_from": "fieldshift-country-scores.csv",
+   "publication_status": "OWNER_REVIEW",
+   "change_category": "A",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "id": "FSRI-DATA-COUNTRIES",
+   "type": "dataset",
+   "order": 20,
+   "project": "FSRI-PRJ-DEMSHIFT",
+   "url": "countries.json",
+   "name": {
+    "en": "countries.json",
+    "sv": "countries.json"
+   },
+   "format": "JSON",
+   "checksum_from": "countries.json",
+   "source_refs": [],
+   "publication_status": "OWNER_REVIEW",
+   "change_category": "A",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "id": "FSRI-DATA-EARLY-WARNING",
+   "type": "dataset",
+   "order": 30,
+   "project": "FSRI-PRJ-DEMSHIFT",
+   "url": "data/early_warning_results.csv",
+   "name": {
+    "en": "data/early_warning_results.csv",
+    "sv": "data/early_warning_results.csv"
+   },
+   "format": "CSV",
+   "checksum_from": "data/early_warning_results.csv",
+   "source_refs": [],
+   "publication_status": "OWNER_REVIEW",
+   "change_category": "A",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "id": "FSRI-DATA-REPOSITORY",
+   "type": "dataset",
+   "order": 40,
+   "project": "FSRI-PRJ-DEMSHIFT",
+   "url": "https://github.com/ThomasHedlundLeijon/fieldshift-democratic-stress-threshold",
+   "name": {
+    "en": "Code and data",
+    "sv": "Kod och data"
+   },
+   "summary": {
+    "en": "The public GitHub repository: scripts, thresholds, locked forecasts and scores.",
+    "sv": "Det öppna förrådet på GitHub: skript, gränsvärden, låsta prognoser och resultat."
+   },
+   "verbatim": [
+    "name.en",
+    "name.sv",
+    "summary.en",
+    "summary.sv"
+   ],
+   "source_refs": [
+    "fieldshift-org-2026-12-02"
+   ],
+   "publication_status": "PUBLISHED",
+   "change_category": "A",
+   "last_verified": "2026-12-04"
+  }
+ ]
+}

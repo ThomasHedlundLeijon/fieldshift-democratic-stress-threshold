@@ -1,0 +1,159 @@
+"""Shared web components (layer 5). Every dynamic value passes through esc() or safe_href()."""
+from .sanitize import esc, safe_href
+
+EXTERNAL_MARK = '<span aria-hidden="true"> ↗</span>'
+
+
+class Ctx:
+    """Rendering context for one page in one language."""
+
+    def __init__(self, lang, text, page_key, path, site, preview, build_info):
+        self.lang, self.t, self.page_key, self.path, self.site = lang, text, page_key, path, site
+        self.preview, self.build_info = preview, build_info
+        depth = path.count("/")
+        self.root = "../" * depth
+        self.dir = path.rsplit("/", 1)[0] if "/" in path else ""
+
+    def ui(self, key):
+        return self.t["ui"][key]
+
+    def href(self, target):
+        """Link to a site-relative target (from the site root) or an allowlisted external URL."""
+        if target.startswith(("https://", "mailto:", "#")):
+            return safe_href(target)
+        return safe_href(self.root + target, self.dir)
+
+    def page_url(self, base, lang=None):
+        lang = lang or self.lang
+        suffix = self.site["languages"][lang]["suffix"]
+        return f"{base}{suffix}.html"
+
+    def bi(self, value):
+        return value.get(self.lang) if isinstance(value, dict) else value
+
+
+def preview_mark(ctx, decision):
+    if decision is not None and decision.preview_only:
+        return (f' <span class="preview-mark" title="{esc(ctx.ui("preview_mark_title"))}">'
+                f'{esc(ctx.ui("preview_mark"))}</span>')
+    return ""
+
+
+def link(ctx, url, label, url_sv=None, cls=""):
+    target = url_sv if (ctx.lang == "sv" and url_sv) else url
+    ext = target.startswith("https://")
+    extra = f' class="{esc(cls)}"' if cls else ""
+    if ext:
+        return (f'<a href="{ctx.href(target)}"{extra} rel="noopener">{esc(label)}{EXTERNAL_MARK}'
+                f'<span class="visually-hidden"> ({esc(ctx.ui("external"))})</span></a>')
+    return f'<a href="{ctx.href(target)}"{extra}>{esc(label)}</a>'
+
+
+def badge(text, code):
+    return f'<span class="badge m-{esc(code)}">{esc(text)}</span>'
+
+
+def kind_badge(ctx, kind):
+    return f'<span class="badge kind">{esc(ctx.t["kinds"].get(kind, kind))}</span>'
+
+
+def maturity_badge(ctx, entry):
+    label = entry.get("maturity_label")
+    text = ctx.bi(label) if label else ctx.t["maturity"].get(entry.get("maturity_code", ""), "")
+    return badge(text, entry.get("maturity_code", "UNLABELLED")) if text else ""
+
+
+def header(ctx, alt_path):
+    t = ctx.t
+    items = []
+    for key in ctx.site["nav"]:
+        base = ctx.site["pages"][key]
+        url = ctx.page_url(base)
+        current = ' aria-current="page"' if key == ctx.page_key else ""
+        items.append(f'<li><a href="{ctx.href(url)}"{current}>{esc(t["nav"][key])}</a></li>')
+    inst = ctx.site["institute"]
+    other = t["ui"]["other_language_code"]
+    return (
+        '<header class="site-header"><div class="container">'
+        f'<a class="brand" href="{ctx.href(ctx.page_url("index"))}">'
+        f'<span class="brand-name">{esc(inst["name"])}</span>'
+        f'<span class="brand-tagline">{esc(inst["tagline"])}</span></a>'
+        f'<button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">{esc(t["ui"]["menu"])}</button>'
+        f'<nav id="site-nav" class="site-nav" aria-label="{esc(t["ui"]["main_nav"])}"><ul>{"".join(items)}</ul></nav>'
+        f'<p class="lang-switch"><a href="{ctx.href(alt_path)}" hreflang="{esc(other)}" lang="{esc(other)}">'
+        f'{esc(t["ui"]["other_language"])}</a></p>'
+        '</div></header>'
+    )
+
+
+def footer(ctx):
+    t, site = ctx.t, ctx.site
+    inst = site["institute"]
+    return (
+        '<footer class="site-footer"><div class="container">'
+        f'<div><p class="brand-name">{esc(inst["name"])}</p><p class="brand-tagline">{esc(inst["tagline"])}</p>'
+        f'<p>{esc(t["ui"]["footer_note"])}</p></div>'
+        f'<div><p><strong>{esc(t["ui"]["contact"])}</strong></p><p>{esc(site["contact"]["display"])}</p>'
+        f'<p>{link(ctx, site["repository_url"], t["ui"]["repository"])}</p></div>'
+        f'<div><p class="meta">{esc(t["ui"]["built"])}: {esc(ctx.build_info["registry_digest"][:12])}</p>'
+        f'<p class="meta">fieldshift.org</p></div>'
+        '</div></footer>'
+    )
+
+
+def page_head(ctx, title, lead=None, crumbs=None):
+    bc = ""
+    if crumbs:
+        lis = "".join(f'<li><a href="{ctx.href(u)}">{esc(lbl)}</a></li>' for lbl, u in crumbs)
+        bc = (f'<nav class="breadcrumb" aria-label="{esc(ctx.ui("breadcrumb"))}"><ol>{lis}'
+              f'<li aria-current="page">{esc(title)}</li></ol></nav>')
+    lead_html = f'<p class="lead">{esc(lead)}</p>' if lead else ""
+    return f'<div class="page-head"><div class="container">{bc}<h1>{esc(title)}</h1>{lead_html}</div></div>'
+
+
+def section(sid, heading, body, lead=None, extra_ids=()):
+    aliases = "".join(f'<span id="{esc(a)}"></span>' for a in extra_ids)
+    lead_html = f'<p class="lead">{esc(lead)}</p>' if lead else ""
+    hid = f"{sid}-h"
+    return (f'<section class="section" id="{esc(sid)}" aria-labelledby="{esc(hid)}">{aliases}<div class="container">'
+            f'<div class="section-head"><h2 id="{esc(hid)}">{esc(heading)}</h2></div>{lead_html}{body}</div></section>')
+
+
+def empty(ctx):
+    return f'<p class="meta">{esc(ctx.ui("no_items"))}</p>'
+
+
+def entry_links(ctx, entry):
+    out = []
+    for lk in entry.get("links", []):
+        out.append(link(ctx, lk["url"], ctx.t["links"].get(lk["label_key"], lk["label_key"]), lk.get("url_sv")))
+    return f'<p class="card-links">{" ".join(out)}</p>' if out else ""
+
+
+def project_card(ctx, entry, decision, heading="h3"):
+    cls = "card is-preview" if decision.preview_only else "card"
+    caveat = f'<p class="caveat">{esc(ctx.bi(entry["caveat"]))}</p>' if entry.get("caveat") else ""
+    return (f'<article class="{cls}" id="{esc(entry["id"].lower())}">'
+            f'<div class="card-meta">{maturity_badge(ctx, entry)}{kind_badge(ctx, entry.get("kind", ""))}</div>'
+            f'<{heading}>{esc(ctx.bi(entry["name"]))}{preview_mark(ctx, decision)}</{heading}>'
+            f'<p>{esc(ctx.bi(entry["summary"]))}</p>{caveat}{entry_links(ctx, entry)}</article>')
+
+
+def programme_card(ctx, entry, decision):
+    cls = "card programme is-preview" if decision.preview_only else "card programme"
+    url = ctx.page_url(f"programmes/{entry['slug']}")
+    return (f'<article class="{cls}" id="{esc(entry["id"].lower())}">'
+            f'<p class="eyebrow">{esc(ctx.bi(entry["status_label"]))}</p>'
+            f'<h3><a href="{ctx.href(url)}">{esc(ctx.bi(entry["name"]))}</a>{preview_mark(ctx, decision)}</h3>'
+            f'<p>{esc(ctx.bi(entry["summary"]))}</p></article>')
+
+
+def simple_card(ctx, entry, decision, body_html=""):
+    cls = "card is-preview" if decision.preview_only else "card"
+    url = entry.get("url_sv") if ctx.lang == "sv" and entry.get("url_sv") else entry.get("url")
+    title = esc(ctx.bi(entry["name"]))
+    heading = f'<a href="{ctx.href(url)}">{title}</a>' if url and not url.startswith("https://") else (
+        link(ctx, url, ctx.bi(entry["name"])) if url else title)
+    summary = f'<p>{esc(ctx.bi(entry["summary"]))}</p>' if entry.get("summary") else ""
+    return (f'<article class="{cls}" id="{esc(entry["id"].lower())}"><h3>{heading}{preview_mark(ctx, decision)}</h3>'
+            f'{summary}{body_html}</article>')

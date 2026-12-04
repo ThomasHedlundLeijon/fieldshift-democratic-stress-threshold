@@ -1,0 +1,69 @@
+# FSRI Website Engine: production deployment (FSRI-WEB-AUTOMATION-001). INACTIVE.
+# It runs only when ALL of these hold, none of which is true today:
+#   1. the repository variable FSRI_PRODUCTION_AUTHORIZED is 'true' (set only by the owner, after an owner decision);
+#   2. the owner starts it by hand with the artifact digest of an approved release candidate;
+#   3. the 'production' environment's required reviewer (the owner) approves the run;
+#   4. Pages is switched to "GitHub Actions" as source (today it serves the main branch directly).
+# The digest that is deployed must equal the digest the owner approved; otherwise the run stops.
+name: FSRI Website Deploy (inactive)
+
+on:
+  workflow_dispatch:
+    inputs:
+      artifact_digest:
+        description: "Artifact digest of the approved production build (64 hex characters)"
+        required: true
+        type: string
+
+permissions:
+  contents: read
+
+concurrency:
+  group: fsri-website-deploy
+  cancel-in-progress: false
+
+jobs:
+  build:
+    if: ${{ vars.FSRI_PRODUCTION_AUTHORIZED == 'true' && github.ref == 'refs/heads/main' }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    env:
+      SOURCE_DATE_EPOCH: "1764806400"
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7
+        with:
+          python-version: "3.12"
+      - name: Production build (approved entries only) and gate
+        env:
+          FSRI_SEPARATION_PATTERN: ${{ secrets.FSRI_SEPARATION_PATTERN }}
+        run: python -I tools/gate_website.py --build production --site _site --out website-gate-report.json
+      - name: Deploy only the digest the owner approved
+        env:
+          EXPECTED: ${{ inputs.artifact_digest }}
+        run: |
+          python -I tools/release.py verify --target _site
+          ACTUAL=$(python -I -c "import json;print(json.load(open('_site/build-manifest.json'))['artifact_digest'])")
+          test "$ACTUAL" = "$EXPECTED" || { echo "digest $ACTUAL is not the approved $EXPECTED"; exit 1; }
+      - uses: actions/configure-pages@45bfe0192ca1faeb007ade9deae92b16b8254a0d # v6.0.0
+      - uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
+        with:
+          path: _site
+
+  deploy:
+    needs: build
+    if: ${{ vars.FSRI_PRODUCTION_AUTHORIZED == 'true' }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: production
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1

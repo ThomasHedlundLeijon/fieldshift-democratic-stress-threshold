@@ -1,0 +1,253 @@
+{
+ "entries": [
+  {
+   "change_category": "B",
+   "concept_doi": "10.5281/zenodo.22128982",
+   "concept_recid": "22128982",
+   "creators": [
+    "Hedlund Leijon, Thomas"
+   ],
+   "id": "FSRI-PUB-VOTESHIFT-SE-2026",
+   "kind": "dataset",
+   "last_verified": "2026-08-27",
+   "license": "cc-by-4.0",
+   "name": {
+    "en": "VoteShift: Swedish Election Forecast Engine — Prospective Forecast Archive 2026",
+    "sv": "VoteShift: Swedish Election Forecast Engine — Prospective Forecast Archive 2026"
+   },
+   "project": "FSRI-PRJ-VOTESHIFT",
+   "publication_status": "PUBLISHED",
+   "series_id": "FSRI-PUB-VOTESHIFT-SE-2026",
+   "source_refs": [],
+   "type": "publication",
+   "versions": [
+    {
+     "doi": "10.5281/zenodo.22128983",
+     "files": [
+      {
+       "checksum": "md5:b3ef63ef278c57771b57a55eab19ce8a",
+       "key": "README_ZENODO_UPLOAD.txt",
+       "size": 751
+      },
+      {
+       "checksum": "md5:5908b6f80ebfe48a1314856fbe6d4c85",
+       "key": "SHA256_MANIFEST.json",
+       "size": 1447
+      },
+      {
+       "checksum": "md5:ed975e49777868b89ecc8a932234196e",
+       "key": "VoteShift_2026_Current_Frozen_Forecast_2026-08-27.pdf",
+       "size": 3570
+      },
+      {
+       "checksum": "md5:026eef0a599b0aaad4b642068ddab7f9",
+       "key": "VoteShift_2026_Prospective_Forecast_Ledger_through_2026-08-27.pdf",
+       "size": 3790
+      },
+      {
+       "checksum": "md5:7074d36b17f48e16c48a77fde01f2475",
+       "key": "VoteShift_2026_Prospective_Validation_Protocol_v1.0.docx",
+       "size": 42264
+      },
+      {
+       "checksum": "md5:0afbd0754372da34756108e7d7f833f1",
+       "key": "VoteShift_2026_Prospective_Validation_Protocol_v1.0.pdf",
+       "size": 145520
+      },
+      {
+       "checksum": "md5:a739d8898fd0041b8b369589d2164840",
+       "key": "VoteShift_Forecast_Precision_Ladder_v1.0.svg",
+       "size": 3878
+      },
+      {
+       "checksum": "md5:81dec7dfc5cf98f84e6e4e05d08fe63e",
+       "key": "VoteShift_RELEASE_LEDGER_through_2026-08-27.csv",
+       "size": 1459
+      },
+      {
+       "checksum": "md5:7bb67ce45d9544318754c8b3da261632",
+       "key": "VoteShift_Release_2026-08-20_party_forecast.csv",
+       "size": 464
+      },
+      {
+       "checksum": "md5:8391b159695d0e92c15dc628fa480164",
+       "key": "VoteShift_Release_2026-08-25_party_forecast.csv",
+       "size": 467
+      },
+      {
+       "checksum": "md5:382d0725fb0e240996c1f04c40b93622",
+       "key": "VoteShift_Release_2026-08-26_party_forecast.csv",
+       "size": 462
+      },
+      {
+       "checksum": "md5:0170005e5a56390843dd11bbfd627022",
+       "key": "VoteShift_Release_2026-08-27_party_forecast.csv",
+       "size": 473
+      },
+      {
+       "checksum": "md5:db1b08a06653ffcb041b89e5680bbd9b",
+       "key": "Zenodo_FILE_INVENTORY.csv",
+       "size": 1650
+      }
+     ],
+     "latest": false,
+     "publication_date": "2026-08-27",
+     "recid": "22128983",
+     "title": "VoteShift: Swedish Election Forecast Engine — Prospective Forecast Archive 2026",
+     "version": "1.0"
+    },
+    {
+     "doi": "10.5281/zenodo.22131202",
+     "files": [
+      {
+       "checksum": "md5:6d36c633bc5fad30a2509177282bc669",
+       "key": "README_ZENODO_UPLOAD_v2.0.txt",
+       "size": 642
+      },
+      {
+       "checksum": "md5:711ce073bd012e3e9a592163f42c63a3",
+       "key": "SHA256_MANIFEST_v2.0.json",
+       "size": 1622
+      },
+      {
+       "checksum": "md5:c13815623ea578fd545a8c3d6e959eb9",
+       "key": "VoteShift_2026_Current_Frozen_Forecast_2026-08-27_0841_Riks_Sentio.pdf",
+       "size": 3342
+      },
+      {
+       "checksum": "md5:63b18bf0fe2fa863b3564b3c2fce4799",
+       "key": "VoteShift_2026_Prospective_Forecast_Ledger_through_2026-08-27_0841.pdf",
+       "size": 3449
+      },
+      {
+       "checksum": "md5:7074d36b17f48e16c48a77fde01f2475",
+       "key": "VoteShift_2026_Prospective_Validation_Protocol_v1.0.docx",
+       "size": 42264
+      },
+      {
+       "checksum": "md5:0afbd0754372da34756108e7d7f833f1",
+       "key": "VoteShift_2026_Prospective_Validation_Protocol_v1.0.pdf",
+       "size": 145520
+      },
+      {
+       "checksum": "md5:a739d8898fd0041b8b369589d2164840",
+       "key": "VoteShift_Forecast_Precision_Ladder_v1.0.svg",
+       "size": 3878
+      },
+      {
+       "checksum": "md5:04b553c39903d5b4af118ed415984094",
+       "key": "VoteShift_RELEASE_LEDGER_through_2026-08-27_0841.csv",
+       "size": 1816
+      },
+      {
+       "checksum": "md5:7bb67ce45d9544318754c8b3da261632",
+       "key": "VoteShift_Release_2026-08-20_party_forecast.csv",
+       "size": 464
+      },
+      {
+       "checksum": "md5:8391b159695d0e92c15dc628fa480164",
+       "key": "VoteShift_Release_2026-08-25_party_forecast.csv",
+       "size": 467
+      },
+      {
+       "checksum": "md5:382d0725fb0e240996c1f04c40b93622",
+       "key": "VoteShift_Release_2026-08-26_party_forecast.csv",
+       "size": 462
+      },
+      {
+       "checksum": "md5:4cef9939c2cc4301f7c94c1edf72257b",
+       "key": "VoteShift_Release_2026-08-27_0841_Riks_Sentio_party_forecast.csv",
+       "size": 465
+      },
+      {
+       "checksum": "md5:0170005e5a56390843dd11bbfd627022",
+       "key": "VoteShift_Release_2026-08-27_party_forecast.csv",
+       "size": 473
+      },
+      {
+       "checksum": "md5:e0cc7c895c2e5d20168950af888644fb",
+       "key": "Zenodo_FILE_INVENTORY_v2.0.csv",
+       "size": 1495
+      }
+     ],
+     "latest": true,
+     "publication_date": "2026-08-27",
+     "recid": "22131202",
+     "title": "VoteShift: Swedish Election Forecast Engine — Prospective Forecast Archive 2026",
+     "version": "2.0"
+    }
+   ]
+  },
+  {
+   "change_category": "B",
+   "concept_doi": "10.5281/zenodo.24530793",
+   "concept_recid": "24530793",
+   "creators": [
+    "Hedlund Leijon, Thomas"
+   ],
+   "id": "FSRI-PUB-CAPACITYSHIFT-CASEBOOK",
+   "kind": "publication",
+   "last_verified": "2026-11-25",
+   "license": "cc-by-4.0",
+   "name": {
+    "en": "CapacityShift Casebook: Six Testable Cases on Formal Opportunity and Realised Capacity / sex prövbara fall (Edition 1 / utgåva 1)",
+    "sv": "CapacityShift Casebook: Six Testable Cases on Formal Opportunity and Realised Capacity / sex prövbara fall (Edition 1 / utgåva 1)"
+   },
+   "project": "FSRI-PRJ-CAPACITYSHIFT",
+   "publication_status": "PUBLISHED",
+   "series_id": "FSRI-PUB-CAPACITYSHIFT-CASEBOOK",
+   "source_refs": [],
+   "type": "publication",
+   "versions": [
+    {
+     "doi": "10.5281/zenodo.24530794",
+     "files": [
+      {
+       "checksum": "md5:2b0c690352abff6ca8461fce0c99a9fc",
+       "key": "CapacityShift_Casebook_v1.0.pdf",
+       "size": 530939
+      },
+      {
+       "checksum": "md5:1ba754e257c965926c3ba1bd1d72c4be",
+       "key": "CapacityShift_Casebook_v1.0_markdown.zip",
+       "size": 34223
+      }
+     ],
+     "latest": false,
+     "publication_date": "2026-11-25",
+     "recid": "24530794",
+     "title": "CapacityShift Casebook: Six Testable Cases on Formal Opportunity and Realised Capacity / sex prövbara fall (Edition 1 / utgåva 1)",
+     "version": "1"
+    },
+    {
+     "doi": "10.5281/zenodo.24531159",
+     "files": [
+      {
+       "checksum": "md5:2b0c690352abff6ca8461fce0c99a9fc",
+       "key": "CapacityShift_Casebook_v1.0.pdf",
+       "size": 530939
+      },
+      {
+       "checksum": "md5:194c4f706d480738ac978c165e8cd408",
+       "key": "CapacityShift_Casebook_v2.0_EN.pdf",
+       "size": 530273
+      },
+      {
+       "checksum": "md5:05b838d15a5b8dbf3cc8be88b8facf54",
+       "key": "CapacityShift_Casebook_v2.0_markdown_sv_en.zip",
+       "size": 68135
+      }
+     ],
+     "latest": true,
+     "publication_date": "2026-11-25",
+     "recid": "24531159",
+     "title": "CapacityShift Casebook: Six Testable Cases on Formal Opportunity and Realised Capacity / sex prövbara fall (Edition 1 / utgåva 1)",
+     "version": "2.0 (English translation added)"
+    }
+   ]
+  }
+ ],
+ "generated_by": "tools/sync_publications.py",
+ "note": "Generated from the Zenodo allowlist. Do not edit by hand.",
+ "schema": "fsri-registry/publications/1"
+}

@@ -1,0 +1,961 @@
+FieldShift – Early warning for democracy / Tidig varning för demokrati
+Your pathDin väg
+Start hereBörja här
+The waterfallVattenfallet
+Researchers: 5 minForskare: 5 min
+Living systemsLevande system
+DemShift
+VoteShift
+ScorecardFacit
+ResearchForskningen
+DomainsOmråden
+Open LabÖppet labb
+Models & codeModeller och kod
+For youFör dig
+Open scienceÖppen vetenskap
+PublicationsPublikationer
+Read furtherLäs vidare
+GlossaryOrdlista
+The bookBoken
+The instituteInstitutet
+AboutOm
+English
+Svenska
+Open research on democratic changeÖppen forskning om demokratisk förändring
+Democracies break faster than they mend.Demokratier går sönder fortare än de lagas.
+FieldShift measures that asymmetry, watches for the warning signs in 163 countries, and tests its own forecasts in public, before the results are known.FieldShift mäter den asymmetrin, håller utkik efter varningstecknen i 163 länder och prövar sina egna prognoser öppet, innan utfallet är känt.
+Open the Early Warning dashboardÖppna dashboarden för tidig varning ↗
+Find your way inHitta din väg in
+4.7 yrs4,7 år
+average length of a democratic declinegenomsnittlig längd på ett demokratiskt förfall
+8.3 yrs8,3 år
+average length of a recoverygenomsnittlig längd på en återhämtning
+163
+countries monitored, 2010–2025länder som följs, 2010–2025
+The asymmetry: decline and recovery
+A schematic line: democracy level falls over about 4.7 years, then climbs back over about 8.3 years.
+0
+5
+10
+14
+yearsår
+highhög
+lowlåg
+democracy leveldemokratinivå
+4.7 yrs down4,7 år ner
+8.3 yrs back up8,3 år upp igen
+What you see:Det här ser du: a democracy falling (red) and climbing back (green). What it means: the way back takes almost twice as long as the way down. The curve is schematic; the durations are averages of V-Dem's episodes of regime change since 1900 (Lührmann & Lindberg 2019 and later releases), and time runs to scale.en demokrati som faller (rött) och klättrar tillbaka (grönt). Det betyder: vägen tillbaka tar nästan dubbelt så lång tid som vägen ner. Kurvan är schematisk; längderna är medelvärden för V-Dems episoder av regimförändring sedan 1900 (Lührmann och Lindberg 2019 och senare versioner), och tidsaxeln är skalenlig.
+▶ Play again▶ Spela igen
+Welcome · find your way inVälkommen · hitta din väg in
+Can we see a democracy start to crack, early enough to do something about it?Går det att se en demokrati börja spricka, tidigt nog för att göra något åt det?
+That is the question FieldShift is trying to answer, out in the open. Here you can follow the warning signs in 163 countries, see every forecast that has been written down before the result was known, and check for yourself how it turned out. You do not have to take anyone’s word for it: the data, the code and the dates are all public.Det är frågan FieldShift försöker besvara, helt öppet. Här kan du följa varningstecknen i 163 länder, se varje prognos som skrevs ned innan resultatet var känt, och själv kontrollera hur det gick. Du behöver inte lita på någon: data, kod och datum är offentliga.
+01
+Locked before, checked afterLåst före, kontrollerat efter
+Forecasts are written down with a time stamp before the outcome exists. Afterwards they are scored, misses included.Prognoser skrivs ned med tidsstämpel innan utfallet finns. Efteråt poängsätts de, missarna också.
+02
+Honest about what worksÄrligt om vad som fungerar
+Every result carries a label: established, result, hypothesis or open question. Negative results stay on the page.Varje resultat har en etikett: etablerat, resultat, hypotes eller öppen fråga. Negativa resultat ligger kvar på sidan.
+03
+Built to be questionedByggt för att ifrågasättas
+Run the experiments, rerun the code, or try to prove a claim wrong. That is the whole point.Kör experimenten, kör om koden eller försök visa att ett påstående är fel. Det är hela poängen.
+Who are you? Pick a pathVem är du? Välj en väg
+🌍CuriousNyfiken🎒PupilElev📚StudentStudent🧑‍🏫TeacherLärare📰JournalistJournalist🔬ResearcherForskare🏛️Decision-makerBeslutsfattare
+What you see:Det här ser du: someone with ten minutes and a cup of tea, finding out why the news about democracy keeps sounding the same.någon med tio minuter och en kopp te som tar reda på varför nyheterna om demokrati låter likadana gång på gång.Why it is for you:Därför är det för dig: you do not need any background. Every picture and chart here explains itself in plain words.du behöver inga förkunskaper. Varje bild och diagram här förklarar sig självt med vanliga ord.AI-generated illustrationAI-genererad illustration
+Your route if you are curiousDin väg om du är nyfiken
+The vase: why breaking is faster than mendingVasen: varför det går fortare att krossa än att laga3 minutes3 minuter
+Living systems: the same pattern in forests and bodiesLevande system: samma mönster i skogar och kroppar3 minutes3 minuter
+Real stories: Poland, Hungary and othersVerkliga berättelser: Polen, Ungern med flera4 minutes4 minuter
+Look up your own countrySlå upp ditt eget land ↗2 minutes2 minuter
+What you see:Det här ser du: a pupil exploring the world map for a civics assignment: which countries are green, and which are turning red? The map in the picture is illustrative, not real data.en elev som utforskar världskartan till en uppgift i samhällskunskap: vilka länder är gröna, och vilka håller på att bli röda? Kartan i bilden är en illustration, inte verkliga data.Why it is for you:Därför är det för dig: the colours, the vase and the short words make a big question easy to explain in class.färgerna, vasen och de korta orden gör en stor fråga lätt att förklara i klassen.AI-generated illustrationAI-genererad illustration
+Your route as pupilDin väg som elev
+Start with the vaseBörja med vasen3 minutes3 minuter
+The four zones: from green to redDe fyra zonerna: från grönt till rött4 minutes4 minuter
+Find your country on the mapHitta ditt land på kartan ↗3 minutes3 minuter
+Words you can use in your answerOrd du kan använda i ditt svar2 minutes2 minuter
+What you see:Det här ser du: a student turning an open question into a thesis, with real data and code that can be rerun.en student som gör en öppen fråga till en uppsats, med riktiga data och kod som går att köra om.Why it is for you:Därför är det för dig: everything is open: data, formulas and code. The hypothesis board lists questions nobody has answered yet.allt är öppet: data, formler och kod. Hypotestavlan listar frågor som ingen har besvarat ännu.AI-generated illustrationAI-genererad illustration
+Your route as studentDin väg som student
+FieldShift in five minutesFieldShift på fem minuter5 minutes5 minuter
+The research and its status labelsForskningen och dess statusetiketter8 minutes8 minuter
+Open Lab: run the experiments yourselfÖppet labb: kör experimenten själv10 minutes10 minuter
+Study apps and reading listStudieappar och läslistaas long as you likeså länge du vill
+What you see:Det här ser du: a teacher using the fall-and-recovery chart to start a discussion, while groups compare two countries.en lärare som använder kurvan över fall och återhämtning för att starta en diskussion, medan grupper jämför två länder.Why it is for you:Därför är det för dig: ready-made pictures, interactive charts and study apps in two languages, with real data behind every number.färdiga bilder, interaktiva diagram och studieappar på två språk, med riktiga data bakom varje siffra.AI-generated illustrationAI-genererad illustration
+Your route as teacherDin väg som lärare
+The vase as a lesson openerVasen som lektionsstart5 minutes5 minuter
+Play the years: Poland, Hungary and SwedenSpela upp åren: Polen, Ungern och Sverige10 minutes10 minuter
+Classroom game: where should the warning line be?Klassövning: var ska varningsgränsen ligga?15 minutes15 minuter
+Study apps with quizzesStudieappar med frågorone lessonen lektion
+What you see:Det här ser du: a journalist checking a country’s score and its source before an election piece.en journalist som kontrollerar ett lands värde och källa inför en valartikel.Why it is for you:Därför är det för dig: every number has a source and a date, and every claim has an honest status label, so you can quote it correctly.varje siffra har källa och datum, och varje påstående har en ärlig statusetikett, så att du kan citera rätt.AI-generated illustrationAI-genererad illustration
+Your route as journalistDin väg som journalist
+The main results and the weak pointsHuvudresultaten och de svaga punkterna5 minutes5 minuter
+The scorecard: what was forecast and how it wentFacit: vad som förutsades och hur det gick4 minutes4 minuter
+Country values and how to read the zonesLandvärden och hur zonerna ska läsas4 minutes4 minuter
+Glossary for correct wordingOrdlista för rätt formuleringar2 minutes2 minuter
+What you see:Det här ser du: researchers going through a risk map together: questioning it, testing it and improving it.forskare som tillsammans går igenom en riskkarta: ifrågasätter den, prövar den och förbättrar den.Why it is for you:Därför är det för dig: locked forecasts to evaluate, open code and data, and a clear line between what holds and what does not.låsta prognoser att utvärdera, öppen kod och data och en tydlig gräns mellan vad som håller och vad som inte gör det.AI-generated illustrationAI-genererad illustration
+Your route as researcherDin väg som forskare
+Five-minute brief with the evidence ladderFemminuterssammanfattning med beläggstegen5 minutes5 minuter
+Scorecard of every locked testFacit över varje låst test5 minutes5 minuter
+Replicate us, and publish what you findReplikera oss, och publicera vad du hittar15 minutes15 minuter
+Models, formulas and codeModeller, formler och kodas neededvid behov
+What you see:Det här ser du: officials and analysts asking where to look closer, and how early it is worth acting. The map in the picture is illustrative, not real data.tjänstepersoner och analytiker som frågar var de ska titta närmare, och hur tidigt det lönar sig att agera. Kartan i bilden är en illustration, inte verkliga data.Why it is for you:Därför är det för dig: a framework for warning signs, false alarms and missed events, with honest numbers on how often warnings are right.ett ramverk för varningssignaler, falsklarm och missade händelser, med ärliga siffror på hur ofta varningarna stämmer.AI-generated illustrationAI-genererad illustration
+Your route as decision-makerDin väg som beslutsfattare
+Why timing decides the costVarför tidpunkten avgör kostnaden3 minutes3 minuter
+Which institutional layer gives way firstVilket institutionellt lager som ger vika först5 minutes5 minuter
+False alarms versus missed crisesFalsklarm mot missade kriser5 minutes5 minuter
+How often the warnings were rightHur ofta varningarna stämde4 minutes4 minuter
+WhoVem
+What you get hereDet här får du här
+Start withBörja med
+Democracy researchersDemokratiforskare
+Forecasts that were locked before the outcome and can be checked by anyone, open code, and a clear line between what holds and what does not.Prognoser som låstes innan utfallet fanns och som vem som helst kan kontrollera, öppen kod och en tydlig gräns mellan det som håller och det som inte gör det.
+Five-minute briefFem minuter för forskare
+Methods and forecasting researchersMetod- och prognosforskare
+A working example of preregistered forecasting, where every model has to beat a simple “next year like this year”.Ett levande exempel på förregistrerade prognoser, där varje modell måste slå ett enkelt ”nästa år som i år”.
+Open LabÖppet labb
+Teachers and studentsLärare och studenter
+Study apps, experiments and a glossary that work straight away in teaching, in Swedish and English.Studieappar, experiment och en ordlista som fungerar direkt i undervisningen, på svenska och engelska.
+Study appsStudieappar
+JournalistsJournalister
+Clear explanations and honest status labels, so a headline can be both sharp and correct.Begripliga förklaringar och ärliga statusetiketter, så att en rubrik kan vara både skarp och korrekt.
+The scorecardFacit
+Think tanks, public agencies and aid organisationsTankesmedjor, myndigheter och biståndsorganisationer
+A shared language for warning signs, false alarms and missed events, and for when it pays to act early.Ett gemensamt språk för varningssignaler, falsklarm och missade händelser, och för när det lönar sig att agera tidigt.
+DemShiftDemShift
+Research fundersForskningsfinansiärer
+A transparent way of working, where plans, data and results, including the failures, are visible from the start.Ett genomskinligt arbetssätt, där planer, data och resultat, också misslyckandena, syns från början.
+Open scienceÖppen vetenskap
+What you see:Det här ser du: who FieldShift is useful for, and the best first stop for each group.vilka FieldShift är till nytta för, och det bästa första stoppet för varje grupp.What it means:Det betyder: the same research is presented at different depths, so a pupil and a professor can both start here.samma forskning visas på olika djup, så att både en elev och en professor kan börja här.
+Where can this lead?Vart kan det här leda?
+NowNuOpen toolsÖppna verktyg
+Lessons, articles and research questions built on open data. Anyone can start using it today.Lektioner, artiklar och forskningsfrågor byggda på öppna data. Vem som helst kan börja använda det i dag.
+1–3 years1–3 årA growing scorecardEtt växande facit
+Locked forecasts meet reality, one by one. Other researchers rerun the code. The results go to peer review.Låsta prognoser möter verkligheten, en i taget. Andra forskare kör om koden. Resultaten går till referentgranskning.
+Longer termPå längre siktTime to actTid att agera
+If the warnings hold, they can buy years in which a decline is cheaper to stop. If they do not, that is published too.Om varningarna håller kan de ge år då ett förfall är billigare att stoppa. Om de inte håller publiceras det också.
+What you see:Det här ser du: three steps from today’s open tools to a tested early warning.tre steg från dagens öppna verktyg till en prövad tidig varning.What it means:Det betyder: the value grows with time, because every forecast that is scored makes the picture clearer, whether it was right or wrong.värdet växer med tiden, eftersom varje prognos som poängsätts gör bilden tydligare, oavsett om den var rätt eller fel.
+How the site is organisedSå är webbplatsen ordnad
+UnderstandFörstå
+The idea, without prior knowledgeIdén, utan förkunskaper
+The vaseVasenLiving systemsLevande systemReal storiesVerkliga berättelserGlossaryOrdlista
+ExploreUtforska
+Countries, elections and other areasLänder, val och andra områden
+DemShift early warningDemShift tidig varningVoteShift electionsVoteShift valOther domainsAndra områden
+CheckKontrollera
+What holds, and how we knowVad som håller, och hur vi vet det
+Five-minute briefFem minuter för forskareScorecardFacitResearch statusForskningens statusModels and codeModeller och kod
+Take partDelta
+Test, replicate, read furtherPröva, replikera, läs vidare
+Open LabÖppet labbReplicate usReplikera ossPublicationsPublikationerAbout and contactOm och kontakt
+What you see:Det här ser du: the whole site on one map, in four groups from easiest to most demanding.hela webbplatsen på en karta, i fyra grupper från enklast till mest krävande.What it means:Det betyder: you can always jump straight to what you need; the menu at the top follows the same order.du kan alltid hoppa direkt till det du behöver; menyn högst upp följer samma ordning.
+Start here · 3 minutesBörja här · 3 minuter
+Like a vase: a second to break, an afternoon to glueSom en vas: en sekund att krossa, en eftermiddag att limma
+Modern democracies rarely fall with tanks in the street. They are taken apart piece by piece, through laws and appointments that each look legal. FieldShift helps you see that happening early, while it can still be stopped cheaply.Moderna demokratier faller sällan med stridsvagnar på gatan. De monteras ned bit för bit, genom lagar och utnämningar som var för sig ser lagliga ut. FieldShift hjälper dig att se det tidigt, medan det fortfarande går att stoppa till ett lågt pris.
+What you see:Det här ser du: a vase painted as the world. One side breaks in an instant; the gold seams show the slow work of gluing it back.en vas målad som världen. Ena sidan krossas på ett ögonblick, och guldfogarna visar det långsamma arbetet med att limma ihop den.
+AI-generated illustrationAI-genererad illustration
+Decline is fastFörfall går fort
+On average a democratic decline lasts about 4.7 years. A court, a public broadcaster or an election commission can be captured within a single term.I genomsnitt varar ett demokratiskt förfall ungefär 4,7 år. En domstol, ett public service-bolag eller en valmyndighet kan tas över under en enda mandatperiod.
+Recovery is slowÅterhämtning tar tid
+A recovery lasts about 8.3 years and has further to climb. Rules are locked in, people must be replaced and trust returns more slowly than law.En återhämtning varar ungefär 8,3 år och har längre att klättra. Regler har låsts fast, människor måste ersättas och förtroende kommer tillbaka långsammare än lagar.
+So timing is everythingDärför avgör tiden
+Every year of decline that is prevented saves several years of repair. That is why FieldShift builds early warnings, and checks them against what actually happens.Varje år av förfall som förhindras sparar flera års reparation. Därför bygger FieldShift tidiga varningar och kontrollerar dem mot vad som faktiskt händer.
+The intuition behind FieldShiftIntuitionen bakom FieldShift
+The waterfall and the political landscapeVattenfallet och det politiska landskapet
+A democracy is like a ball floating on water that runs down a staircase of basins. In the top basin it rests easily. As pressure builds, the water moves faster, and in a narrow passage a small push can carry the ball far down. Getting it back up takes much longer.En demokrati är som en boll som flyter på vatten som rinner nedför en trappa av bassänger. I den översta bassängen vilar den lätt. När trycket ökar rör sig vattnet fortare, och i en trång passage kan en liten knuff föra bollen långt ner. Att få upp den igen tar mycket längre tid.
+The waterfall principle
+Four basins step down from left to right: stability, drift, acceleration and collapse risk. A ball floats in each. Pressure flows downhill quickly; a dashed green arrow shows the slow climb back.
+1. Stability1. Stabilitet2. Drift2. Drift3. Acceleration3. Acceleration4. Collapse risk4. Kollapsrisk
+Pressure flows down fast: about 4.7 years from stability to the bottom basinTrycket rinner fort nedåt: ungefär 4,7 år från stabilitet till nedersta bassängen
+The climb back is slower: recovery takes about 8.3 years and has further to goVägen tillbaka är långsammare: återhämtningen tar ungefär 8,3 år och har längre att gå
+What you see:Det här ser du: four basins, from stability to collapse risk. The red text is the measured average speed of decline; the green dashed arrow is the slower way back.fyra bassänger, från stabilitet till kollapsrisk. Den röda texten är den uppmätta genomsnittliga takten för förfall; den gröna streckade pilen är den långsammare vägen tillbaka.What it means:Det betyder: the cheapest moment to act is in the upper basins, while everything still looks calm. The figures 4.7 and 8.3 years come from V-Dem’s Episodes of Regime Transformation.det billigaste tillfället att agera är i de övre bassängerna, medan allt fortfarande ser lugnt ut. Siffrorna 4,7 och 8,3 år kommer från V-Dems episoder av regimförändring.
+1. Stability1. StabilitetLow pressure, high capacity. Institutions absorb shocks.Lågt tryck, hög kapacitet. Institutionerna tar upp stötar.
+2. Drift2. DriftPressure builds slowly. Little seems to happen, but the ball moves toward the edge.Trycket byggs upp långsamt. Lite verkar hända, men bollen rör sig mot kanten.
+3. Acceleration3. AccelerationA narrow passage: small extra pressure gives large movement.En trång passage: lite extra tryck ger stor rörelse.
+4. Collapse risk4. KollapsriskThe flow overwhelms capacity. A new, lower equilibrium is hard to leave, but not impossible.Flödet överväldigar kapaciteten. Ett nytt, lägre jämviktsläge är svårt att ta sig ur, men inte omöjligt.
+Three things to watchTre saker att hålla ögonen på
+Volume: how much pressure there is. Level: how high it stands against capacity. Velocity: how fast it moves through institutions. The CDRS index measures the level; the change from year to year shows the velocity.Volym: hur mycket tryck det finns. Nivå: hur högt det står i förhållande till kapaciteten. Hastighet: hur fort det rör sig genom institutionerna. CDRS-indexet mäter nivån; förändringen från år till år visar hastigheten.
+Who creates the pressureVem som skapar trycket
+Leaders, parties, foreign actors and economic elites can add pressure, weaken capacity or speed up the flow. Courts, free media, norms and civil society slow it down.Ledare, partier, utländska aktörer och ekonomiska eliter kan öka trycket, försvaga kapaciteten eller öka flödet. Domstolar, fria medier, normer och civilsamhälle bromsar det.
+Why the way back is longVarför vägen tillbaka är lång
+A fall can start from one weak point. A recovery needs many things to improve together: institutions, trust, media, norms, the economy, the incentives of elites, shared knowledge and the order of reforms.Ett fall kan börja i en enda svag punkt. En återhämtning kräver att många saker förbättras samtidigt: institutioner, tillit, medier, normer, ekonomi, elitens drivkrafter, gemensam kunskap och ordningen på reformerna.
+The overview posterÖversiktsaffischen
+What you see:Det här ser du: the Field Shift Principle on one page. Choose the right window (from far horizon to micro view), describe the system by domain, scale, scope, resolution, time and topology, read the landscape in motion, act in a loop (perceive, interpret, decide, act, feedback, adapt) and validate before claiming (preregister, lock the model, test on held-out data, compare with null models).FieldShift-principen på en sida. Välj rätt fönster (från fjärran horisont till närbild), beskriv systemet efter domän, skala, omfång, upplösning, tid och topologi, läs landskapet i rörelse, agera i en slinga (uppfatta, tolka, besluta, agera, återkoppla, anpassa) och pröva innan du påstår något (förregistrera, lås modellen, testa på undanhållna data, jämför med nollmodeller).What it means:Det betyder: this is the overall picture of how FieldShift works: a way of looking at complex change, and a discipline for testing it. The left and lower parts describe the method. The water staircase on the right is the original illustration of the thresholds.det här är helhetsbilden av hur FieldShift arbetar: ett sätt att se på komplex förändring, och en disciplin för att pröva det. Den vänstra och nedre delen beskriver metoden. Vattentrappan till höger är den ursprungliga illustrationen av gränsvärdena.Read this first:Läs det här först: as the note at the bottom of the poster says, the thresholds in the water staircase and the key-constant boxes (κ = √3/8 ≈ 0.216, 0.433, 0.650, 0.707) are candidate boundaries derived from the hexagon, which must be validated empirically. So far they have not been supported or have been withdrawn, and the same applies to the recovery level 0.182 and the 3.2-year lead time from an earlier data series (see the hypothesis board in the Open Lab). The thresholds the site uses today are the CDRS warning level 0.26 and the lead-time threshold cL = 0.21, calibrated on 1996–2009. The pipeline’s “apply to 2010+” predates the decision to reserve 2010–2022 for the preregistered test FS-004; today those years are not used. The text in the poster is in English.som noten längst ner i affischen säger är gränserna i vattentrappan och i rutorna med konstanter (κ = √3/8 ≈ 0,216, 0,433, 0,650, 0,707) kandidatgränser härledda ur hexagonen, som måste valideras empiriskt. Hittills har de inte fått stöd eller har dragits tillbaka, och detsamma gäller återhämtningsnivån 0,182 och ledtiden 3,2 år från en tidigare dataserie (se hypotestavlan i Öppet labb). De gränser som webbplatsen använder i dag är CDRS-varningsnivån 0,26 och ledtidsgränsen cL = 0,21, kalibrerade på 1996–2009. Flödets ”apply to 2010+” är äldre än beslutet att reservera 2010–2022 för det förregistrerade testet FS-004; i dag används inte de åren. Texten i affischen är på engelska.
+What you see:Det här ser du: a ball in a landscape. In a deep valley it stays put. As pressure builds it moves toward the ridge, rolls quickly into a lower valley, and must be pushed back up through eight domains: institutions, trust, media, norms, economy, elite incentives, shared knowledge and timing.en kula i ett landskap. I en djup dal ligger den still. När trycket ökar rör den sig mot krönet, rullar snabbt ner i en lägre dal och måste sedan knuffas upp igen genom åtta områden: institutioner, tillit, medier, normer, ekonomi, elitens drivkrafter, gemensam kunskap och tajming.What it means:Det betyder: falling takes one push; climbing back takes many coordinated efforts at once. That is the political landscape the early-warning index tries to read.att falla kräver en knuff; att ta sig tillbaka kräver många samordnade insatser samtidigt. Det är det politiska landskap som varningsindexet försöker läsa av.Read this first:Läs det här först: “~1.7×” here is about time: recovery episodes last about 8.3 years against 4.7 for decline, a ratio of about 1.8. The size of recovery compared with decline is a separate measure, ℋ ≈ 1.7. “Irreversible” in the fourth panel means harder to escape, not impossible: democracies do recover. The text in the poster is in English.”~1,7×” gäller här tiden: återhämtningar varar ungefär 8,3 år mot 4,7 för förfall, en kvot på ungefär 1,8. Hur stor återhämtningen är jämfört med förfallet är ett separat mått, ℋ ≈ 1,7. ”Oåterkallelig” i den fjärde rutan betyder svårare att ta sig ur, inte omöjligt: demokratier återhämtar sig. Texten i affischen är på engelska.
+What you see:Det här ser du: three layers. At the top, actors who add pressure: polarising leaders, illiberal parties, foreign actors and economic elites. In the middle, the waterfall. At the bottom, the forces that push back: independent media and civil society, courts and constitutional safeguards, and mass mobilisation.tre lager. Överst aktörer som ökar trycket: polariserande ledare, illiberala partier, utländska aktörer och ekonomiska eliter. I mitten vattenfallet. Längst ner krafterna som trycker tillbaka: oberoende medier och civilsamhälle, domstolar och grundlagsskydd, och folklig mobilisering.What it means:Det betyder: erosion is not weather; people drive it, and people can stop it. The bottom line, “pressure × actor strategies ÷ institutional resilience”, is a summary of the idea, not an estimated equation.förfall är inget väder; människor driver det, och människor kan stoppa det. Raden längst ner, ”tryck × aktörernas strategier ÷ institutionell motståndskraft”, sammanfattar idén men är ingen skattad ekvation.
+What you see:Det här ser du: connected basins on a waterfall, three state variables (volume, level, velocity) and several waves of pressure that sometimes cancel out and sometimes reinforce each other.sammankopplade bassänger i ett vattenfall, tre tillståndsvariabler (volym, nivå, hastighet) och flera tryckvågor som ibland tar ut varandra och ibland förstärker varandra.What it means:Det betyder: the structure stays the same; what changes is how much pressure there is, how high it stands against capacity, and how fast it moves. Danger comes from dynamics, not from a single number.strukturen är densamma; det som ändras är hur mycket tryck det finns, hur högt det står i förhållande till kapaciteten och hur fort det rör sig. Faran kommer ur dynamiken, inte ur ett enskilt tal.Read this first:Läs det här först: the poster is a way of thinking, not an estimated model. The text in the poster is in English.affischen är ett sätt att tänka, inte en skattad modell. Texten i affischen är på engelska.
+What is metaphor, and what is measuredVad som är bild, och vad som är mätt
+Metaphor: the water, the ball, the basins and the waves. They help you think; they are not measurements.Bild: vattnet, bollen, bassängerna och vågorna. De hjälper tanken; de är inga mätningar.
+Measured: decline lasts about 4.7 years and recovery about 8.3 (V-Dem episodes). Recovery is also larger in size than the decline before it, ℋ ≈ 1.7.Mätt: förfall varar ungefär 4,7 år och återhämtning ungefär 8,3 (V-Dems episoder). Återhämtningen är också större till omfånget än förfallet före den, ℋ ≈ 1,7.
+Tested: the CDRS warning level 0.26, calibrated on 1996–2009, flagged all 7 democracies that became autocracies in 2024–2025, but also about half of the stable ones.Prövat: CDRS-varningsnivån 0,26, kalibrerad på 1996–2009, flaggade alla 7 demokratier som blev autokratier 2024–2025, men också ungefär hälften av de stabila.
+Not supported: one set of universal thresholds from the hexagon shared by democracy, climate, finance and ecology.Inte stött: en uppsättning universella gränsvärden ur hexagonen som skulle gälla för demokrati, klimat, finans och ekologi.
+See the early-warning index →Se varningsindexet → · See the hypothesis board →Se hypotestavlan →
+For researchers · five minutesFör forskare · fem minuter
+FieldShift in five minutes: the question, the evidence, the weak pointsFieldShift på fem minuter: frågan, beläggen, de svaga punkterna
+Everything a sceptical researcher needs on one screen, with links to the code and the data. If you only read one part of this site, read this.Allt en skeptisk forskare behöver på en skärm, med länkar till koden och datan. Om du bara läser en del av webbplatsen, läs den här.
+ℋ ≈ 1.72ℋ ≈ 1,72Over 200 years of V-Dem data, democratic gains add up to about 1.7 times the losses (95% interval 1.53–1.96; rerun on V-Dem v16: 1.68). With Freedom House data: 0.97Över 200 år av V-Dem-data blir demokratins uppgångar sammanlagt ungefär 1,7 gånger så stora som nedgångarna (95 % intervall 1,53–1,96; omkörning på V-Dem v16: 1,68). Med Freedom House-data: 0,97
+AUC 0.80AUC 0,80CDRS early warning, calibrated 1996–2009, tested on 2024–2025: 7 of 7 breakdowns flagged, specificity 0.53CDRS tidig varning, kalibrerad 1996–2009, prövad på 2024–2025: 7 av 7 sammanbrott flaggade, specificitet 0,53
+1.44 pp1,44 p.e.VoteShift Sweden 2026, locked 27 August: average error per party. One election onlyVoteShift Sverige 2026, låst 27 augusti: medelfel per parti. Bara ett val
+1The questionFrågan
+Can institutional stress in a democracy be measured early enough to warn before breakdown, and is democratic decline faster and smaller than the recovery that follows?Går institutionell stress i en demokrati att mäta tidigt nog för att varna före ett sammanbrott, och går demokratiskt förfall fortare och är mindre än återhämtningen som följer?
+2The methodMetoden
+CDRS: five equally weighted dimensions of institutional stress on a 0–1 scale, from open V-Dem data.CDRS: fem lika viktade dimensioner av institutionell stress på en skala 0–1, från öppna V-Dem-data.
+Thresholds fixed on 1996–2009, then tested on later years.Gränserna bestämdes på 1996–2009 och prövades sedan på senare år.
+Every forecast is compared with a simple benchmark.Varje prognos jämförs med en enkel jämförelsemodell.
+3The strongest evidenceDet starkaste belägget
+All 7 democracies that became autocracies in 2024–2025 were above the warning line.Alla 7 demokratier som blev autokratier 2024–2025 låg över varningslinjen.
+With V-Dem data, the asymmetry holds across all three episode definitions in the replication files (1.55–1.96).Med V-Dem-data håller asymmetrin över alla tre episoddefinitioner i replikeringsfilerna (1,55–1,96).
+One election forecast was locked with a DOI before the vote and scored afterwards.En valprognos låstes med DOI före valet och poängsattes efteråt.
+4The weak pointsDe svaga punkterna
+The CDRS test is out-of-sample but not prospective: the 2024–2025 data already existed.CDRS-testet är gjort utanför urvalet men inte framåtblickande: data för 2024–2025 fanns redan.
+Specificity 0.53: about half of the stable democracies were flagged too.Specificitet 0,53: ungefär hälften av de stabila demokratierna flaggades också.
+The asymmetry depends on the measure: V-Dem gives about 1.7, Freedom House 0.97 (none).Asymmetrin beror på måttet: V-Dem ger ungefär 1,7, Freedom House 0,97 (ingen).
+Indicators and outcome both build on V-Dem, so shared measurement error is possible.Indikatorer och utfall bygger båda på V-Dem, så gemensamma mätfel är möjliga.
+Single author, no peer-reviewed article and no independent replication yet.En upphovsperson, ännu ingen referentgranskad artikel och ingen oberoende replikering.
+5Check it yourselfKontrollera själv
+Download V-Dem v16 and run the two R scripts in the replication package (about 15 minutes).Ladda ned V-Dem v16 och kör de två R-skripten i replikeringspaketet (ungefär 15 minuter).
+Compare your numbers with the CSV files in the same folder.Jämför dina siffror med CSV-filerna i samma mapp.
+Look up any country in the dashboard.Slå upp vilket land som helst i dashboarden.
+6Where you can contributeDär du kan bidra
+Rebuild the CDRS with independent sources (for example Freedom House or BTI) and see whether the warnings survive.Bygg om CDRS med oberoende källor (till exempel Freedom House eller BTI) och se om varningarna överlever.
+Find a second-stage signal that separates real breakdowns from stable, stressed democracies.Hitta en signal i andra steget som skiljer verkliga sammanbrott från stabila demokratier under stress.
+Replicate and publish the result, whatever it is.Replikera och publicera resultatet, vad det än blir.
+Peer-reviewedReferentgranskatAccepted by a journal after independent reviewAntaget av en tidskrift efter oberoende granskning
+None yetInget ännu
+Independently replicatedOberoende replikeratSomeone else reran the code and got the same resultNågon annan har kört koden och fått samma resultat
+None yetInget ännu
+Prospective, scoredFramåtblickande, poängsattLocked before the outcome existed, then scoredLåst innan utfallet fanns, sedan poängsatt
+VoteShift Sweden 2026 (1 election)VoteShift Sverige 2026 (1 val)
+Locked, waitingLåst, väntarLocked before the outcome; outcome not yet knownLåst före utfallet; utfallet är ännu okänt
+FEWS-PF 2026FEWS-PF 2026EconoShift forward testEconoShift framåttestVoteShift WorldVoteShift World
+Out-of-sample on existing dataUtanför urvalet, på befintliga dataTested on years the model was not fitted on, but the data already existedPrövat på år som modellen inte anpassades på, men data fanns redan
+CDRS 2024–2025 (AUC 0.80)CDRS 2024–2025 (AUC 0,80)EconoShift 1990–2006 (negative)EconoShift 1990–2006 (negativt)FEWS-PF backtest (mixed)FEWS-PF-backtest (blandat)
+Estimated on historical dataSkattat på historiska dataA measured pattern, not yet a forecastEtt uppmätt mönster, ännu inte en prognos
+Asymmetry ℋ ≈ 1.7Asymmetrin ℋ ≈ 1,7ClimateShift sea ice (exploratory)ClimateShift havsis (explorativt)
+SimulationSimuleringWorks on invented data with a known answerFungerar på påhittade data med känt svar
+The Water StaircaseVattentrappan
+HypothesisHypotesAn idea stated so that it can be testedEn idé formulerad så att den kan prövas
+CapacityShiftCapacityShiftMandate GapMandatgapetMoving MapMoving MapFractal State TheoryFraktal tillståndsteori
+What you see:Det här ser du: the evidence ladder. Each FieldShift result sits on the highest rung it has actually reached. The two top rungs, independent replication and peer review, are still empty, and that is the most important work ahead.beläggstegen. Varje resultat från FieldShift står på det högsta steg det faktiskt har nått. De två översta stegen, oberoende replikering och referentgranskning, är fortfarande tomma, och det är det viktigaste arbetet framåt.
+Replication packageReplikeringspaket ↗
+Code and dataKod och data ↗
+The scorecardFacit
+Replicate usReplikera oss
+Asymmetric dynamic systemsAsymmetriska dynamiska system
+Things that live and move fall faster than they riseDet som lever och rör sig faller fortare än det reser sig
+A forest, a fish stock, a job market, a body, trust between people and a democracy have one thing in common: they can be damaged quickly, but they recover slowly. FieldShift studies that pattern.En skog, ett fiskbestånd, en arbetsmarknad, en kropp, förtroendet mellan människor och en demokrati har en sak gemensamt: de kan skadas snabbt men återhämtar sig långsamt. FieldShift forskar om det mönstret.
+Researchers call these asymmetric dynamic systems. Dynamic means they keep changing over time. Asymmetric means the way down and the way back up are not mirror images. FieldShift tests the idea first and most carefully on democracies, where the data is richest. Whether the same mechanism really carries over to other systems is treated as an open question and tested step by step.Forskare kallar dem asymmetriska dynamiska system. Dynamiska betyder att de hela tiden förändras över tid. Asymmetriska betyder att vägen ner och vägen tillbaka inte är spegelbilder av varandra. FieldShift prövar idén först och noggrannast på demokratier, där datan är rikast. Om samma mekanism verkligen gäller i andra system behandlas som en öppen fråga och prövas steg för steg.
+What you see:Det här ser du: a forest some years after a fire. The fire took days; the young trees between the burned trunks will need decades to become a forest again.en skog några år efter en brand. Branden tog några dagar; de unga träden mellan de brända stammarna behöver årtionden för att bli skog igen.
+What it means:Det betyder: nature shows the asymmetry plainly. Damage is fast, repair is slow, and the new forest is not the same as the old one.naturen visar asymmetrin tydligt. Skadan går fort, lagningen går långsamt, och den nya skogen är inte densamma som den gamla.
+AI-generated illustrationAI-genererad illustration
+What you see:Det här ser du: six systems that live and move. Pick one to see how fast it falls (red) and how slowly it comes back (green).sex system som lever och rör sig. Välj ett för att se hur fort det faller (rött) och hur långsamt det kommer tillbaka (grönt).
+What it means:Det betyder: the same shape turns up in very different places. Only the democracy curve uses measured durations; the others are schematic, and the label under each says what kind of knowledge it is.samma form dyker upp på mycket olika ställen. Bara demokratikurvan bygger på uppmätta längder; de andra är schematiska, och etiketten under varje exempel visar vilken sorts kunskap det är.
+Why it goes unnoticed until it is too lateVarför det inte märks förrän det är för sent
+Think of a ball resting in a valley. As stress builds, the valley gets shallower. From the outside the ball still looks stable, but it rolls back more and more slowly after each push. Researchers call this critical slowing down, and it is one of the best-known warning signs of a coming tipping point in nature and society.Tänk dig en kula som ligger i en dal. När belastningen ökar blir dalen grundare. Utifrån ser kulan fortfarande stabil ut, men den rullar tillbaka allt långsammare efter varje knuff. Forskare kallar det kritisk avmattning, och det är ett av de mest kända varningstecknen för en kommande tippunkt i natur och samhälle.
+When the valley disappears, the ball tips into another valley. Then comes the asymmetry: taking the stress away is not enough to bring it back. It has to be pushed all the way over the ridge again. This is called hysteresis.När dalen försvinner tippar kulan över i en annan dal. Sedan kommer asymmetrin: det räcker inte att ta bort belastningen för att få tillbaka den. Den måste knuffas hela vägen över krönet igen. Det kallas hysteres.
+Established scienceEtablerad forskning
+Source: Scheffer et al., "Early-warning signals for critical transitions", Nature 2009. FieldShift's Water Staircase builds on this idea and is itself a hypothesis under test.Källa: Scheffer m.fl., "Early-warning signals for critical transitions", Nature 2009. FieldShifts Vattentrappa bygger på den här idén och är själv en hypotes som prövas.
+▶ Play▶ Spela
+StressBelastning
+What you see:Det här ser du: an animation of a system as a ball in a landscape. Press play, or drag the stress slider yourself. The ball starts in the right-hand valley.en animation av ett system som en kula i ett landskap. Tryck på spela, eller dra själv i reglaget för belastning. Kulan börjar i den högra dalen.
+What it means:Det betyder: as stress rises, the right valley flattens and the ball wobbles more slowly, the early warning. Then it tips over. When the stress goes back to zero, the ball stays in the left valley. Getting back costs far more than falling.när belastningen ökar planas den högra dalen ut och kulan svänger långsammare, det är den tidiga varningen. Sedan tippar den över. När belastningen går tillbaka till noll stannar kulan i den vänstra dalen. Att komma tillbaka kostar mycket mer än att falla.
+DemShift · FieldShift Early WarningFieldShifts tidiga varning · CDRS
+An early-warning index for democratic stressEtt index för tidig varning om demokratisk stress
+Most democracy indices describe where a country is. The Composite Democratic Risk Score (CDRS) is built to show when a country is entering a dangerous phase, before breakdown shows up in the usual classifications. It combines open indicators of institutional stress on a scale from 0 (no stress) upward. Higher means greater risk.De flesta demokratiindex beskriver var ett land befinner sig. Composite Democratic Risk Score (CDRS) är byggt för att visa när ett land går in i en farlig fas, innan sammanbrottet syns i de vanliga klassificeringarna. Det väger samman öppna indikatorer på institutionell stress på en skala från 0 (ingen stress) och uppåt. Högre värde betyder större risk.
+CDRS scale with four zones and example countries for 2025
+00.190.260.390.70
+CHSEDE
+JP·UKFR
+USPLHU
+INTRRU
+Democratic valleyDemokratisk dalCDRS < 0.19
+Buffers largely intact. Three-year risk under 2 %.Skydden i stort sett intakta. Treårsrisk under 2 %.
+SwitzerlandSchweiz0.10
+SwedenSverige0.12
+GermanyTyskland0.16
+Warning zoneVarningszon0.19 – 0.26
+Stress is rising. Each year of inaction adds to the repair bill.Stressen ökar. Varje år utan åtgärd gör lagningen dyrare.
+JapanJapan0.22
+United KingdomStorbritannien0.22
+FranceFrankrike0.23
+Risk zoneRiskzon0.26 – 0.39
+Structural erosion under way. Change can turn non-linear.Strukturell nedbrytning pågår. Förändringen kan bli icke-linjär.
+United StatesUSA0.30
+PolandPolen0.32
+HungaryUngern0.36
+Autocratic pitAutokratisk gropCDRS ≥ 0.39
+Deep path dependency. Recovery from here is historically rare.Djupt inlåst. Återhämtning härifrån är historiskt ovanlig.
+IndiaIndien0.41
+TurkeyTurkiet0.48
+RussiaRyssland0.66
+CDRS values for 2025, data series v2. The zone thresholds are calibrated on regime transitions 1996–2009. A zone is a warning, not a verdict: crossing a threshold opens a window for action.CDRS-värden för 2025, dataserie v2. Zongränserna är kalibrerade på regimövergångar 1996–2009. En zon är en varning, inte en dom: att passera en gräns öppnar ett fönster för att agera.
+Poland, Hungary and Sweden, 2010–2023Polen, Ungern och Sverige, 2010–2023
+2023
+▶ Play the years▶ Spela upp åren
+What you see:Det här ser du: the stress score year by year for three countries. Higher means more democratic stress. Press play to watch the years unfold.stressvärdet år för år i tre länder. Högre betyder mer demokratisk stress. Tryck på spela för att se åren rulla fram.
+What it means:Det betyder: Hungary's stress rose almost every year. Poland's rose steeply from 2015, peaked around 2020 and then started to fall, before the 2023 election. Sweden stayed low but crept upward. Two countries took the same road down; only one has started back.Ungerns stress ökade nästan varje år. Polens ökade brant från 2015, nådde toppen runt 2020 och började sedan sjunka, redan före valet 2023. Sverige låg lågt men kröp uppåt. Två länder tog samma väg ner; bara ett har börjat ta sig tillbaka.
+Data: FieldShift country scores, earlier data series, from the public repository (fieldshift-country-scores.csv). This series uses a different scale from data series v2, so the zone thresholds above do not apply here.Data: FieldShifts landvärden, tidigare dataserie, från det öppna förrådet (fieldshift-country-scores.csv). Serien har en annan skala än dataserie v2, så zongränserna ovan gäller inte här.
+Which layer gives way first?Vilket lager ger vika först?
+1 · Fiscal integrityFinansiell integritet
+2 · Constitutional limitsKonstitutionella gränser
+3 · Political competitionPolitisk konkurrens
+4 · Democratic normsDemokratiska normer
+5 · Institutional resilienceInstitutionell motståndskraft
+▶ Show the sequence▶ Visa ordningen
+What you see:Det här ser du: the five layers that the CDRS measures, lighting up in the order in which FieldShift's model expects them to weaken.de fem lager som CDRS mäter, som tänds i den ordning som FieldShifts modell förväntar sig att de försvagas.
+What it means:Det betyder: decline usually starts quietly, with money and rules, long before norms and resilience give way. Watching the early layers buys time.förfallet börjar oftast tyst, med pengar och regler, långt innan normer och motståndskraft ger vika. Den som bevakar de tidiga lagren vinner tid.
+Model under testModell under prövning
+How well does it work?Hur bra fungerar det?
+ResultResultat
+ValueVärde
+DataData
+Out-of-sample test, 2024–2025Test på ny data, 2024–2025
+AUC 0.80
+Series v2 (calibration AUC 0.82)Serie v2 (kalibrering AUC 0,82)
+Democracies that became autocracies in 2024–2025 and were flaggedDemokratier som blev autokratier 2024–2025 och flaggades
+7 / 7
+Series v2, above W = 0.26Serie v2, över W = 0,26
+Democracies that did not break down and stayed below the warning line (specificity)Demokratier som inte föll och låg under varningsgränsen (specificitet)
+0.530,53
+Series v2: 43 of the 81 democracies that stayed stable were below the line (88 democracies in the test, 7 of them became autocracies). About half of the stable democracies were also flagged: a warning means raised risk, not a certain breakdown.Serie v2: 43 av de 81 demokratier som förblev stabila låg under linjen (88 demokratier i testet, varav 7 blev autokratier). Ungefär hälften av de stabila demokratierna flaggades också: en varning betyder förhöjd risk, inte säkert sammanbrott.
+Declines caught, 2019–2023 testFörfall som fångades, test 2019–2023
+13 / 15
+Earlier data seriesTidigare dataserie
+Average warning time before visible breakdownGenomsnittlig varningstid före synligt sammanbrott
+3.3 yrsår
+Earlier series; not yet re-estimated for v2Tidigare serie; ännu inte omräknad för v2
+Two thresholds on the CDRS scale: the lead-time threshold cL = 0.21 gives an earlier but noisier signal; the warning threshold W = 0.26 marks clearly raised risk.Två gränser på CDRS-skalan: ledtidsgränsen cL = 0,21 ger en tidigare men osäkrare signal; varningsgränsen W = 0,26 markerar tydligt förhöjd risk.
+What you can do in the dashboardDet här kan du göra i dashboarden
+Look up any of 163 countries and follow its risk path year by year.Slå upp vilket som helst av 163 länder och följ dess riskkurva år för år.
+See which layer weakens first: fiscal integrity, constitutional limits, competition, norms or resilience.Se vilket lager som försvagas först: finansiell integritet, konstitutionella gränser, konkurrens, normer eller motståndskraft.
+Read explanations written for children, students, journalists, officials, politicians and scholars.Läs förklaringar skrivna för barn, studenter, journalister, tjänstepersoner, politiker och forskare.
+Compare erosion pathways, uncertainty bands and contagion between countries.Jämför vägar till nedbrytning, osäkerhetsband och smitta mellan länder.
+Use the calculator and lock your own prediction.Använd kalkylatorn och lås din egen förutsägelse.
+Open the dashboard ↗
+Öppna dashboarden ↗
+Two countries, two roadsTvå länder, två vägar
+A rule can empty a court. Voters can start the way back.En regel kan tömma en domstol. Väljare kan börja vägen tillbaka.
+Hungary and Poland show both halves of the asymmetry: how quickly institutions can be taken apart, and how long and hard the repair is, even when voters want it.Ungern och Polen visar asymmetrins båda halvor: hur snabbt institutioner kan monteras ned, och hur lång och svår lagningen är, även när väljarna vill den.
+Hungary, 2012:Ungern, 2012: the retirement age for judges was lowered from 70 to 62. At a stroke, many of the most experienced judges had to leave. The Court of Justice of the European Union later ruled that the change broke EU law, but most of the judges did not return to their old posts.pensionsåldern för domare sänktes från 70 till 62 år. På en gång fick många av de mest erfarna domarna lämna. EU-domstolen slog senare fast att ändringen bröt mot EU-rätten, men de flesta domarna kom inte tillbaka till sina gamla tjänster.
+What it means:Det betyder: one vote can remove a generation of judges. Replacing them, and rebuilding trust in the courts, takes years.en enda omröstning kan ta bort en generation domare. Att ersätta dem, och bygga upp förtroendet för domstolarna igen, tar år.
+AI-generated illustration, not a photo from the eventAI-genererad illustration, inte en bild från händelsen
+Poland, October 2023:Polen, oktober 2023: turnout reached about 74 percent, the highest since the fall of communism, and in several places people were still queuing to vote late in the evening. A new government took office in December 2023.valdeltagandet blev omkring 74 procent, det högsta sedan kommunismens fall, och på flera håll stod människor fortfarande i kö för att rösta sent på kvällen. En ny regering tillträdde i december 2023.
+What it means:Det betyder: winning the election was the quick part. The repair of courts and media that followed has taken years, exactly what the asymmetry predicts.att vinna valet var den snabba delen. Lagningen av domstolar och medier som följde har tagit år, precis det som asymmetrin förutsäger.
+AI-generated illustration, not a photo from the eventAI-genererad illustration, inte en bild från händelsen
+VoteShift · election forecastsVoteShift · valprognoser
+Forecasts locked before the vote, scored in the openPrognoser låsta före valet, utvärderade öppet
+Anyone can say "I was right" afterwards. VoteShift does the opposite. Before each national election, a forecast is written down, time-stamped and locked. After the official result, it is scored against the outcome and against other models, using rules that were fixed in advance.Vem som helst kan säga "jag hade rätt" i efterhand. VoteShift gör tvärtom. Före varje nationellt val skrivs en prognos ned, tidsstämplas och låses. Efter det officiella resultatet utvärderas den mot utfallet och mot andra modeller, med regler som bestämdes i förväg.
+Results are reported in one way only: better or not better than a named model, on a stated number of elections, under the locked protocol. Losses are published the same way as wins.Resultaten redovisas på ett enda sätt: bättre eller inte bättre än en namngiven modell, på ett angivet antal val, enligt det låsta protokollet. Förluster publiceras på samma sätt som vinster.
+See the forecastsSe prognoserna ↗
+1
+LockLås
+The forecast and the data cut-off are fixed and published before polling day.Prognosen och datastoppet fastställs och publiceras före valdagen.
+2
+WaitVänta
+Nothing can be changed once the lock is set. The time stamp proves it.Inget kan ändras när låset är satt. Tidsstämpeln visar det.
+3
+ScoreUtvärdera
+The forecast is compared with the official result and with benchmark models, using the same rules every time.Prognosen jämförs med det officiella resultatet och med jämförelsemodeller, med samma regler varje gång.
+4
+PublishPublicera
+Every score, good or bad, goes on the public scoreboard and into the open repository.Varje resultat, bra eller dåligt, hamnar på den öppna resultattavlan och i det öppna förrådet.
+Scorecard · every test, every outcomeFacit · varje test, varje utfall
+The scorecard: what was locked, when, and how it wentFacit: vad som låstes, när, och hur det gick
+Every test FieldShift has run or locked, in one table. Rows are never removed: a row changes only when an outcome arrives, and losses stay as visible as wins. Over time this table, not any single result, is the real argument.Varje test som FieldShift har gjort eller låst, i en tabell. Rader tas aldrig bort: en rad ändras bara när ett utfall kommer, och förluster syns lika tydligt som vinster. Med tiden är det den här tabellen, inte något enskilt resultat, som är det verkliga argumentet.
+1Prospective, scoredFramåtblickande, poängsattLocked before the outcome existedLåst innan utfallet fanns
+3Locked, waiting for the outcomeLåst, väntar på utfalletFEWS-PF 2026, EconoShift, VoteShift WorldFEWS-PF 2026, EconoShift, VoteShift World
+4Tested on existing dataPrövat på befintliga data1 passed with caveats, 1 mixed, 1 negative, 1 exploratory1 godkänt med förbehåll, 1 blandat, 1 negativt, 1 explorativt
+0Independently replicatedOberoende replikeradeThe most important gapDen viktigaste luckan
+The only scored prospective forecast so far: Sweden 2026Den enda poängsatta framåtblickande prognosen hittills: Sverige 2026
+TestTest
+TypeTyp
+Locked or fixedLåst eller bestämt
+Compared withJämförs med
+OutcomeUtfall
+StatusStatus
+VoteShift Sweden 2026Sverige 2026
+ProspectiveFramåtblickande
+27 Aug 2026, DOI 10.5281/zenodo.2213120227 aug 2026, DOI 10.5281/zenodo.22131202
+Official result, 13 Sep 2026Officiellt resultat, 13 sep 2026
+Average error 1.44 pp per party (RMSE 1.77), 6.1 seats. Correct bloc: opposition given 94%. Clear miss: the Liberals were given 2.1% and a 7% chance of passing 4%; they got 5.3%.Medelfel 1,44 procentenheter per parti (RMSE 1,77), 6,1 mandat. Rätt block: oppositionen fick 94 %. Tydlig miss: Liberalerna fick 2,1 % och 7 % chans att klara 4 %; de fick 5,3 %.
+ScoredPoängsatt
+VoteShift USA 2026USA 2026
+RetrospectiveI efterhand
+Run 23 Nov 2026, after the electionKörd 23 nov 2026, efter valet
+–
+Reported separately and not counted as a forecast.Redovisas separat och räknas inte som prognos.
+Not countedRäknas inte
+DemShift (CDRS)
+Out-of-sample on existing dataUtanför urvalet, befintliga data
+Thresholds fixed on 1996–2009Gränser bestämda på 1996–2009
+Regime changes 2024–2025Regimskiften 2024–2025
+AUC 0.80. 7 of 7 breakdowns flagged. Specificity 0.53: about half of the stable democracies were flagged too.AUC 0,80. 7 av 7 sammanbrott flaggade. Specificitet 0,53: ungefär hälften av de stabila demokratierna flaggades också.
+Passed, with caveatsGodkänt, med förbehåll
+FEWS-PF
+Backtest under locked rulesBacktest med låsta regler
+Rules locked with a checksum before computingReglerna låstes med kontrollsumma före beräkning
+Base rate, 2005–2024Basnivå, 2005–2024
+Red signal: 15.6% followed by a marked increase, 3.1 times the base rate. The orange level failed its preregistered criterion.Röd signal: 15,6 % följdes av en påtaglig ökning, 3,1 gånger basnivån. Orange nivå klarade inte sitt förregistrerade kriterium.
+MixedBlandat
+FEWS-PF 2026
+ProspectiveFramåtblickande
+Model and 2026 forecasts locked with a checksumModell och prognoser för 2026 låsta med kontrollsumma
+Time-weighted base rateTidsviktad basnivå
+Scored when V-Dem v17 is published.Poängsätts när V-Dem v17 publiceras.
+WaitingVäntar
+EconoShift
+Out-of-sample on existing dataUtanför urvalet, befintliga data
+Trained to 1966, tuned 1970–1986Tränad till 1966, justerad 1970–1986
+Banking crises 1990–2006, 18 countriesBankkriser 1990–2006, 18 länder
+Memory term not robust: a control without new information did as well, and false alarms rose from 13% to 19%.Minnestillägget inte robust: en kontroll utan ny information gjorde lika bra ifrån sig, och falsklarmen ökade från 13 % till 19 %.
+NegativeNegativt
+EconoShift, forward testEconoShift, framåttest
+ProspectiveFramåtblickande
+FrozenFryst
+Future banking crisesFramtida bankkriser
+Scored in 2027.Poängsätts 2027.
+WaitingVäntar
+ClimateShift, sea iceClimateShift, havsis
+ExploratoryExplorativt
+Not preregisteredInte förregistrerat
+Naive forecast, 2010–2024Naiv prognos, 2010–2024
+Error ratio 0.847 (better than naive). One documented deviation. Blind protocol planned.Felkvot 0,847 (bättre än naiv). Ett dokumenterat avsteg. Blindprotokoll planerat.
+ExploratoryExplorativt
+VoteShift World
+Prospective seriesFramåtblickande serie
+Protocol locked 28 Nov 2026 (SHA-256 9b0e6b1a…)Protokoll låst 28 nov 2026 (SHA-256 9b0e6b1a…)
+Previous result, poll average, markets, published forecastsFöregående resultat, mätningssnitt, marknader, publicerade prognoser
+0 elections scored so far; 54 national elections in the calendar to December 2027. A verdict needs at least 30.0 val poängsatta hittills; 54 nationella val i kalendern till december 2027. Ett avgörande kräver minst 30.
+RunningPågår
+Last updated 1 December 2026. Sources: the public repository (voteshift.html, fews_pf.html, voteshift-world/) and the sections of this site. “Prospective” means the forecast was public before the outcome existed; “out-of-sample” means the outcome existed but was not used to build the model.Senast uppdaterad 1 december 2026. Källor: det öppna förrådet (voteshift.html, fews_pf.html, voteshift-world/) och avsnitten på den här webbplatsen. ”Framåtblickande” betyder att prognosen var offentlig innan utfallet fanns; ”utanför urvalet” betyder att utfallet fanns men inte användes för att bygga modellen.
+VoteShift forecastsVoteShifts prognoser ↗FEWS-PFFEWS-PF ↗VoteShift World protocolVoteShift Worlds protokoll ↗
+The researchForskningen
+One question, several instrumentsEn fråga, flera instrument
+How do systems behave under stress, and why is falling faster than recovering? FieldShift studies this in democracies first, and tests carefully whether the same pattern holds elsewhere. Every part below carries a status label, so you always know whether you are reading established science, a FieldShift result, a hypothesis or an open question.Hur beter sig system under belastning, och varför går det fortare att falla än att återhämta sig? FieldShift studerar detta först i demokratier och prövar noga om samma mönster gäller på andra områden. Varje del nedan har en statusetikett, så att du alltid vet om du läser etablerad forskning, ett FieldShift-resultat, en hypotes eller en öppen fråga.
+EstablishedEtablerat
+FieldShift resultFieldShift-resultat
+HypothesisHypotes
+Open questionÖppen fråga
+FieldShift resultFieldShift-resultat
+The asymmetry ratio ℋ = 1.724Asymmetrikvoten ℋ = 1,724
+Summed over two centuries of data, the yearly rises in V-Dem’s liberal democracy index add up to about 1.7 times the yearly falls (109.4 against 63.5, 1789–2024, changes of at least 0.01; 95 % interval 1.53–1.96). A rerun on V-Dem v16 with the published script gives 1.68 (1.58–1.81). This is a ratio of size, not of time: recovery has further to climb. The separate fact that recovery also takes longer comes from the episode durations, 4.7 and 8.3 years. Caveats: when each erosion episode is instead paired with the recovery that follows, the replication package gives 1.55–1.96 depending on the episode definition, all above 1. The sum partly reflects that the world became more democratic over the period. With Freedom House data the same ratio is 0.97, which means no asymmetry. The result therefore depends on how democracy is measured, and that is an open question.Summerat över två sekler av data blir de årliga uppgångarna i V-Dems index för liberal demokrati ungefär 1,7 gånger så stora som de årliga nedgångarna (109,4 mot 63,5, 1789–2024, förändringar på minst 0,01; 95 % intervall 1,53–1,96). En omkörning på V-Dem v16 med det publicerade skriptet ger 1,68 (1,58–1,81). Det är en kvot mellan storlekar, inte tider: återhämtningen har längre att klättra. Att återhämtningen dessutom tar längre tid är ett separat resultat som kommer från episodernas längd, 4,7 och 8,3 år. Förbehåll: när varje förfallsepisod i stället paras ihop med återhämtningen som följer ger replikeringspaketet 1,55–1,96 beroende på episoddefinition, alla över 1. Summan speglar delvis att världen blev mer demokratisk under perioden. Med Freedom House-data blir samma kvot 0,97, alltså ingen asymmetri. Resultatet beror därför på hur demokrati mäts, och det är en öppen fråga.
+FieldShift resultFieldShift-resultat
+CDRS Early Warning (DemShift)
+Five dimensions of institutional stress, equally weighted, on a 0–1 scale. Thresholds cL = 0.21 and W = 0.26, calibrated 1996–2009 and tested on 2024–2025 (AUC 0.80).Fem dimensioner av institutionell stress, lika viktade, på en skala 0–1. Gränserna cL = 0,21 och W = 0,26 är kalibrerade 1996–2009 och testade på 2024–2025 (AUC 0,80).
+FieldShift resultFieldShift-resultat
+VoteShift Sweden 2026
+Forecast frozen on 27 August 2026. Average error 1.44 percentage points per party. A retrospective US 2026 test is reported separately and labelled as retrospective.Prognosen frystes den 27 augusti 2026. Genomsnittligt fel 1,44 procentenheter per parti. Ett test i efterhand för USA 2026 redovisas separat och är märkt som efterhandstest.
+Open questionÖppen fråga
+VoteShift World
+Forecasts for national elections worldwide under a locked protocol: at least 30 scored elections, compared with markets and other forecasters. A verdict is expected around 2028.Prognoser för nationella val i hela världen enligt ett låst protokoll: minst 30 utvärderade val, jämförda med marknader och andra prognosmakare. Ett avgörande väntas omkring 2028.
+FieldShift result · mixedFieldShift-resultat · blandat
+FEWS-PF
+A research prototype that warns of rising government disinformation. The red signal was followed by a marked increase in 16 % of cases, 3.1 times the base rate. The orange signal failed its preregistered criterion, and that is reported.En forskningsprototyp som varnar för ökande desinformation från regeringar. Den röda signalen följdes av en tydlig ökning i 16 % av fallen, 3,1 gånger basnivån. Den orange signalen klarade inte sitt förregistrerade kriterium, och det redovisas.
+Working hypothesisArbetshypotes
+CapacityShift
+The difference between formal power and the real capacity to act, check and correct. The CapacityShift Casebook is archived with a DOI.Skillnaden mellan formell makt och den faktiska förmågan att agera, granska och rätta. CapacityShift Casebook är arkiverad med DOI.
+doi.org/10.5281/zenodo.24531159 ↗
+HypothesisHypotes
+Mandate Gap
+An election can change who governs overnight, but the capacity to govern changes slowly. The gap runs from promise to commitment, funding and delivery.Ett val kan byta vem som styr över en natt, men förmågan att styra förändras långsamt. Gapet går från löfte till åtagande, finansiering och leverans.
+HypothesisHypotes
+Moving Map
+Not only actors move. Our own view, our sense of what is normal and the limit of what is acceptable move too. Moving Map keeps these apart instead of guessing intent.Det är inte bara aktörerna som rör sig. Vår egen bedömning, vår känsla för vad som är normalt och gränsen för vad som är acceptabelt rör sig också. Moving Map håller isär dem i stället för att gissa avsikter.
+HypothesisHypotes
+The Water StaircaseVattentrappan
+A model of how systems move under rising load: stability, drift, acceleration, edge, fall and a new basin. Tested in simulation, not yet on new real data.En modell för hur system rör sig under ökande belastning: stabilitet, drift, acceleration, kant, fall och en ny bassäng. Prövad i simulering, ännu inte på ny verklig data.
+Negative resultNegativt resultat
+EconoShift
+Can the same stress logic warn of economic crises? In a bank-crisis test the extra “memory” term was not robust, and the simple persistence model forecast worse than “next year like this year”. Published as it is. Read more.Kan samma stresslogik varna för ekonomiska kriser? I ett bankkristest var det extra ”minnes”-tillägget inte robust, och den enkla persistensmodellen gav sämre prognoser än ”nästa år som i år”. Publicerat som det är. Läs mer.
+Hypothesis · partly withdrawnHypotes · delvis tillbakadragen
+The Hexagon lawHexagonens lag
+The √3 geometry is exact mathematics. Universal numerical collapse thresholds are not supported by the evidence and are kept only as competing candidates to be tested. Several earlier claims have been withdrawn.Geometrin med √3 är exakt matematik. Universella numeriska kollapsgränser stöds inte av underlaget och behålls bara som konkurrerande kandidater att pröva. Flera tidigare påståenden har dragits tillbaka.
+HypothesisHypotes
+Fractal State Theory
+A proposed general theory of state changes across domains. Unproven; its reach is exactly what is being tested.En föreslagen allmän teori om tillståndsförändringar i olika domäner. Obevisad; hur långt den räcker är just det som prövas.
+Open questionÖppen fråga
+Does the pattern travel?Gäller mönstret på andra områden?
+The big test: lock one mechanism, such as asymmetric recovery, and check it in two domains with comparable outcomes. Report where it fails.Det stora testet: lås en mekanism, till exempel asymmetrisk återhämtning, och pröva den i två domäner med jämförbara utfall. Redovisa var den inte håller.
+Three models in practiceTre modeller i praktiken
+What do DemShift, CapacityShift and Moving Map actually do, and how could they make forecasts match reality better? Here each one is explained with a real example and an honest status.Vad gör DemShift, CapacityShift och Moving Map egentligen, och hur skulle de kunna få prognoser att stämma bättre med verkligheten? Här förklaras var och en med ett verkligt exempel och en ärlig status.
+FieldShift resultFieldShift-resultat
+DemShift
+What it is:Vad det är: DemShift is the name of FieldShift’s early warning for democracy: the CDRS score shown on this page. It works in two steps. First it finds the democracies under high institutional stress. Then it looks for signs that the stress is turning into breakdown.DemShift är namnet på FieldShifts tidiga varning för demokrati: CDRS-värdet som visas på den här sidan. Den arbetar i två steg. Först hittar den de demokratier som står under hög institutionell stress. Sedan letar den efter tecken på att stressen håller på att bli ett sammanbrott.
+Concrete example:Konkret exempel: Hungary was at 0.198 in 2010, the year the erosion began, and passed the lead-time threshold cL = 0.21 in 2011, while the institutions could still be defended. The USA passed cL in 2009 (0.23) and the warning threshold W = 0.26 in 2020 (0.30). That means raised structural stress, not an imminent collapse. Germany was at 0.16 in 2025, below both lines.Ungern låg på 0,198 år 2010, när förfallet började, och passerade ledtidsgränsen cL = 0,21 år 2011, medan institutionerna fortfarande gick att försvara. USA passerade cL 2009 (0,23) och varningsgränsen W = 0,26 år 2020 (0,30). Det betyder förhöjd strukturell stress, inte ett nära förestående sammanbrott. Tyskland låg på 0,16 år 2025, under båda gränserna.
+How it can bring forecast and reality closer:Så kan den göra prognos och verklighet mer lika: A forecast that only looks at elections misses a court or an election authority being captured step by step. DemShift adds a measured, dated signal years before the change shows up in the official classification, and every warning is checked afterwards against what actually happened.En prognos som bara tittar på val missar att en domstol eller en valmyndighet tas över steg för steg. DemShift lägger till en mätt och daterad signal flera år innan förändringen syns i den officiella klassificeringen, och varje varning kontrolleras i efterhand mot vad som faktiskt hände.
+Status today:Status i dag: Calibrated on 1996–2009. Tested on 2024–2025: all 7 democracies that became autocracies were above the warning line, but so were about half of the stable ones (specificity 0.53). A warning means raised risk, not certainty. Some countries, such as Serbia and Thailand, were above the line for many years, so no lead time can be dated for them.Kalibrerad på 1996–2009. Prövad på 2024–2025: alla 7 demokratier som blev autokratier låg över varningsgränsen, men det gjorde också ungefär hälften av de stabila (specificitet 0,53). En varning betyder förhöjd risk, inte visshet. Vissa länder, till exempel Serbien och Thailand, låg över gränsen i många år, och för dem kan ingen ledtid dateras.
+Working hypothesisArbetshypotes
+CapacityShift
+What it is:Vad det är: CapacityShift asks why two municipalities, groups or institutions with the same formal rights and money can still do different amounts in practice. Real capacity is formal opportunity multiplied by actual access, competence to act, institutional permission and resources to respond. If one factor is close to zero, the whole is close to zero. CapacityShift also asks what happens when society changes faster than institutions can adapt.CapacityShift frågar varför två kommuner, grupper eller institutioner med samma formella rättigheter och pengar ändå kan göra olika mycket i praktiken. Verklig förmåga är formell möjlighet gånger faktisk tillgång, handlingskompetens, institutionellt tillstånd och resurser att svara. Är en faktor nära noll blir helheten nära noll. CapacityShift frågar också vad som händer när samhället förändras snabbare än institutionerna hinner anpassa sig.
+Concrete example:Konkret exempel: The idea came from a simple fact: in 2025, 79 percent of Swedish municipalities had more deaths than births, yet the same statutory welfare duties as the largest ones. The first case with data is the gender gap in Swedish party preference. It was about 11 percentage points in 2006 and 34.9 in May 2026, and it is far larger among 18–29-year-olds (51) than among people over 65 (15).Idén kom ur ett enkelt faktum: 2025 hade 79 procent av Sveriges kommuner fler döda än födda, men samma lagstadgade välfärdsuppdrag som de största. Det första fallet med data är könsskillnaden i svenska partisympatier. Den var omkring 11 procentenheter 2006 och 34,9 i maj 2026, och den är mycket större bland 18–29-åringar (51) än bland personer över 65 (15).
+How it can bring forecast and reality closer:Så kan den göra prognos och verklighet mer lika: If a society changes faster than its institutions, forecasts built on old patterns should miss more. The test is planned: do polls and election forecasts miss more as the gender gap grows? It will be run with frozen forecasts and a preregistered comparison, so the answer can also be no.Om ett samhälle förändras snabbare än sina institutioner borde prognoser som bygger på gamla mönster missa mer. Testet är planerat: missar opinionsmätningar och valprognoser mer när könsskillnaden växer? Det görs med frysta prognoser och en förregistrerad jämförelse, så svaret kan också bli nej.
+Status today:Status i dag: A working hypothesis, not a validated theory. One of eight test steps is passed (the measurement pilot for the gender gap). How fast institutions adapt is not yet measured. The cases are collected in the CapacityShift Casebook, archived with a DOI.En arbetshypotes, inte en validerad teori. Ett av åtta teststeg är klart (mätpiloten för könsskillnaden). Hur snabbt institutionerna anpassar sig är ännu inte mätt. Fallen finns samlade i CapacityShift Casebook, som är arkiverad med DOI.
+Hypothesis · untestedHypotes · oprövad
+Moving Map
+What it is:Vad det är: When someone says that “something has changed”, four different movements are often mixed up. The actor may have moved. The observer may have moved. The reference point for what is “normal” may have shifted. Or the boundary of what is acceptable may have shifted. Moving Map keeps them apart, and a shifted boundary does not mean that capacity has changed.När någon säger att ”något har förändrats” blandas ofta fyra olika rörelser ihop. Aktören kan ha rört sig. Betraktaren kan ha rört sig. Referenspunkten för vad som är ”normalt” kan ha flyttats. Eller gränsen för vad som är acceptabelt kan ha flyttats. Moving Map håller isär dem, och en flyttad gräns betyder inte att förmågan har förändrats.
+Concrete example:Konkret exempel: A party is described as “more extreme” than before. Did the party change its policies, did the person judging it change, or did the whole debate move so that the yardstick shifted? Moving Map checks each of these separately: the party’s positions coded from outside, the same person’s view over time, and what people regard as normal politics.Ett parti beskrivs som ”mer extremt” än förut. Har partiet ändrat sin politik, har den som bedömer ändrats, eller har hela debatten flyttat sig så att måttstocken har förskjutits? Moving Map kontrollerar var och en för sig: partiets ståndpunkter kodade utifrån, samma persons uppfattning över tid och vad människor uppfattar som normal politik.
+How it can bring forecast and reality closer:Så kan den göra prognos och verklighet mer lika: A forecast can go wrong because the yardstick moved, not because reality did. Keeping the movements apart could prevent that kind of misreading. This is our reading of what the model could add; there is not yet any claim about forecasts.En prognos kan slå fel för att måttstocken flyttade sig, inte för att verkligheten gjorde det. Att hålla isär rörelserna skulle kunna förhindra den sortens felläsning. Det är vår tolkning av vad modellen skulle kunna tillföra; det finns ännu inget påstående om prognoser.
+Status today:Status i dag: Untested. There is no empirical support yet, and Moving Map is kept separate from CapacityShift until it has been tested. A first pilot is proposed: it passes if at least 8 of 10 interviewees tell the four movements apart without help.Oprövad. Det finns ännu inget empiriskt stöd, och Moving Map hålls åtskild från CapacityShift tills den har prövats. En första pilot är föreslagen: den godkänns om minst 8 av 10 intervjuade skiljer de fyra rörelserna åt utan hjälp.
+Hypothesis · under developmentHypotes · under utveckling
+The XYZ Political Space Model
+Left–right and GAL–TAN describe what parties want. A third axis could describe why: how they see people and what they think is just.Vänster–höger och GAL–TAN beskriver vad partier vill. En tredje axel skulle kunna beskriva varför: hur de ser på människan och vad de tycker är rättvist.
+The model places a political actor in three dimensions. X is the familiar economic left–right scale. Y is the socio-cultural GAL–TAN scale (green, alternative, libertarian versus traditional, authoritarian, nationalist). Z is new: the view of human nature and justice, from universal (everyone has the same worth and can change) to conditional or exclusive (worth and rights depend on group or merit).Modellen placerar en politisk aktör i tre dimensioner. X är den välkända ekonomiska skalan vänster–höger. Y är den sociokulturella GAL–TAN-skalan (grön, alternativ, libertär mot traditionell, auktoritär, nationalistisk). Z är ny: synen på människan och rättvisa, från universell (alla har samma värde och kan förändras) till villkorad eller exkluderande (värde och rättigheter beror på grupp eller förtjänst).
+From this the model proposes an ideological friction index, Fi = 10 · |Y + Z| / 20, on a scale from 0 to 10. It measures tension between methods (Y) and view of humanity (Z): for example hard, authoritarian methods used in the name of a universal view of people. The idea to be tested is that high friction goes with internal splits and unstable coalitions.Utifrån detta föreslår modellen ett index för ideologisk friktion, Fi = 10 · |Y + Z| / 20, på en skala från 0 till 10. Det mäter spänningen mellan metoder (Y) och människosyn (Z), till exempel hårda, auktoritära metoder som används i namn av en universell människosyn. Idén som ska prövas är att hög friktion hänger ihop med inre splittring och instabila koalitioner.
+Status: a conceptual proposal. No party or regime positions are published yet, because they have not been measured. The planned test uses expert data (CHES) for X and Y and text analysis of party programmes for Z, checked against human coders, before any result is reported.Status: ett begreppsligt förslag. Inga positioner för partier eller regimer publiceras ännu, eftersom de inte har mätts. Den planerade prövningen använder expertdata (CHES) för X och Y och textanalys av partiprogram för Z, kontrollerad mot mänskliga kodare, innan något resultat redovisas.
+X
+leftvänster
+righthöger
+YGALTAN
+Z
+universaluniversell
+exclusiveexkluderande
+What you see:Det här ser du: the three axes of the model as a cube: left–right (X), GAL–TAN (Y) and view of human nature (Z).modellens tre axlar som en kub: vänster–höger (X), GAL–TAN (Y) och människosyn (Z).
+What it means:Det betyder: two actors can stand at the same point on X and Y but far apart on Z, and that difference may explain why they act differently when it matters.två aktörer kan stå på samma punkt på X och Y men långt ifrån varandra på Z, och den skillnaden kan förklara varför de agerar olika när det gäller.
+What FieldShift does not claim.Det här påstår FieldShift inte.
+It does not claim universal laws of collapse, a "point of no return", or to be the best forecaster in the world. Numbers that have not been tested on new data are labelled as hypotheses. Withdrawn so far: the formulas with the factors 10 and 1.77 (25 November 2026, no source), and from the Hexagon work the golden-ratio derivation, the "closed algebra of seven constants", the "every seventh wave" claim and a single shared threshold for cancer, climate and democracy. FieldShift påstår inte att det finns universella kollapslagar, en "punkt utan återvändo" eller att det är världens bästa prognosmakare. Tal som inte har prövats på ny data märks som hypoteser. Tillbakadraget hittills: formlerna med faktorerna 10 och 1,77 (25 november 2026, saknade källa), och från hexagonarbetet härledningen via gyllene snittet, den "slutna algebran med sju konstanter", påståendet om "var sjunde våg" och en gemensam gräns för cancer, klimat och demokrati.
+Beyond democracy · EconoShift, ClimateShift and moreBortom demokratin · EconoShift, ClimateShift med flera
+Does the same logic work elsewhere? Tested one area at a timeFungerar samma logik på andra områden? Prövat ett område i taget
+FieldShift started with democracy. The same question can be asked about economies, ecosystems, the climate, schools, health care, the brain and sport: does stress build up in a way that can be measured before a system tips? Every area has to pass its own test against a simple forecast. Most have not yet, and we show that openly.FieldShift började med demokratin. Samma fråga kan ställas om ekonomier, ekosystem, klimatet, skolan, vården, hjärnan och idrotten: byggs stress upp på ett sätt som går att mäta innan ett system tippar? Varje område måste klara ett eget test mot en enkel prognos. De flesta har inte gjort det ännu, och det visar vi öppet.
+Model vs. simple forecastModell mot enkel prognos
+EconoShift bank-crisis testEconoShifts bankkristest
+Negative resultNegativt resultat
+EconoShift
+What it is:Vad det är: EconoShift asks whether the stress logic behind FieldShift can give early warning of economic crises. The first test uses banking crises: does high and rising private credit, measured as a share of GDP, warn of a crisis within three years?EconoShift frågar om stresslogiken bakom FieldShift kan ge tidig varning om ekonomiska kriser. Det första testet gäller bankkriser: varnar hög och stigande privat kredit, mätt som andel av BNP, för en kris inom tre år?
+Concrete example:Konkret exempel: Historical data for 18 advanced economies, 1870–2020 (Jordà–Schularick–Taylor Macrohistory Database). The models were trained on the years up to 1966, tuned on 1970–1986 and tested on 1990–2006: 258 country-years with 35 crisis windows. Australia, Canada and Japan were kept out of training altogether.Historiska data för 18 avancerade ekonomier 1870–2020 (Jordà–Schularick–Taylors Macrohistory Database). Modellerna tränades på åren fram till 1966, justerades på 1970–1986 och prövades på 1990–2006: 258 landår med 35 krisfönster. Australien, Kanada och Japan hölls helt utanför träningen.
+What the test showed:Vad testet visade: A “memory” of earlier credit stress improved the probability score slightly (Brier 0.1114 → 0.1096), but a control that only repeated today’s credit figure did just as well (0.1094), and false alarms rose from 13 to 19 percent. Separate coefficients per country gave no gain. A simple persistence model for credit/GDP forecast 6 percent worse than “next year like this year”.Ett ”minne” av tidigare kreditstress förbättrade sannolikhetspoängen något (Brier 0,1114 → 0,1096), men en kontroll som bara upprepade dagens kreditmått gjorde lika bra ifrån sig (0,1094), och falsklarmen ökade från 13 till 19 procent. Separata koefficienter per land gav ingen förbättring. En enkel persistensmodell för kredit/BNP gav 6 procent större prognosfel än ”nästa år som i år”.
+How it could make forecasts match reality better:Så skulle det kunna göra prognoser mer träffsäkra: By showing which ideas do not add information, the test keeps weak signals out of real warnings. A better probability score is not automatically a better warning service if false alarms rise.Genom att visa vilka idéer som inte tillför information håller testet svaga signaler borta från verkliga varningar. En bättre sannolikhetspoäng är inte automatiskt en bättre varningstjänst om falsklarmen ökar.
+Status today:Status i dag: Negative or not robust. The memory term stays experimental. A forward-looking test is frozen and will be scored in 2027.Negativt eller inte robust. Minnestillägget är fortsatt experimentellt. Ett framåtblickande test är fryst och poängsätts 2027.
+Exploratory resultExplorativt resultat
+ClimateShift
+What it is:Vad det är: ClimateShift asks whether the same tools can describe how a physical climate system changes state. The first test uses one clearly defined system: Arctic sea ice in September, when it is at its smallest.ClimateShift frågar om samma verktyg kan beskriva hur ett fysiskt klimatsystem byter tillstånd. Det första testet gäller ett tydligt avgränsat system: arktisk havsis i september, när den är som minst.
+Concrete example:Konkret exempel: Sea-ice extent from NSIDC in million km², with global temperature (HadCRUT5) as a control. The model was fitted on 1979–2009 and its one-year forecasts were checked on 2010–2024.Havsisens utbredning från NSIDC i miljoner km², med global temperatur (HadCRUT5) som kontroll. Modellen anpassades på 1979–2009, och dess ettårsprognoser kontrollerades på 2010–2024.
+What the test showed:Vad testet visade: The model’s forecast error was about 15 percent smaller than “next year like this year” (ratio 0.847), the only one of four tested systems that beat that comparison. But the year-to-year persistence is very uncertain, the temperature association could be zero, and it is not an estimate of climate sensitivity.Modellens prognosfel var ungefär 15 procent mindre än ”nästa år som i år” (kvot 0,847), det enda av fyra prövade system som slog den jämförelsen. Men persistensen från år till år är mycket osäker, sambandet med temperatur kan vara noll, och det är inte en skattning av klimatkänslighet.
+How it could make forecasts match reality better:Så skulle det kunna göra prognoser mer träffsäkra: If the result holds in a blind test, the method could show when a climate subsystem is moving faster than its usual year-to-year rhythm.Om resultatet håller i ett blindtest skulle metoden kunna visa när ett delsystem i klimatet rör sig snabbare än sin vanliga rytm från år till år.
+Status today:Status i dag: Exploratory, one series, not preregistered. One documented deviation: the calibration limit was moved from 2004 to 2009, before any forecasts were made. A blind test protocol is planned.Explorativt, en serie, inte förregistrerat. Ett dokumenterat avsteg: kalibreringsgränsen flyttades från 2004 till 2009, innan några prognoser gjordes. Ett blindtestprotokoll är planerat.
+PlannedPlanerat
+EduShift
+What it is:Vad det är: EduShift asks what happens to learning when information becomes free: the bottleneck moves from finding facts to judging them. It is treated as an application of CapacityShift.EduShift frågar vad som händer med lärande när information blir gratis: flaskhalsen flyttar från att hitta fakta till att bedöma dem. Det behandlas som en tillämpning av CapacityShift.
+Concrete example:Konkret exempel: A first pilot with adult learners is planned, scored on a 0–12 point scale after seven days.En första pilot med vuxna studerande är planerad, med poäng på en skala 0–12 efter sju dagar.
+Status today:Status i dag: Plan only. No outcomes have been measured yet, so there is no model or result to show.Endast plan. Inga utfall har mätts ännu, så det finns ingen modell eller något resultat att visa.
+Research design · October 2026Forskningsdesign · oktober 2026
+EconoShift: how the test was planned, and how it wentEconoShift: så planerades testet, och så gick det
+These seven figures come from the EconoShift research plan of 14 October 2026. They show the design before any result was known: what was to be tested, how it could fail and what it might be good for. The main idea, that country-specific stress coefficients improve forecasts, was then tested on banking crises (country coefficients) and on three FieldShift targets (regional coefficients). It was not supported (see the EconoShift card above). The figures are kept because a plan made in advance is what makes a negative result credible.De här sju figurerna kommer från EconoShifts forskningsplan den 14 oktober 2026. De visar upplägget innan något resultat var känt: vad som skulle prövas, hur det kunde misslyckas och vad det kunde vara bra för. Huvudidén, att landspecifika stresskoefficienter förbättrar prognoserna, prövades sedan på bankkriser (landkoefficienter) och på tre av FieldShifts mål (regionkoefficienter). Den fick inte stöd (se EconoShift-kortet ovan). Figurerna står kvar eftersom en plan som gjorts i förväg är det som gör ett negativt resultat trovärdigt.
+Click a figure to open it full size.Klicka på en figur för att öppna den i full storlek. Figurerna är översatta till svenska från originalen på engelska.
+1. The core modelKärnmodellenWhat you see:Det här ser du: Seven steps from data to stress index, country coefficient κ, threshold, risk regime, policy preparation and public value.Sju steg från data till stressindex, landkoefficient κ, tröskel, riskregim, beredskap och samhällsnytta.What it means:Det betyder: The idea that was tested: that each country has its own sensitivity to stress.Idén som prövades: att varje land har sin egen känslighet för stress.
+2. The identification problemIdentifieringsproblemetWhat you see:Det här ser du: Why κ, the factor √3/4, the baseline risk and the decision threshold have to be kept apart.Varför κ, faktorn √3/4, basrisken och beslutsgränsen måste hållas isär.What it means:Det betyder: If κ is estimated freely, √3/4 cannot be tested on its own. That is why the site treats √3/4 as a candidate, not a result.Om κ skattas fritt går √3/4 inte att pröva separat. Därför behandlar webbplatsen √3/4 som en kandidat, inte ett resultat.
+3. The model tournamentModellturneringenWhat you see:Det här ser du: A ladder of models, from a simple common model to country-specific coefficients, all on the same data.En stege av modeller, från en enkel gemensam modell till landspecifika koefficienter, alla på samma data.What it means:Det betyder: A fair contest: only the coefficients differ, so any gain can be attributed to them.En rättvis tävling: bara koefficienterna skiljer sig, så en eventuell vinst kan tillskrivas dem.
+4. Hypotheses and falsificationHypoteser och falsifieringWhat you see:Det här ser du: Ten hypotheses (H1–H10) and six patterns that would prove them wrong (FALS-001 to 006).Tio hypoteser (H1–H10) och sex mönster som skulle visa att de är fel (FALS-001 till 006).What it means:Det betyder: The main hypothesis H1 was later tested and not supported: FALS-001 occurred.Huvudhypotesen H1 prövades senare och fick inte stöd: FALS-001 inträffade.
+5. The economic stress indexDet ekonomiska stressindexetWhat you see:Det här ser du: Seven blocks of indicators: inflation, labour market, credit, public finances, external shocks, liquidity and expectations.Sju block av indikatorer: inflation, arbetsmarknad, kredit, offentliga finanser, externa chocker, likviditet och förväntningar.What it means:Det betyder: The index must be fixed before the coefficients are tested, otherwise one can hide the other’s weakness.Indexet måste låsas innan koefficienterna prövas, annars kan det ena dölja det andras svaghet.
+6. The research roadmapForskningsplanenWhat you see:Det här ser du: Six work packages, from literature review to model tournament, generalisation and a policy pilot.Sex arbetspaket, från litteraturgenomgång till modellturnering, generalisering och en pilot med beslutsfattare.What it means:Det betyder: The plan said in advance that a negative result is publishable. It was.Planen sa i förväg att ett negativt resultat är publicerbart. Det blev det.
+7. The value chainVärdekedjanWhat you see:Det här ser du: How earlier warning could, if it worked, lead to better preparation for governments, central banks and households.Hur tidigare varning skulle kunna leda till bättre beredskap för regeringar, centralbanker och hushåll, om den fungerade.What it means:Det betyder: A hoped-for benefit, not a demonstrated one.En förhoppning om nytta, inte en påvisad nytta.
+Idea · not startedIdé · inte påbörjad
+Further areas we would like to testFler områden vi vill pröva
+These exist only as ideas. There is no model, data or protocol yet, so there is nothing to report as a result. Under the depth-before-breadth policy they will not be started until an existing area has passed a blind test.De finns bara som idéer. Det finns ännu ingen modell, data eller något protokoll, så det finns inget att redovisa som resultat. Enligt principen om fördjupning före breddning påbörjas de inte förrän ett befintligt område har klarat ett blindtest.
+MarketShift – stress, volatility and liquidity shortages in financial markets.stress, volatilitet och likviditetsbrist på finansmarknader.
+HealthShift – early signs of overload and organisational strain in health systems. Not diagnostics.tidiga tecken på överbelastning och organisatorisk påfrestning i vården. Inte diagnostik.
+BrainShift – how the state of the brain shifts between stable patterns.hur hjärnans tillstånd skiftar mellan stabila mönster.
+SportShift – fast shifts in momentum and team dynamics in competition.snabba skiften i momentum och lagdynamik i tävling.
+Researchers who want to help build a test in one of these areas are welcome to get in touch: kontakt [at] fieldshift.org.Forskare som vill hjälpa till att bygga ett test inom något av områdena är välkomna att höra av sig: kontakt [at] fieldshift.org.
+For researchers: the mathematics, data and how to contributeFör forskare: matematiken, data och hur du kan bidra
+Definition 1 (one-year state model).Definition 1 (ettårig tillståndsmodell). For system or country i in year t, with state x and measured control u:För system eller land i år t, med tillstånd x och uppmätt kontroll u:
+xi,t+1 = ai + φ·xi,t + δ·(t − 1900)/10 + β·ui,t + εi,t
+φ is persistence (how much of this year’s state carries into next year), δ a linear trend and β the association with the control. Forecasts are compared with the naive forecast x̂t+1 = xt by the ratio of root-mean-square errors; below 1 means the model was better.φ är persistens (hur mycket av årets tillstånd som följer med till nästa år), δ en linjär trend och β sambandet med kontrollen. Prognoserna jämförs med den naiva prognosen x̂t+1 = xt genom kvoten mellan kvadratiska medelfel; under 1 betyder att modellen var bättre.
+Definition 2 (crisis risk model, EconoShift).Definition 2 (krisriskmodell, EconoShift).
+logit P(Yi = 1) = α + ag + (βS + bg)·Si + βZ·Zi
+S is stress (credit/GDP), Z other fixed predictors and g a group such as a country. Group deviations are pulled toward the common model by a penalty chosen on validation data:S är stress (kredit/BNP), Z övriga förbestämda förklaringsvariabler och g en grupp, till exempel ett land. Gruppavvikelserna dras mot den gemensamma modellen av en straffterm som väljs på valideringsdata: LossFörlust = −log L + λβ‖β‖²/2 + λg(‖a‖² + ‖b‖²)/2
+Proposition (identification).Sats (identifiering). In the oscillator form ẍ + γẋ + ω²x = F(t), if the driving force F is unknown and free, the observed path alone does not identify the damping γ: for every γ one can define Fγ(t) = ẍ + γẋ + ω²x.I oscillatorformen ẍ + γẋ + ω²x = F(t) gäller: om drivkraften F är okänd och fri identifierar den observerade banan ensam inte dämpningen γ, eftersom man för varje γ kan definiera Fγ(t) = ẍ + γẋ + ω²x. Proof.Bevis. Fγ reproduces x(t) exactly for every γ, so the data cannot distinguish between them. ∎ Therefore γ is reported as not identified in all four systems. In the same way, κ and √3/4 in the threshold κ·√3/4 cannot be tested separately when κ is estimated freely.Fγ återger x(t) exakt för varje γ, så data kan inte skilja dem åt. ∎ Därför redovisas γ som ej identifierad i alla fyra systemen. På samma sätt går κ och √3/4 i tröskeln κ·√3/4 inte att pröva var för sig när κ skattas fritt.
+SystemSystem
+φ
+95% interval95 % intervall
+Model ÷ naive errorModell ÷ naivt fel
+DataData
+EconoShift – credit/GDPkredit/BNP
+0.9700,970
+0.956–0.9800,956–0,980
+1.0601,060
+JST R6, 18 countriesländer
+DemShift – electoral democracyvaldemokrati
+0.9570,957
+0.944–0.9670,944–0,967
+1.0021,002
+V-Dem v16, 159 countriesländer
+EcoShift – North Sea codNordsjötorsk
+0.8530,853
+0.653–0.9780,653–0,978
+2.3932,393
+ICES 2022
+ClimateShift – September sea iceseptemberhavsis
+0.0630,063
+−0.480–0.262−0,480–0,262
+0.8470,847
+NSIDC, HadCRUT5
+Evaluation periods: economy and democracy 1986–2009, cod 2000–2021, sea ice 2010–2024. No economic or democratic observations after 2009 were used. Intervals are bootstrap intervals (2,000 draws) and conditional on the model.Utvärderingsperioder: ekonomi och demokrati 1986–2009, torsk 2000–2021, havsis 2010–2024. Inga ekonomiska eller demokratiska observationer efter 2009 användes. Intervallen är bootstrapintervall (2 000 drag) och villkorade på modellen.
+How a new domain is added:Så läggs ett nytt område till: 1) define the outcome and time step; 2) freeze the measurement model; 3) test identification on simulated cases with known answers; 4) fit a common model before group models; 5) validate on new periods and groups, reporting false alarms and missed events; 6) record the status honestly, including “not estimated”.1) definiera utfallet och tidssteget; 2) frys mätmodellen; 3) pröva identifieringen på simulerade fall med kända svar; 4) skatta en gemensam modell före gruppmodeller; 5) validera på nya perioder och grupper och redovisa falsklarm och missade händelser; 6) registrera statusen ärligt, också ”ej skattad”.
+Data sources: Jordà, Schularick & Taylor (2017), Macrohistory Database R6 (non-commercial licence); V-Dem v16; ICES North Sea cod 2022; NSIDC Sea Ice Index v4; HadCRUT.5.2.0.0.Datakällor: Jordà, Schularick och Taylor (2017), Macrohistory Database R6 (icke-kommersiell licens); V-Dem v16; ICES Nordsjötorsk 2022; NSIDC Sea Ice Index v4; HadCRUT.5.2.0.0.
+Open Lab · an open-source research fieldÖppet labb · ett forskningsfält med öppen källkod
+Open Lab: test, refine, try to prove us wrongÖppet labb: pröva, förfina, försök visa att vi har fel
+This is the workshop. Here you can run experiments yourself, see which hypotheses are open, under test, unsupported or withdrawn, and propose your own. The lab is free to play in, but nothing here counts as a result until it has passed the same seven steps as everything else.Det här är verkstaden. Här kan du köra experiment själv, se vilka hypoteser som är öppna, under prövning, utan stöd eller tillbakadragna, och föreslå egna. I labbet får man leka fritt, men inget här räknas som resultat förrän det har klarat samma sju steg som allt annat.
+IdeaIdéA question, an analogy, a hunch. Free to share.En fråga, en analogi, en aning. Fritt att dela.
+HypothesisHypotesStated so that data could prove it wrong.Formulerad så att data kan visa att den är fel.
+PreregisterFörregistreraOutcome, data, model and success criterion fixed and dated.Utfall, data, modell och framgångskriterium fastställs och dateras.
+SimulateSimuleraCan the method find a known answer in invented data?Hittar metoden ett känt svar i påhittade data?
+LockLåsThe forecast is published before the outcome exists.Prognosen publiceras innan utfallet finns.
+ScorePoängsättAgainst a simple forecast, on data the model has never seen.Mot en enkel prognos, på data som modellen aldrig sett.
+Publish any resultPublicera alla resultatPositive, negative or null. Nothing is deleted.Positivt, negativt eller noll. Inget raderas.
+What you see:Det här ser du: the path every idea takes, from a free idea (grey) through testable hypothesis and preregistration (yellow), testing (blue) to publication (green). The order matters: the success criterion is fixed before anyone sees the outcome.vägen varje idé går, från fri idé (grå) via prövbar hypotes och förregistrering (gul), prövning (blå) till publicering (grön). Ordningen spelar roll: framgångskriteriet bestäms innan någon har sett utfallet.
+Experiment 1 · simulation with invented dataExperiment 1 · simulering med påhittade data
+Why is it so hard to beat “next year like this year”?Varför är det så svårt att slå ”nästa år som i år”?
+In the Domains section three of four real models lost to the simple forecast. This experiment shows why. The computer invents a time series with a persistence φ that you choose, fits a model on the first years and forecasts the rest one year at a time. Then it repeats the whole thing 400 times.Under Områden förlorade tre av fyra verkliga modeller mot den enkla prognosen. Det här experimentet visar varför. Datorn hittar på en tidsserie med en persistens φ som du väljer, anpassar en modell på de första åren och gör prognoser för resten, ett år i taget. Sedan upprepas allt 400 gånger.
+Like democracy (φ 0.96)Som demokrati (φ 0,96)Like credit/GDP (φ 0.97)Som kredit/BNP (φ 0,97)Like cod (φ 0.85)Som torsk (φ 0,85)Like sea ice (φ 0.06)Som havsis (φ 0,06)
+Persistence φPersistens φ
+Years for fittingÅr för anpassning
+New random drawNy slumpdragningDraw againDra igen ↻
+–This run: model ÷ naive errorDen här körningen: modell ÷ naivt fel
+–Median over 400 runsMedian över 400 körningar
+–Runs where the model wonKörningar där modellen vann
+–Best possible (theory)Bästa möjliga (teori)
+One run: the last 30 yearsEn körning: de sista 30 åren
+400 runs: how often does the model win?400 körningar: hur ofta vinner modellen?
+Experiment 2 · simulation with invented dataExperiment 2 · simulering med påhittade data
+Where should the warning threshold be?Var ska varningsgränsen ligga?
+Every warning system trades missed events against false alarms. Move the threshold and see what happens to 100 country-years, where about 14 (the same share as in the EconoShift test, 35 of 258) end in a crisis. “Separation” is how much higher the risk score is, on average, before a real crisis.Varje varningssystem byter missade händelser mot falsklarm. Flytta gränsen och se vad som händer med 100 landår, där ungefär 14 (samma andel som i EconoShifts test, 35 av 258) slutar i kris. ”Separation” är hur mycket högre riskpoängen i genomsnitt är före en verklig kris.
+Like the EconoShift base model (AUC 0.70)Som EconoShifts basmodell (AUC 0,70)A strong signal (AUC 0.92)En stark signal (AUC 0,92)No signal (AUC 0.50)Ingen signal (AUC 0,50)
+Separation dSeparation d
+Warning threshold cVarningsgräns c
+–Crises warned ofKriser som varnades
+–False alarm rateAndel falsklarm
+–Warnings that were realVarningar som var verkliga
+–AUCAUC
+100 country-years100 landår
+crisis, warnedkris, varnadcrisis, missedkris, missadfalse alarmfalsklarmcalm, no warninglugnt, ingen varning
+The trade-off curve (ROC)Avvägningskurvan (ROC)
+Validation plan · proposal, November 2026Valideringsplan · förslag, november 2026
+Putting the hexagon model to the testAtt pröva hexagonmodellen
+We review our own mathematics the way a critic would. The hexagon geometry is exact, but whether its numbers mean anything as thresholds in social systems is an open hypothesis. The review found no support for universal collapse thresholds shared across domains, and the claims that went beyond the evidence have been withdrawn (see the hypothesis board).Vi granskar vår egen matematik som en kritiker skulle göra. Hexagonens geometri är exakt, men om dess tal betyder något som gränsvärden i samhällssystem är en öppen hypotes. Granskningen fann inget stöd för universella kollapsgränser som gäller i alla domäner, och de påståenden som gick längre än belägget har dragits tillbaka (se hypotestavlan).
+Independent review of nine mathematical propositions, each with a proof or a counterexample.Oberoende granskning av nio matematiska satser, var och en med bevis eller motexempel.
+Simulations that check whether the parameters can be estimated at all from realistic data.Simuleringar som prövar om parametrarna alls går att skatta ur realistiska data.
+A frozen comparison against simple baselines, on data the model has never seen.En fryst jämförelse mot enkla referensmodeller, på data som modellen aldrig sett.
+The years 2010–2022 remain reserved for the preregistered test FS-004 and are not used.Åren 2010–2022 är fortfarande reserverade för det förregistrerade testet FS-004 och används inte.
+For studentsFör studenter
+Thesis projects: test a piece of FieldShiftUppsatser: pröva en del av FieldShift
+Master’s and doctoral students are welcome to test parts of the framework. Two example questions:Studenter på master- och forskarnivå är välkomna att pröva delar av ramverket. Två exempel på frågor:
+How quickly can public institutions get a verified correction out during an information disruption?Hur snabbt kan offentliga institutioner få ut en verifierad rättelse vid en informationsstörning?
+Do simple measures of channel dependence or delayed correction improve early warning compared with baseline forecasts?Förbättrar enkla mått på kanalberoende eller fördröjd rättelse den tidiga varningen jämfört med referensprognoser?
+Every project gets a precise outcome definition, a double-coded pilot, preregistration before the main analysis and open code. A null result counts as a contribution.Varje projekt får en exakt definition av utfallet, en dubbelkodad pilot, förregistrering före huvudanalysen och öppen kod. Ett nollresultat räknas som ett bidrag.
+Get in touch about a thesis →Hör av dig om en uppsats →
+Wanted: independent replicationSökes: oberoende replikering
+Replicate us, and publish whatever you findReplikera oss, och publicera vad du än hittar
+The two top rungs of the evidence ladder are empty. The quickest way to fill them is for someone who is not the author to rerun the analysis.De två översta stegen på beläggstegen är tomma. Det snabbaste sättet att fylla dem är att någon annan än upphovspersonen kör om analysen.
+Download V-Dem v16 and the replication package.Ladda ned V-Dem v16 och replikeringspaketet.
+Run the two R scripts and compare your output with the CSV files.Kör de två R-skripten och jämför resultatet med CSV-filerna.
+Publish the outcome (a GitHub issue, a preprint or a note), whether it confirms or contradicts.Publicera utfallet (ett GitHub-ärende, en preprint eller en kort notis), vare sig det bekräftar eller motsäger.
+Every replication, positive or negative, is listed in the scorecard with your name.Varje replikering, positiv eller negativ, listas i facit med ditt namn.
+Replication packageReplikeringspaket ↗Report a resultRapportera ett resultat ↗
+Policy since 1 December 2026Princip sedan 1 december 2026
+Depth before breadthFördjupning före breddning
+No new “Shift” areas will be opened until at least one existing area has passed a blind, preregistered test. MarketShift, HealthShift, BrainShift and SportShift stay ideas until then.Inga nya ”Shift”-områden öppnas förrän minst ett befintligt område har klarat ett blint, förregistrerat test. MarketShift, HealthShift, BrainShift och SportShift förblir idéer till dess.
+The priority order is: (1) independent replication of the CDRS and the asymmetry ℋ; (2) a peer-reviewed article on one core result; (3) a blind test of ClimateShift; (4) the scored EconoShift forward test in 2027.Prioritetsordningen är: (1) oberoende replikering av CDRS och asymmetrin ℋ; (2) en referentgranskad artikel om ett kärnresultat; (3) ett blindtest av ClimateShift; (4) det poängsatta framåttestet för EconoShift 2027.
+Who checks the author?Vem kontrollerar upphovspersonen? Time stamps and checksums that cannot be changed afterwards, public code and data, and, we hope, you.Tidsstämplar och kontrollsummor som inte kan ändras i efterhand, öppen kod och data, och förhoppningsvis du.
+The hypothesis boardHypotestavlan
+Every claim FieldShift has made or tested, sorted by status. Negative and withdrawn ones stay visible, because knowing what does not work is part of the result.Varje påstående som FieldShift har gjort eller prövat, sorterat efter status. Negativa och tillbakadragna står kvar, eftersom kunskap om vad som inte fungerar är en del av resultatet.
+Open or plannedÖppen eller planerad
+CapacityShiftCapacityShiftWhen information becomes free, the bottleneck moves from finding facts to judging them.När information blir gratis flyttar flaskhalsen från att hitta fakta till att bedöma dem.Working hypothesis, not yet testedArbetshypotes, ännu inte prövad
+EduShift pilotEduShift-pilotAdult learners scored 0–12 after seven days.Vuxna studerande poängsätts 0–12 efter sju dagar.Planned, no outcomes measuredPlanerad, inga utfall mätta
+Four new areasFyra nya områdenMarketShift, HealthShift, BrainShift, SportShift.MarketShift, HealthShift, BrainShift, SportShift.Ideas only: no data or protocolBara idéer: ingen data eller protokoll
+Under testUnder prövning
+EconoShift, forward testEconoShift, framåttestDoes credit stress warn of banking crises in years not yet observed?Varnar kreditstress för bankkriser under år som ännu inte observerats?Frozen; scored in 2027Fryst; poängsätts 2027
+ClimateShift, sea iceClimateShift, havsisThe one-year model beats “next year like this year” for September sea ice.Ettårsmodellen slår ”nästa år som i år” för septemberhavsisen.Exploratory (ratio 0.847); blind protocol plannedExplorativt (kvot 0,847); blindprotokoll planerat
+Not supportedInte stödd
+Credit “memory”Kredit-”minne”A memory of earlier credit stress adds information about bank crises.Ett minne av tidigare kreditstress tillför information om bankkriser.A control without new information did as well; false alarms roseEn kontroll utan ny information gjorde lika bra; falsklarmen ökade
+One-year persistenceEttårig persistensA simple persistence model beats the naive forecast for democracy, credit and cod.En enkel persistensmodell slår den naiva prognosen för demokrati, kredit och torsk.Ratios 1.002, 1.060 and 2.393Kvoter 1,002, 1,060 och 2,393
+Country coefficientsLandkoefficienterSeparate coefficients per country improve crisis forecasts.Separata koefficienter per land förbättrar krisprognoserna.No gain on validation dataIngen förbättring på valideringsdata
+Cannot be tested as statedGår inte att pröva i nuvarande form
+Damping γDämpningen γThe damping of a system can be read from its path.Ett systems dämpning kan avläsas ur dess bana.Not identified when the driving force is unknown (see the proof in Domains)Ej identifierad när drivkraften är okänd (se beviset under Områden)
+κ and √3/4κ och √3/4The two factors of the threshold κ·√3/4 can be tested one by one.Tröskelns två faktorer κ·√3/4 kan prövas var för sig.Only their product is estimatedBara produkten skattas
+WithdrawnTillbakadragen
+Factors 10 and 1.77Faktorerna 10 och 1,77Formulas from 25 November 2026.Formler från 25 november 2026.Withdrawn: no sourceTillbakadragna: saknade källa
+Hexagon claimsHexagonpåståendenGolden-ratio derivation, “closed algebra of seven constants”, “every seventh wave”, one shared threshold for cancer, climate and democracy.Härledning via gyllene snittet, ”sluten algebra med sju konstanter”, ”var sjunde våg”, en gemensam gräns för cancer, klimat och demokrati.Withdrawn and listed, not deletedTillbakadragna och listade, inte raderade
+Propose an experimentFöreslå ett experiment
+Copy the template, fill it in and send it before you look at the outcome data. A dated preregistration is what turns an idea into a test.Kopiera mallen, fyll i den och skicka den innan du tittar på utfallsdata. En daterad förregistrering är det som gör en idé till ett test.
+# Preregistration – FieldShift Open Lab
+Title:
+Author(s) and date:
+1. Hypothesis (one sentence that data could prove wrong):
+2. Outcome: what is measured, unit, time step:
+3. Data: source, version, years used for fitting / tuning / testing:
+4. Reserved data that will NOT be opened before scoring:
+5. Model (formula) and the simple forecast it must beat:
+6. Success criterion, fixed in advance (e.g. RMSE ratio < 0.95, false alarms ≤ 15 %):
+7. Simulation check: can the method recover a known answer?
+8. What would count as a negative result:
+9. Deviations (filled in later, dated):# Förregistrering – FieldShift Öppet labb
+Titel:
+Upphovsperson(er) och datum:
+1. Hypotes (en mening som data kan visa är fel):
+2. Utfall: vad mäts, enhet, tidssteg:
+3. Data: källa, version, år för anpassning / justering / prövning:
+4. Reserverad data som INTE öppnas före poängsättning:
+5. Modell (formel) och den enkla prognos den måste slå:
+6. Framgångskriterium, bestämt i förväg (t.ex. RMSE-kvot < 0,95, falsklarm ≤ 15 %):
+7. Simuleringskontroll: hittar metoden ett känt svar?
+8. Vad som räknas som negativt resultat:
+9. Avsteg (fylls i senare, daterade):
+Copy templateKopiera mallenSend toSkicka till kontakt [at] fieldshift.org
+Ground rules of the labLabbets grundregler
+Simulations and sandbox runs are teaching tools, never results.Simuleringar och sandlådekörningar är pedagogiska verktyg, aldrig resultat.
+Every model must beat a simple forecast on data it has not seen.Varje modell måste slå en enkel prognos på data den inte har sett.
+Reserved test periods stay closed until the forecast is locked.Reserverade testperioder hålls stängda tills prognosen är låst.
+False alarms and missed events are always reported, not only averages.Falsklarm och missade händelser redovisas alltid, inte bara medelvärden.
+Negative and null results are published in the same place as positive ones.Negativa resultat och nollresultat publiceras på samma ställe som positiva.
+Deviations from a protocol are dated and explained, never hidden.Avsteg från ett protokoll dateras och förklaras, döljs aldrig.
+Code and data are public so that anyone can rerun everything.Kod och data är öppna så att vem som helst kan köra om allt.
+Code and data on GitHubKod och data på GitHub ↗Rerun the resultsKör om resultaten ↗
+For researchers: the mathematics behind the two experimentsFör forskare: matematiken bakom de två experimenten
+Definition 3 (stationary AR(1) process).Definition 3 (stationär AR(1)-process). LetLåt xt+1 = μ + φ(xt − μ) + εt+1, with |φ| < 1 and independent ε with mean 0 and variance σ². Then Var(x) = σ²/(1 − φ²).med |φ| < 1 och oberoende ε med medelvärde 0 och varians σ². Då gäller Var(x) = σ²/(1 − φ²).
+Proposition 1 (the ceiling on improvement).Sats 1 (taket för förbättring). Even a model that knows μ and φ exactly cannot have a smaller error, relative to the naive forecast x̂t+1 = xt, thanInte ens en modell som känner μ och φ exakt kan få mindre fel, i förhållande till den naiva prognosen x̂t+1 = xt, än RMSEmodelmodell / RMSEnaivenaiv = √((1 + φ)/2).
+Proof.Bevis. The best forecast has error εt+1, so its mean squared error is σ². The naive error is xt+1 − xt = (φ − 1)(xt − μ) + εt+1, whose two terms are independent, so its mean squared error is (1 − φ)²σ²/(1 − φ²) + σ² = σ²(1 − φ)/(1 + φ) + σ² = 2σ²/(1 + φ). The ratio of the root mean squared errors is √(σ² · (1 + φ)/(2σ²)) = √((1 + φ)/2). ∎Den bästa prognosen har felet εt+1, så dess medelkvadratfel är σ². Det naiva felet är xt+1 − xt = (φ − 1)(xt − μ) + εt+1, där de två termerna är oberoende, så medelkvadratfelet blir (1 − φ)²σ²/(1 − φ²) + σ² = σ²(1 − φ)/(1 + φ) + σ² = 2σ²/(1 + φ). Kvoten mellan rotmedelkvadratfelen blir √(σ² · (1 + φ)/(2σ²)) = √((1 + φ)/2). ∎
+Consequence: at φ = 0.96 the best possible gain is about 1 percent (√0.98 ≈ 0.990). The error from estimating μ and φ on a few decades is easily larger than that, which is why persistent series such as democracy and credit/GDP rarely beat the naive forecast. At φ = 0.06 the ceiling is √0.53 ≈ 0.73, so there is room to win. The assumption is stationarity; a trend or a structural break changes the result.Följd: vid φ = 0,96 är den största möjliga vinsten ungefär 1 procent (√0,98 ≈ 0,990). Felet av att skatta μ och φ på några decennier blir lätt större än så, och därför slår persistenta serier som demokrati och kredit/BNP sällan den naiva prognosen. Vid φ = 0,06 är taket √0,53 ≈ 0,73, så där finns utrymme att vinna. Antagandet är stationaritet; en trend eller ett strukturbrott ändrar resultatet.
+Definition 4 (equal-variance signal model).Definition 4 (signalmodell med lika varians). The risk score S is normally distributed with variance 1: mean 0 before calm years and mean d before crisis years. A warning is issued when S > c. Hit rate H = 1 − Φ(c − d), false alarm rate F = 1 − Φ(c), where Φ is the standard normal distribution function.Riskpoängen S är normalfördelad med varians 1: medelvärde 0 före lugna år och medelvärde d före krisår. En varning ges när S > c. Träffandel H = 1 − Φ(c − d), falsklarmsandel F = 1 − Φ(c), där Φ är standardnormalfördelningens fördelningsfunktion.
+Proposition 2.Sats 2. (a) AUC = Φ(d/√2). (b) H and F both fall as c rises, so no threshold can raise the hit rate without also raising the false alarm rate.(a) AUC = Φ(d/√2). (b) Både H och F minskar när c ökar, så ingen gräns kan höja träffandelen utan att också höja falsklarmsandelen.
+Proof.Bevis. (a) AUC is the probability that a random crisis year scores higher than a random calm year: P(S1 − S0 > 0), where S1 − S0 is normal with mean d and variance 2, which gives Φ(d/√2). (b) Φ is strictly increasing, so 1 − Φ(c − d) and 1 − Φ(c) are strictly decreasing in c. ∎(a) AUC är sannolikheten att ett slumpvis krisår får högre poäng än ett slumpvis lugnt år: P(S1 − S0 > 0), där S1 − S0 är normalfördelad med medelvärde d och varians 2, vilket ger Φ(d/√2). (b) Φ är strängt växande, så 1 − Φ(c − d) och 1 − Φ(c) är strängt avtagande i c. ∎
+The EconoShift base model had AUC 0.703, which corresponds to d ≈ 0.75 under this simplified model. The share of warnings that are real is p·H / (p·H + (1 − p)·F), with base rate p = 35/258 ≈ 0.136; with a rare outcome, most warnings are false even at a decent AUC.EconoShifts basmodell hade AUC 0,703, vilket motsvarar d ≈ 0,75 i den här förenklade modellen. Andelen varningar som är verkliga är p·H / (p·H + (1 − p)·F), med basfrekvensen p = 35/258 ≈ 0,136; när utfallet är ovanligt är de flesta varningar falska även vid en hygglig AUC.
+Implementation: the experiments run in your browser with a fixed pseudo-random generator (mulberry32) and Box–Muller normal draws; the model in Experiment 1 is fitted by ordinary least squares on xt+1 = a + b·xt, with 20 test years. The source code is in this page.Genomförande: experimenten körs i din webbläsare med en fast pseudoslumpgenerator (mulberry32) och normalfördelade dragningar enligt Box–Muller; modellen i experiment 1 skattas med minsta kvadratmetoden på xt+1 = a + b·xt, med 20 testår. Källkoden finns i den här sidan.
+Models and algorithms · open libraryModeller och algoritmer · öppet bibliotek
+Every formula, every line of code, easy to findVarje formel och varje kodrad, lätt att hitta
+Nothing on this site should be taken on trust. Search the library for a model, a number or a word, and follow the link to the formula, the code or the data behind it.Inget på den här webbplatsen ska behöva tas på förtroende. Sök i biblioteket efter en modell, ett tal eller ett ord, och följ länken till formeln, koden eller datan bakom.
+All code is in the public GitHub repository. The status label on each entry follows the same rules as the rest of the site.All kod finns i det öppna GitHub-förrådet. Statusetiketten på varje post följer samma regler som resten av webbplatsen.
+For youFör dig
+Pick your way inVälj din väg in
+The same research, explained at the depth you need.Samma forskning, förklarad på det djup du behöver.
+In the classroom:I klassrummet: a teacher uses the fall-and-recovery chart to start a discussion. Students compare countries in the dashboard and argue about what the warning signs are.en lärare använder kurvan över fall och återhämtning för att starta en diskussion. Eleverna jämför länder i dashboarden och diskuterar vilka varningstecknen är.
+Why it works:Varför det fungerar: one picture, real data and an open question make democracy concrete for young people.en bild, riktig data och en öppen fråga gör demokratin konkret för unga.
+AI-generated illustrationAI-genererad illustration
+In the newsroom:På redaktionen: a journalist checks a country's score and data series before an election piece, and links to the locked forecast.en journalist kontrollerar ett lands värde och dataserie inför en valartikel och länkar till den låsta prognosen.
+Why it works:Varför det fungerar: every number has a source and a date, so it can be quoted correctly and checked by readers.varje siffra har källa och datum, så den kan citeras rätt och kontrolleras av läsarna.
+AI-generated illustrationAI-genererad illustration
+Young people and the curiousUnga och nyfikna
+Start with the vase: it takes a second to break and an afternoon to glue.Börja med vasen: en sekund att krossa, en eftermiddag att limma.
+Look up your own country in the dashboard and see which zone it is in.Slå upp ditt eget land i dashboarden och se vilken zon det ligger i.
+Watch for the signs: courts captured, free media silenced, rules changed so leaders cannot be voted out.Håll utkik efter tecknen: domstolar som tas över, fria medier som tystas, regler som ändras så att ledare inte kan röstas bort.
+StudentsStudenter
+Read the methodology and the "why FieldShift is different" argument.Läs metodbeskrivningen och argumentet om varför FieldShift skiljer sig.
+Download the data and reproduce a country's score yourself.Ladda ned datan och räkna själv fram ett lands värde.
+Use the open questions as thesis ideas.Använd de öppna frågorna som idéer till uppsatser.
+TeachersLärare
+Use the four zones and the asymmetry chart in civics lessons.Använd de fyra zonerna och asymmetrikurvan i samhällskunskapen.
+Let students compare Poland and Hungary: two declines, different roads back.Låt eleverna jämföra Polen och Ungern: två förfall, olika vägar tillbaka.
+Run a class forecast: lock a prediction before an election and score it afterwards.Gör en klassprognos: lås en förutsägelse före ett val och utvärdera den efteråt.
+JournalistsJournalister
+Quote numbers with their source and data series, as shown on this page.Citera siffror med källa och dataserie, som på den här sidan.
+Before an election, check the locked VoteShift forecast; afterwards, check its score.Kolla den låsta VoteShift-prognosen före ett val, och dess resultat efteråt.
+Use the glossary to explain the terms correctly.Använd ordlistan för att förklara begreppen rätt.
+ResearchersForskare
+Every formula is open as code, with step-by-step calculations.Varje formel finns öppet som kod, med beräkningar steg för steg.
+Test sets are protected: reserved periods are not opened for tuning.Testdata skyddas: reserverade perioder öppnas inte för att justera modellerna.
+Challenge any claim: open an issue in the public repository.Utmana vilket påstående som helst: öppna ett ärende i det öppna förrådet.
+Decision-makersBeslutsfattare
+Read the zones as time windows: the earlier you act, the cheaper it is.Läs zonerna som tidsfönster: ju tidigare du agerar, desto billigare blir det.
+Look at which institutional layer moves first in a country.Se vilket institutionellt lager som rör sig först i ett land.
+Treat a warning as a reason to look closer, not as a verdict.Se en varning som ett skäl att titta närmare, inte som en dom.
+Open scienceÖppen vetenskap
+Check everything yourselfKontrollera allt själv
+FieldShift is built so that you do not have to trust the author. Data, code, thresholds and forecasts are public, versioned and dated.FieldShift är byggt så att du inte behöver lita på upphovspersonen. Data, kod, gränsvärden och prognoser är öppna, versionerade och daterade.
+What you see:Det här ser du: researchers going through a risk map together, the way FieldShift wants its work to be used: questioned, tested and improved by others.forskare som tillsammans går igenom en riskkarta, så som FieldShift vill att arbetet ska användas: ifrågasatt, prövat och förbättrat av andra.
+AI-generated illustrationAI-genererad illustration
+Code and dataKod och data ↗
+The public GitHub repository: scripts, thresholds, locked forecasts and scores.Det öppna förrådet på GitHub: skript, gränsvärden, låsta prognoser och resultat.
+The argumentArgumentet ↗
+What FieldShift adds beyond existing democracy indices, and what it does not claim.Vad FieldShift tillför utöver befintliga demokratiindex, och vad det inte påstår.
+Archived publicationsArkiverade publikationer ↗
+Versioned releases with DOIs on Zenodo, starting with the CapacityShift Casebook.Versionerade utgåvor med DOI på Zenodo, med början i CapacityShift Casebook.
+Replication codeReplikeringskod ↗
+The scripts behind the results, with step-by-step instructions for running them yourself.Skripten bakom resultaten, med steg-för-steg-instruktioner för att köra dem själv.
+Research registryForskningsregistret
+One study, one permanent identifier, one public lifecycleEn studie, en permanent beteckning, en öppen livscykel
+Every study gets one permanent identifier when it enters the research process, for example FS-004. It keeps that identifier from first idea through preregistration, test, replication and publication. Only the versions of its documents change, never its identity. That way every result can be traced back to the protocol that was frozen before the data were opened. Identifiers already in public use, such as FS-004 and FS-ADS-006, are never renumbered; new studies get identifiers of the form FSRI-DEM-001 (institute, domain, number), and a public cross-reference links the two.Varje studie får en permanent beteckning när den går in i forskningsprocessen, till exempel FS-004. Den behåller beteckningen från första idé genom förregistrering, test, replikering och publicering. Det är bara dokumentens versioner som ändras, aldrig studiens identitet. På så sätt kan varje resultat spåras tillbaka till protokollet som frystes innan data öppnades. Beteckningar som redan används offentligt, till exempel FS-004 och FS-ADS-006, numreras aldrig om. Nya studier får beteckningar av formen FSRI-DEM-001 (institut, domän, nummer), och en öppen korsreferens kopplar ihop de två.
+DraftUtkast
+PilotPilot
+FrozenFryst
+PreregisteredFörregistrerad
+ExecutedGenomförd
+Results reportedResultat redovisat
+ReplicatedReplikerad
+Peer reviewedGranskad av andra forskare
+The public registry shows only the stage a study has actually reached, and only what can be checked. Negative results are reported as results. Every frozen object carries a version, a date, a SHA-256 checksum and a code commit, and a DOI when it is archived on Zenodo. Later versions never overwrite earlier ones. The last two stages, shown with dashed borders, have not yet been reached by any FieldShift study.Det öppna registret visar bara det steg som en studie faktiskt har nått, och bara det som går att kontrollera. Negativa resultat redovisas som resultat. Varje fryst del har version, datum, SHA-256-kontrollsumma och kodversion, och en DOI när den arkiveras på Zenodo. Senare versioner skriver aldrig över tidigare. De två sista stegen, med streckad ram, har ännu ingen FieldShift-studie nått.
+SourcesKällor
+V-Dem (Varieties of Democracy), including its Episodes of Regime Transformation; Freedom House; World Bank Worldwide Governance Indicators; SIPRI; IMF. Every figure on this site names its data series.V-Dem (Varieties of Democracy), inklusive dess Episodes of Regime Transformation; Freedom House; Världsbankens Worldwide Governance Indicators; SIPRI; IMF. Varje siffra på webbplatsen anger sin dataserie.
+How to citeSå citerar du
+Hedlund Leijon, T. (2026). FieldShift Early Warning System for Democratic Erosion (data series v2). FieldShift.org. https://github.com/ThomasHedlundLeijon/fieldshift-democratic-stress-threshold
+Copy citationKopiera referensen
+Rules FieldShift followsRegler som FieldShift följer
+Every figure names its source and version. Time and size are never mixed. Only forecasts made in advance count as tests; results fitted afterwards are called calibration. Reserved test periods are kept closed. Withdrawn claims are listed, not deleted.Varje siffra anger källa och version. Tid och storlek blandas aldrig ihop. Bara prognoser som görs i förväg räknas som test; resultat som anpassas i efterhand kallas kalibrering. Reserverade testperioder hålls stängda. Tillbakadragna påståenden listas i stället för att raderas.
+PublicationsPublikationer
+Papers, reports and datasetsArtiklar, rapporter och data
+Everything FieldShift publishes is archived with a permanent DOI, so it can be cited and checked years from now. Newest first.Allt som FieldShift publicerar arkiveras med en permanent DOI, så att det går att citera och kontrollera i många år framåt. Nyast först.
+Manuscript · earlier data seriesManuskript · tidigare dataserie
+Democracy’s Vital Signs: Detecting Democratic Breakdown Before It Happens · version 10, November 2026version 10, november 2026
+An article introducing the CDRS early-warning index for a general audience: institutional stress rises in the years before democratic breakdown, and the warning can come several years ahead.En artikel som presenterar varningsindexet CDRS för en bred publik: den institutionella stressen stiger åren före ett demokratiskt sammanbrott, och varningen kan komma flera år i förväg.
+Read this first:Läs det här först: the article uses the earlier data series (163 countries, 2010–2023). Its figures of 86.7 percent accuracy and AUC 0.96 are not comparable with the current series v2, where the out-of-sample test 2024–2025 gives AUC 0.80. The article’s warning level near 0.22 on the CDRS scale corresponds to today’s lead-time threshold cL = 0.21, not to κ. The analysis was done before the years 2010–2022 were reserved for a separate preregistered test.artikeln bygger på den tidigare dataserien (163 länder, 2010–2023). Dess siffror om 86,7 procents träffsäkerhet och AUC 0,96 går inte att jämföra med nuvarande serie v2, där testet utanför urvalet 2024–2025 ger AUC 0,80. Artikelns varningsnivå nära 0,22 på CDRS-skalan motsvarar dagens ledtidsgräns cL = 0,21, inte κ. Analysen gjordes innan åren 2010–2022 reserverades för ett separat förregistrerat test.
+Hedlund Leijon, T. (2026). Manuscript, not yet archived. The full text and corrected figures will be published here as a preprint with a DOI.Hedlund Leijon, T. (2026). Manuskript, ännu inte arkiverat. Fulltext och rättade figurer publiceras här som preprint med DOI.
+ReportRapport
+CapacityShift Casebook · version 2 (English)
+Cases on the difference between formal power and the real capacity to act, check and correct.Fall som visar skillnaden mellan formell makt och den faktiska förmågan att agera, granska och rätta.
+Hedlund Leijon, T. (2026). FieldShift.org. Zenodo. doi.org/10.5281/zenodo.24531159 · Svensk version 1: zenodo.org/records/24530794
+Working papers and new results are added here when they have been archived. Forecasts are published on the VoteShift page before each election.Arbetspapper och nya resultat läggs till här när de har arkiverats. Prognoser publiceras på VoteShift-sidan före varje val.
+Read furtherLäs vidare
+The leading literature, from first steps to researchDen ledande litteraturen, från första steget till forskning
+FieldShift stands on the shoulders of established research. Here are the books and articles to read if you want to go deeper, sorted by topic and marked by level.FieldShift står på axlarna av etablerad forskning. Här är böckerna och artiklarna att läsa om du vill gå djupare, sorterade efter ämne och märkta efter nivå.
+Start hereBörja härGo deeperFördjupningResearchForskning
+Study apps: read a key book with questions and explanationsInstuderingsappar: läs en nyckelbok med frågor och förklaringar
+Robert A. Dahl (1989)
+Democracy and Its Critics
+What democracy demands, who belongs to the people, and the strongest arguments against rule by the many. Chapter by chapter, with questions and key concepts.Vad demokrati kräver, vem som hör till folket och de starkaste argumenten mot folkstyre. Kapitel för kapitel, med frågor och nyckelbegrepp.
+Open the study appÖppna instuderingsappen ↗
+Levitsky & Ziblatt (2018)
+How Democracies Die
+How elected leaders take democracies apart step by step, and the warning signs to watch for. The closest companion to FieldShift's early warning.Hur valda ledare monterar ned demokratier steg för steg, och vilka varningstecken man ska hålla utkik efter. Den bok som ligger närmast FieldShifts tidiga varning.
+Open the study appÖppna instuderingsappen ↗
+Farkas & Schou (2020)
+Post-Truth, Fake News and Democracy
+How the debate about fake news and "post-truth" shapes our idea of democracy, and why that matters for trust and public knowledge.Hur debatten om falska nyheter och "postsanning" formar vår bild av demokrati, och varför det spelar roll för förtroende och offentlig kunskap.
+Open the study appÖppna instuderingsappen ↗
+The apps help you study the books. They do not replace them: borrow or buy the books from a library or bookshop.Apparna hjälper dig att plugga böckerna. De ersätter dem inte: låna eller köp böckerna på bibliotek eller i bokhandeln.
+Democracy, decline and recoveryDemokrati, förfall och återhämtning
+Start hereBörja härLevitsky, S. & Ziblatt, D. (2018). How Democracies Die. How elected leaders take democracies apart step by step, legally.Hur valda ledare monterar ned demokratier steg för steg, lagligt.
+Go deeperFördjupningDahl, R. A. (1989). Democracy and Its Critics. Yale University Press. The classic on what democracy demands and who belongs to the people. Also Polyarchy (1971).Klassikern om vad demokrati kräver och vem som hör till folket. Läs också Polyarchy (1971).
+Go deeperFördjupningFarkas, J. & Schou, J. (2020). Post-Truth, Fake News and Democracy: Mapping the Politics of Falsehood. Routledge. Fake news, truth and what they do to democratic debate.Falska nyheter, sanning och vad de gör med det demokratiska samtalet.
+Go deeperFördjupningHuntington, S. P. (1991). The Third Wave. Waves of democratisation and reverse waves.Vågor av demokratisering och bakslag.
+Go deeperFördjupningPrzeworski, A. (2019). Crises of Democracy. Why democracies erode gradually rather than collapse in a coup.Varför demokratier nöts ned gradvis i stället för att falla i en kupp.
+ResearchForskningBermeo, N. (2016). On Democratic Backsliding. Journal of Democracy 27(1). The key article on how backsliding has changed form.Nyckelartikeln om hur demokratiska bakslag har bytt form.
+ResearchForskningLührmann, A. & Lindberg, S. I. (2019). A third wave of autocratization is here. Democratization 26(7). The episodes approach behind the 4.7 and 8.3 years.Episodansatsen bakom 4,7 och 8,3 år.
+ResearchForskningHaggard, S. & Kaufman, R. (2021). Backsliding. Cambridge University Press. Polarisation, party realignment and incremental erosion.Polarisering, partiomvandling och gradvis nedbrytning.
+Living systems, tipping points and resilienceLevande system, tippunkter och motståndskraft
+Start hereBörja härScheffer, M. (2009). Critical Transitions in Nature and Society. Princeton University Press. Tipping points in lakes, climate, markets and societies, explained for a wide audience.Tippunkter i sjöar, klimat, marknader och samhällen, förklarat för en bred publik.
+ResearchForskningScheffer, M. et al. (2009). Early-warning signals for critical transitions. Nature 461. The article on critical slowing down as a warning sign.Artikeln om kritisk avmattning som varningstecken.
+ResearchForskningHolling, C. S. (1973). Resilience and Stability of Ecological Systems. Annual Review of Ecology and Systematics 4. Where the modern idea of resilience comes from.Där den moderna idén om motståndskraft kommer ifrån.
+Forecasting and early warningPrognoser och tidig varning
+Start hereBörja härTetlock, P. & Gardner, D. (2015). Superforecasting. How good forecasts are made and checked.Hur bra prognoser görs och kontrolleras.
+ResearchForskningGoldstone, J. A. et al. (2010). A Global Model for Forecasting Political Instability. American Journal of Political Science 54(1).
+ResearchForskningBrier, G. W. (1950). Verification of forecasts expressed in terms of probability. Monthly Weather Review 78(1). The origin of the Brier score.Ursprunget till Brier-måttet.
+Mapping political positionsAtt kartlägga politiska positioner
+Go deeperFördjupningHooghe, L., Marks, G. & Wilson, C. (2002). Does Left/Right Structure Party Positions on European Integration? Comparative Political Studies 35(8). The origin of the GAL–TAN scale.Ursprunget till GAL–TAN-skalan.
+Go deeperFördjupningInglehart, R. & Welzel, C. (2005). Modernization, Cultural Change, and Democracy. Values maps across the world.Värderingskartor över hela världen.
+ResearchForskningChapel Hill Expert Survey (CHES). Expert data on party positions in Europe, including GAL–TAN.Expertdata om partiers positioner i Europa, bland annat GAL–TAN.
+Check editions and page numbers against the original before citing.Kontrollera upplaga och sidnummer mot originalet innan du citerar.
+GlossaryOrdlista
+The words, in plain languageOrden, på vanlig svenska
+CDRS
+Composite Democratic Risk Score. One number for a country's institutional stress. Higher means greater risk of breakdown.Composite Democratic Risk Score. Ett tal för ett lands institutionella stress. Högre värde betyder större risk för sammanbrott.
+EpisodeEpisod
+A period in which a country clearly moves away from democracy, or clearly back towards it, as marked out in V-Dem's data.En period då ett land tydligt rör sig bort från demokrati, eller tydligt tillbaka mot den, så som V-Dems data avgränsar den.
+ℋ (HL)
+The asymmetry ratio, 1.724: how much larger recoveries are than declines, on average. A ratio of size, not time.Asymmetrikvoten, 1,724: hur mycket större återhämtningar är än förfall, i genomsnitt. En kvot mellan storlekar, inte tider.
+W = 0.26
+The warning threshold on the CDRS scale. Above it, risk is clearly raised.Varningsgränsen på CDRS-skalan. Över den är risken tydligt förhöjd.
+cL = 0.21
+The lead-time threshold on the CDRS scale. It warns earlier, with more false alarms.Ledtidsgränsen på CDRS-skalan. Den varnar tidigare, men med fler falsklarm.
+κ = ℋ/8 ≈ 0.216
+A separate threshold on the democracy level, not on the CDRS scale. The two scales must not be mixed.En separat gräns på demokratinivån, inte på CDRS-skalan. De två skalorna får inte blandas ihop.
+AUC
+How well a score separates countries that later broke down from those that did not. 0.5 is chance, 1.0 is perfect.Hur väl ett värde skiljer länder som senare bröt samman från dem som inte gjorde det. 0,5 är slump, 1,0 är perfekt.
+Locked forecastLåst prognos
+A prediction published with a time stamp before the event, so it cannot be changed afterwards.En förutsägelse som publiceras med tidsstämpel före händelsen, så att den inte kan ändras i efterhand.
+Out-of-sample testTest på ny data
+Checking a model on years it was not built on. The only fair test of a warning system.Att pröva en modell på år som den inte byggdes på. Det enda rättvisa testet av ett varningssystem.
+Cover proposal. Click to see the full cover with back and spine.Omslagsförslag. Klicka för att se hela omslaget med baksida och rygg.
+The book · in progressBoken · under arbete
+Breaking DemocracyDemonterad demokrati
+Why Democracies Break in Five Years, Take Eight to Mend – and How to See It ComingVarför demokratier monteras ned på fem år, tar åtta att laga – och hur sprickorna kan upptäckas i tid
+The breaking news is never the coup. It is the quiet years before it.Demokratin rivs inte på en dag. Den monteras ned, bit för bit.
+Most democracies today do not fall to tanks in the street. They are taken apart one legal step at a time: a rule rewritten, a judge replaced, a newspaper silenced on a Saturday morning. Breaking Democracy explains, for readers without any training in statistics, how fast this happens, how long the repair takes, and how the warning signs can be seen while it is still cheap to act.De flesta demokratier faller i dag inte för stridsvagnar på gatan. De monteras ned ett lagligt steg i taget: en regel skrivs om, en domare byts ut, en tidning tystnar en lördagsmorgon. Demonterad demokrati förklarar, för läsare utan förkunskaper i statistik, hur fort det går, hur länge lagningen tar och hur varningstecknen kan upptäckas medan det fortfarande är billigt att agera.
+4.7 yrs4,7 åraverage length of a democratic declinegenomsnittlig längd på ett demokratiskt förfall
+8.3 yrs8,3 åraverage length of a recoverygenomsnittlig längd på en återhämtning
+7 / 7democracies that became autocracies in 2024–2025 were flagged by the CDRS in advancedemokratier som blev autokratier 2024–2025 flaggades i förväg av CDRS
+Every chapter opens with a person and a scene, drawn from court records, official documents or contemporary reporting, and nothing is invented. Every number can be traced to open data or to a forecast published on this site. The book ends with a public experiment: forecasts for national elections around the world, locked before polling day and scored in the open in the Scorecard.Varje kapitel börjar med en människa och en scen, hämtade ur domstolshandlingar, officiella dokument eller samtida rapportering, och ingenting är påhittat. Varje siffra går att spåra till öppna data eller till en prognos som publicerats på den här webbplatsen. Boken slutar med ett öppet experiment: prognoser inför nationella val runt om i världen, låsta före valdagen och utvärderade öppet i Facit.
+The figures 4.7 and 8.3 come from V-Dem’s Episodes of Regime Transformation (Lührmann and Lindberg 2019 and later releases). The CDRS test uses thresholds calibrated on 1996–2009; about half of the stable democracies were also above the threshold (specificity 0.53), so the warning is a reason to look closer, not a verdict. The book is written by Thomas Hedlund Leijon. Publisher and publication date are not yet set.Siffrorna 4,7 och 8,3 kommer från V-Dems episoder av regimförändring (Lührmann och Lindberg 2019 och senare versioner). CDRS-testet använder gränser kalibrerade på 1996–2009. Ungefär hälften av de stabila demokratierna låg också över gränsen (specificitet 0,53), så varningen är ett skäl att titta närmare, inte en dom. Boken är skriven av Thomas Hedlund Leijon. Förlag och utgivningsdatum är ännu inte bestämda.
+See the research behind the bookSe forskningen bakom boken
+Publishers and press: get in touchFörlag och press: hör av er
+The institute behind fieldshift.orgInstitutet bakom fieldshift.org
+Expanding Humanity’s Atlas
+Field Shift Research Institute (FSRI) is an independent research institute dedicated to developing, testing and refining conceptual frameworks for understanding complex change. Our aim is not to replace existing scientific theories, but to provide common analytical languages that let researchers from different disciplines connect, compare and extend what they know.Field Shift Research Institute (FSRI) är ett självständigt forskningsinstitut som utvecklar, prövar och förfinar begreppsliga ramverk för att förstå komplex förändring. Vi vill inte ersätta befintliga vetenskapliga teorier. Vi vill ge forskare från olika discipliner gemensamma analytiska språk, så att de kan koppla ihop, jämföra och bygga vidare på det de vet.
+Reality will always be greater than our maps. Our responsibility is to keep improving them.
+Founding principleGrundprincip. På svenska: Verkligheten kommer alltid att vara större än våra kartor. Vårt ansvar är att fortsätta förbättra dem.
+Mission · what we doMission · vad vi gör
+To develop, test and refine the conceptual frameworks through which humanity represents, understands, experiences and navigates reality.
+Att utveckla, pröva och förfina de begreppsliga ramverk genom vilka mänskligheten återger, förstår, upplever och navigerar verkligheten.
+Vision · why we existVision · varför vi finns
+To expand humanity’s atlas by helping every generation better understand an increasingly complex reality – and better navigate it.
+Att vidga mänsklighetens atlas genom att hjälpa varje generation att bättre förstå en alltmer komplex verklighet, och att bättre navigera i den.
+One architecture, two axesEn arkitektur, två axlar
+The mission holds the whole design. One axis runs from the world to action: how reality is represented, understood, experienced and finally navigated. The other axis is the scientific method: every framework is developed, tested and refined. A framework that is not tested does not belong here.Missionen rymmer hela upplägget. Den ena axeln går från världen till handling: hur verkligheten återges, förstås, upplevs och till sist navigeras. Den andra axeln är den vetenskapliga metoden: varje ramverk utvecklas, prövas och förfinas. Ett ramverk som inte prövas hör inte hemma här.
+RealityVerklighet
+→
+RepresentationÅtergivning
+→
+UnderstandingFörståelse
+→
+ExperienceUpplevelse
+→
+NavigationNavigation
+DevelopUtveckla
+TestPröva
+RefineFörfina
+Research programmesForskningsprogram
+The institute is meant as a long-term home for several research programmes. The Missing Map gives the philosophy: why we need maps, and why they are always incomplete. We start with one programme and add the next only when the first has shown that the way of working holds.Institutet är tänkt som ett långsiktigt hem för flera forskningsprogram. The Missing Map ger filosofin: varför vi behöver kartor, och varför de alltid är ofullständiga. Vi börjar med ett program och lägger till nästa först när det första har visat att arbetssättet håller.
+Programme 1 · activeProgram 1 · pågår
+FieldShift
+A scientific framework for change. Today: the democratic stress index CDRS, VoteShift election forecasts and EconoShift. Everything on this site belongs to this programme.Ett vetenskapligt ramverk för förändring. I dag: stressindexet CDRS för demokrati, VoteShifts valprognoser och EconoShift. Allt på den här webbplatsen hör till programmet.
+See the research →Se forskningen →
+Programme 2 · in preparationProgram 2 · förbereds
+Navigation Framework
+A scientific framework for human orientation: how people and societies find their way when the map no longer fits the terrain. No results yet.Ett vetenskapligt ramverk för mänsklig orientering: hur människor och samhällen hittar rätt när kartan inte längre stämmer med terrängen. Inga resultat ännu.
+Future frameworks · not startedKommande ramverk · ej startade
+The next mapsNästa kartor
+New programmes start only when there is a research question that the existing frameworks cannot answer, and the capacity to test it properly. One proposal is under critical review: Fractal State Theory, which asks whether the meaning of a signal depends on the state of the system that produces it. The same protest or price movement may mean different things in different regimes.Nya program startar först när det finns en forskningsfråga som de befintliga ramverken inte kan besvara, och kraft att pröva den ordentligt. Ett förslag granskas just nu kritiskt: Fractal State Theory, som frågar om en signals betydelse beror på tillståndet i systemet som skapar den. Samma protest eller prisrörelse kan betyda olika saker i olika lägen.
+How we workSå arbetar vi
+We preregister: hypothesis, data and test are fixed before the result is known.Vi förregistrerar: hypotes, data och test bestäms innan resultatet är känt.
+We say in advance what would prove us wrong.Vi säger i förväg vad som skulle visa att vi har fel.
+We publish negative results, as with EconoShift’s country coefficients.Vi publicerar negativa resultat, som med EconoShifts landkoefficienter.
+Data, code and protocols are open to inspect and rerun.Data, kod och protokoll är öppna att granska och köra om.
+A result counts when someone else has reproduced it.Ett resultat räknas när någon annan har återskapat det.
+Depth before breadth: a framework must hold in one domain before it moves to the next.Djup före bredd: ett ramverk ska hålla i en domän innan det förs till nästa.
+Open scienceÖppen vetenskap · ScorecardFacit · Open LabÖppet labb
+Names, kept apartNamnen, hållna isär
+InstituteInstitutet
+Field Shift Research Institute (FSRI)
+WebsiteWebbplatsen
+fieldshift.org
+FrameworkRamverket
+FieldShift, one wordFieldShift, i ett ord
+MottoMotto
+Expanding Humanity’s Atlas
+FounderGrundare
+Thomas Hedlund Leijon
+What would count as success, and as failureVad som räknas som framgång, och som misslyckande
+FieldShift counts as a real contribution only if it lets researchers measure, predict or act in ways that were not possible before, and if independent groups take up the methods without depending on us. The bar rises in three steps, each with its own evidence gate:FieldShift räknas som ett verkligt bidrag bara om det låter forskare mäta, förutsäga eller agera på sätt som inte var möjliga förut, och om oberoende grupper tar upp metoderna utan att vara beroende av oss. Ribban höjs i tre steg, var och ett med sin egen beviströskel:
+A teaching modelEn pedagogisk modell
+A standard modelling frameworkEtt standardiserat modellramverk
+A general theoryEn allmän teori
+What does not count: good forecasts on their own, or numbers that land close to a geometric constant after the fact. What carries over between domains is the architecture of a model, never its numerical constants, unless they have been validated in the new domain.Det här räknas inte: bra prognoser i sig, eller tal som i efterhand hamnar nära en geometrisk konstant. Det som förs över mellan domäner är modellens uppbyggnad, aldrig dess talvärden, om de inte har validerats i den nya domänen.
+Every claim carries a labelVarje påstående har en etikett
+Everything we publish is marked as one of the following:Allt vi publicerar märks som något av följande:
+DefinitionDefinitionAssumptionAntagandeTheoremSatsHypothesisHypotesObservationObservationConjectureFörmodanOpen problemÖppet problem
+Each major hypothesis is published together with the result that would count against it. Independent replication weighs more than our own confirmation.Varje större hypotes publiceras tillsammans med det resultat som skulle tala emot den. Oberoende replikering väger tyngre än vår egen bekräftelse.
+The road aheadVägen framåt
+Great research institutions rarely start as great institutions. They start with a few pieces of very good work that make other researchers say: this is worth looking into. The institute should grow out of the research, not the other way round.Stora forskningsinstitutioner börjar sällan som stora institutioner. De börjar med några få mycket goda arbeten som får andra forskare att säga: det här är värt att undersöka vidare. Institutet ska växa ur forskningen, inte tvärtom.
+We are hereHär står vi1. Robust researchRobust forskningPublish the FieldShift research and let it be examined hard.Publicera FieldShift-forskningen och låt den granskas hårt.
+2. More than one domainMer än en domänShow that the framework works in more than one field.Visa att ramverket fungerar inom mer än ett område.
+3. A networkEtt nätverkA small group of researchers who use the framework and develop it critically.En liten grupp forskare som använder ramverket och utvecklar det kritiskt.
+4. The full instituteHela institutetThe institute takes full form when there is a scientific community for it to carry forward.Institutet får full form när det finns ett vetenskapligt sammanhang som det kan bära vidare.
+AboutOm
+Who is behind fieldshift.orgVem som står bakom fieldshift.org
+fieldshift.org is the website of Field Shift Research Institute, founded by Thomas Hedlund Leijon, independent researcher. FieldShift is the institute’s first research programme. It is run as open science: everything that can be published is published, including results that go against the author's hypotheses.fieldshift.org är webbplatsen för Field Shift Research Institute, grundat av Thomas Hedlund Leijon, oberoende forskare. FieldShift är institutets första forskningsprogram. Den drivs som öppen vetenskap: allt som kan publiceras publiceras, även resultat som går emot upphovspersonens hypoteser.
+Thomas Hedlund Leijon is writing Breaking Democracy, a book for general readers on why democracies break in five years and take eight to mend. As Thomas Hedlund he co-wrote the Swedish nonfiction book Godis åt folket (“Candy for the People”, 2009).Thomas Hedlund Leijon skriver Demonterad demokrati (på engelska Breaking Democracy), en bok för en bred publik om varför demokratier går sönder på fem år och tar åtta att laga. Som Thomas Hedlund skrev han tillsammans med André Persson facklitteraturboken Godis åt folket (2009).
+Get in touchKontakt
+Questions, corrections, press enquiries and collaboration ideas are welcome. Write to the address below. For corrections to data or code that everyone should be able to follow, you can also open an issue in the GitHub repository.Frågor, rättelser, frågor från press och idéer om samarbete är välkomna. Skriv till adressen nedan. Rättelser av data eller kod som alla ska kunna följa kan du också lämna som ett ärende i GitHub-förrådet.
+kontakt [at] fieldshift.org
+Send an emailSkicka e-post
+Open an issue on GitHubÖppna ett ärende på GitHub ↗
+Field Shift Research Institute
+Expanding Humanity’s Atlas
+fieldshift.org · Open research on democratic decline, recovery and early warning.Öppen forskning om demokratiskt förfall, återhämtning och tidig varning.
+Data series v2 · 163 countries · 2010–2025. Thresholds calibrated 1996–2009, tested 2024–2025.Dataserie v2 · 163 länder · 2010–2025. Gränser kalibrerade 1996–2009, testade 2024–2025.
+Contact: Kontakt: kontakt [at] fieldshift.org
+Language: Språk: English · Svenska

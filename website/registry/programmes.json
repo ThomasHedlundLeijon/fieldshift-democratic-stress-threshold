@@ -1,0 +1,46 @@
+{
+ "schema": "fsri-registry/programmes/1",
+ "note": "Public projection. Text marked verbatim is quoted word for word from the published fieldshift.org start page (snapshot fieldshift-org-2026-12-02); new wording is OWNER_REVIEW until the owner approves it.",
+ "entries": [
+  {
+   "id": "FSRI-PRG-001",
+   "type": "programme",
+   "slug": "fieldshift",
+   "order": 1,
+   "name": {"en": "FieldShift", "sv": "FieldShift"},
+   "status_label": {"en": "Programme 1 · active", "sv": "Program 1 · pågår"},
+   "maturity_code": "ACTIVE",
+   "summary": {
+    "en": "A scientific framework for change. Today: the democratic stress index CDRS, VoteShift election forecasts and EconoShift. Everything on this site belongs to this programme.",
+    "sv": "Ett vetenskapligt ramverk för förändring. I dag: stressindexet CDRS för demokrati, VoteShifts valprognoser och EconoShift. Allt på den här webbplatsen hör till programmet."
+   },
+   "verbatim": ["name.en", "status_label.en", "status_label.sv", "summary.en", "summary.sv"],
+   "source_refs": ["fieldshift-org-2026-12-02"],
+   "publication_status": "PUBLISHED",
+   "change_category": "C",
+   "canonical_url": "programmes/fieldshift.html",
+   "historical_urls": ["https://fieldshift.org/#institute", "https://fieldshift.org/#research"],
+   "last_verified": "2026-12-04"
+  },
+  {
+   "id": "FSRI-PRG-002",
+   "type": "programme",
+   "slug": "navigation-framework",
+   "order": 2,
+   "name": {"en": "Navigation Framework", "sv": "Navigation Framework"},
+   "status_label": {"en": "Programme 2 · in preparation", "sv": "Program 2 · förbereds"},
+   "maturity_code": "IN_PREPARATION",
+   "summary": {
+    "en": "A scientific framework for human orientation: how people and societies find their way when the map no longer fits the terrain. No results yet.",
+    "sv": "Ett vetenskapligt ramverk för mänsklig orientering: hur människor och samhällen hittar rätt när kartan inte längre stämmer med terrängen. Inga resultat ännu."
+   },
+   "verbatim": ["name.en", "status_label.en", "status_label.sv", "summary.en", "summary.sv"],
+   "source_refs": ["fieldshift-org-2026-12-02"],
+   "publication_status": "PUBLISHED",
+   "change_category": "C",
+   "canonical_url": "programmes/navigation-framework.html",
+   "historical_urls": ["https://fieldshift.org/#institute"],
+   "last_verified": "2026-12-04"
+  }
+ ]
+}

@@ -1,0 +1,273 @@
+{
+ "$defs": {
+  "bilingual": {
+   "additionalProperties": false,
+   "properties": {
+    "en": {
+     "minLength": 1,
+     "type": "string"
+    },
+    "sv": {
+     "minLength": 1,
+     "type": "string"
+    }
+   },
+   "required": [
+    "en",
+    "sv"
+   ],
+   "type": "object"
+  },
+  "date": {
+   "format": "date",
+   "type": "string"
+  },
+  "entry": {
+   "additionalProperties": false,
+   "properties": {
+    "baselines": {
+     "type": "object"
+    },
+    "canonical_url": {
+     "$ref": "#/$defs/relurl"
+    },
+    "caveat": {
+     "$ref": "#/$defs/bilingual"
+    },
+    "change_category": {
+     "enum": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "type": "string"
+    },
+    "commit": {
+     "pattern": "^[0-9a-f]{40}$",
+     "type": "string"
+    },
+    "country": {
+     "type": "string"
+    },
+    "election_date": {
+     "$ref": "#/$defs/date"
+    },
+    "election_id": {
+     "type": "string"
+    },
+    "forecast_class": {
+     "enum": [
+      "FORECAST",
+      "OBSERVED_OUTCOME",
+      "BACKTEST",
+      "RETROSPECTIVE",
+      "SIMULATION",
+      "EXPERIMENTAL"
+     ]
+    },
+    "historical_urls": {
+     "items": {
+      "format": "uri-https",
+      "type": "string"
+     },
+     "type": "array",
+     "uniqueItems": true
+    },
+    "id": {
+     "pattern": "^(FSRI-[A-Z]+-[A-Z0-9-]+|FS-[0-9]{3}|FS-ADS-[0-9]{3})$",
+     "type": "string"
+    },
+    "last_verified": {
+     "$ref": "#/$defs/date"
+    },
+    "links": {
+     "items": {
+      "$ref": "#/$defs/link"
+     },
+     "type": "array"
+    },
+    "lock_date": {
+     "$ref": "#/$defs/date"
+    },
+    "lock_sha256": {
+     "pattern": "^[0-9a-f]{64}$",
+     "type": "string"
+    },
+    "locked_utc": {
+     "type": "string"
+    },
+    "maturity_label": {
+     "$ref": "#/$defs/bilingual"
+    },
+    "name": {
+     "$ref": "#/$defs/bilingual"
+    },
+    "note": {
+     "$ref": "#/$defs/bilingual"
+    },
+    "office": {
+     "type": "string"
+    },
+    "order": {
+     "minimum": 0,
+     "type": "integer"
+    },
+    "programme": {
+     "pattern": "^FSRI-PRG-[0-9]{3}$",
+     "type": "string"
+    },
+    "project": {
+     "pattern": "^FSRI-PRJ-[A-Z0-9-]+$",
+     "type": "string"
+    },
+    "protocol_sha256": {
+     "pattern": "^[0-9a-f]{64}$",
+     "type": "string"
+    },
+    "publication_status": {
+     "enum": [
+      "PRIVATE",
+      "INTERNAL_RESEARCH",
+      "DRAFT",
+      "WORKING_PAPER",
+      "OWNER_REVIEW",
+      "APPROVED_FOR_PUBLICATION",
+      "PUBLISHED",
+      "SUPERSEDED",
+      "WITHDRAWN",
+      "BLOCKED"
+     ],
+     "type": "string"
+    },
+    "score": {
+     "type": [
+      "object",
+      "null"
+     ]
+    },
+    "source_refs": {
+     "items": {
+      "type": "string"
+     },
+     "type": "array",
+     "uniqueItems": true
+    },
+    "status_label": {
+     "$ref": "#/$defs/bilingual"
+    },
+    "summary": {
+     "$ref": "#/$defs/bilingual"
+    },
+    "sync": {
+     "type": "object"
+    },
+    "type": {
+     "const": "forecast"
+    },
+    "url": {
+     "$ref": "#/$defs/relurl"
+    },
+    "url_sv": {
+     "$ref": "#/$defs/relurl"
+    },
+    "verbatim": {
+     "items": {
+      "pattern": "^[a-z_]+\\.(en|sv)$",
+      "type": "string"
+     },
+     "type": "array",
+     "uniqueItems": true
+    },
+    "voteshift": {
+     "type": "object"
+    }
+   },
+   "required": [
+    "id",
+    "type",
+    "name",
+    "publication_status",
+    "change_category",
+    "source_refs",
+    "last_verified",
+    "election_id",
+    "forecast_class",
+    "country",
+    "election_date",
+    "lock_date",
+    "locked_utc",
+    "lock_sha256",
+    "protocol_sha256",
+    "commit"
+   ],
+   "type": "object"
+  },
+  "link": {
+   "additionalProperties": false,
+   "properties": {
+    "label_key": {
+     "pattern": "^[a-z0-9_]+$",
+     "type": "string"
+    },
+    "url": {
+     "$ref": "#/$defs/relurl"
+    },
+    "url_sv": {
+     "$ref": "#/$defs/relurl"
+    }
+   },
+   "required": [
+    "label_key",
+    "url"
+   ],
+   "type": "object"
+  },
+  "relurl": {
+   "minLength": 1,
+   "pattern": "^(https://|[A-Za-z0-9_./#?=-]+$)",
+   "type": "string"
+  }
+ },
+ "$id": "https://fieldshift.org/schemas/forecasts.schema.json",
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "additionalProperties": false,
+ "properties": {
+  "board": {
+   "type": [
+    "object",
+    "null"
+   ]
+  },
+  "entries": {
+   "items": {
+    "$ref": "#/$defs/entry"
+   },
+   "type": "array"
+  },
+  "generated_by": {
+   "type": "string"
+  },
+  "note": {
+   "type": "string"
+  },
+  "schema": {
+   "pattern": "^fsri-registry/forecasts/[0-9]+$",
+   "type": "string"
+  },
+  "source_tree": {
+   "type": [
+    "string",
+    "null"
+   ]
+  }
+ },
+ "required": [
+  "schema",
+  "entries"
+ ],
+ "title": "FSRI registry: forecasts",
+ "type": "object"
+}

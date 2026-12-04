@@ -1,0 +1,101 @@
+{
+ "schema": "fsri-registry/studies/1",
+ "note": "Only studies whose identifier is already public appear here. Identifiers are never renumbered (FSRI-B07); the FSRI-ID column in crosswalk.json is a proposal until the owner approves it. Names and summaries of studies without a published description are OWNER_REVIEW.",
+ "entries": [
+  {
+   "id": "FS-004",
+   "type": "study",
+   "programme": "FSRI-PRG-001",
+   "project": "FSRI-PRJ-DEMSHIFT",
+   "study_stage": "PREREGISTERED",
+   "name": {"en": "FS-004", "sv": "FS-004"},
+   "summary": {
+    "en": "The pipeline’s “apply to 2010+” predates the decision to reserve 2010–2022 for the preregistered test FS-004; today those years are not used.",
+    "sv": "Flödets ”apply to 2010+” är äldre än beslutet att reservera 2010–2022 för det förregistrerade testet FS-004; i dag används inte de åren."
+   },
+   "verbatim": ["name.en", "name.sv", "summary.en", "summary.sv"],
+   "source_refs": ["fieldshift-org-2026-12-02"],
+   "publication_status": "PUBLISHED",
+   "change_category": "C",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "id": "FS-ADS-006",
+   "type": "study",
+   "programme": "FSRI-PRG-001",
+   "project": "FSRI-PRJ-FEWS-PF",
+   "study_stage": "UNSTAGED",
+   "name": {"en": "FS-ADS-006", "sv": "FS-ADS-006"},
+   "summary": {
+    "en": "Probability of a marked increase in government disinformation in 2026, by country (V-Dem Digital Society Project, locked model D3, study FS-ADS-006).",
+    "sv": "Sannolikheten för en markant ökning av regeringens desinformation 2026, per land (V-Dem Digital Society Project, låst modell D3, studie FS-ADS-006)."
+   },
+   "verbatim": ["name.en", "name.sv", "summary.en", "summary.sv"],
+   "links": [{"label_key": "link_fews_pf", "url": "fews_pf.html"}],
+   "source_refs": ["repo-dashboard", "repo-dashboard-sv"],
+   "publication_status": "PUBLISHED",
+   "change_category": "C",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "id": "FS-ADS-008",
+   "type": "study",
+   "programme": "FSRI-PRG-001",
+   "project": "FSRI-PRJ-PF-INDEX",
+   "study_stage": "UNSTAGED",
+   "name": {"en": "FS-ADS-008", "sv": "FS-ADS-008"},
+   "summary": {
+    "en": "How well each country's society can detect, withstand and correct misleading information and influence: index 0–100 from 23 V-Dem indicators in six areas, with rankings, explanations, suggestions for improvement and an early warning of marked declines (study FS-ADS-008).",
+    "sv": "Hur väl varje lands samhälle kan upptäcka, stå emot och rätta vilseledande information och påverkan: index 0–100 från 23 V-Dem-indikatorer i sex områden, med ranking, förklaringar, förslag till förbättringar och tidig varning för påtagliga försämringar (studie FS-ADS-008)."
+   },
+   "verbatim": ["name.en", "name.sv", "summary.en", "summary.sv"],
+   "links": [{"label_key": "link_pfi", "url": "pfi.html"}],
+   "source_refs": ["repo-dashboard", "repo-dashboard-sv"],
+   "publication_status": "PUBLISHED",
+   "change_category": "C",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "id": "FS-ADS-007",
+   "type": "study",
+   "programme": "FSRI-PRG-001",
+   "project": "FSRI-PRJ-FEWS-PF",
+   "study_stage": "UNSTAGED",
+   "name": {"en": "FS-ADS-007: FEWS-PF signal", "sv": "FS-ADS-007: FEWS-PF-signal"},
+   "summary": {"en": "Signal study for the FEWS-PF prototype; protocol locked with a checksum.", "sv": "Signalstudie för prototypen FEWS-PF; protokollet är låst med kontrollsumma."},
+   "links": [{"label_key": "link_fews_pf", "url": "fews_pf.html"}],
+   "source_refs": ["repo-fews-pf"],
+   "publication_status": "OWNER_REVIEW",
+   "change_category": "C",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "id": "FS-ADS-009",
+   "type": "study",
+   "programme": "FSRI-PRG-001",
+   "project": "FSRI-PRJ-DEMSHIFT",
+   "study_stage": "UNSTAGED",
+   "name": {"en": "FS-ADS-009: warning signs", "sv": "FS-ADS-009: varningstecken"},
+   "summary": {"en": "Warning-sign indicators shown in the early-warning dashboard.", "sv": "Varningstecken som visas i dashboarden för tidig varning."},
+   "links": [{"label_key": "link_dashboard", "url": "dashboard.html", "url_sv": "dashboard_sv.html"}],
+   "source_refs": ["repo-dashboard"],
+   "publication_status": "OWNER_REVIEW",
+   "change_category": "C",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "id": "FS-ADS-010",
+   "type": "study",
+   "programme": "FSRI-PRG-001",
+   "project": "FSRI-PRJ-DEMSHIFT",
+   "study_stage": "UNSTAGED",
+   "name": {"en": "FS-ADS-010: domestic threats", "sv": "FS-ADS-010: inhemska hot"},
+   "summary": {"en": "Domestic spreaders of disinformation and hate, shown in the early-warning dashboard (V-Party data).", "sv": "Inhemska spridare av desinformation och hat, visade i dashboarden för tidig varning (V-Party-data)."},
+   "links": [{"label_key": "link_dashboard", "url": "dashboard.html", "url_sv": "dashboard_sv.html"}],
+   "source_refs": ["repo-dashboard"],
+   "publication_status": "OWNER_REVIEW",
+   "change_category": "C",
+   "last_verified": "2026-12-04"
+  }
+ ]
+}

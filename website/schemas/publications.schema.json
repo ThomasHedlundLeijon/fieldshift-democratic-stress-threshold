@@ -1,0 +1,283 @@
+{
+ "$defs": {
+  "bilingual": {
+   "additionalProperties": false,
+   "properties": {
+    "en": {
+     "minLength": 1,
+     "type": "string"
+    },
+    "sv": {
+     "minLength": 1,
+     "type": "string"
+    }
+   },
+   "required": [
+    "en",
+    "sv"
+   ],
+   "type": "object"
+  },
+  "date": {
+   "format": "date",
+   "type": "string"
+  },
+  "entry": {
+   "additionalProperties": false,
+   "properties": {
+    "canonical_url": {
+     "$ref": "#/$defs/relurl"
+    },
+    "caveat": {
+     "$ref": "#/$defs/bilingual"
+    },
+    "change_category": {
+     "enum": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "type": "string"
+    },
+    "concept_doi": {
+     "pattern": "^10\\.5281/zenodo\\.[0-9]+$",
+     "type": "string"
+    },
+    "concept_recid": {
+     "pattern": "^[0-9]+$",
+     "type": "string"
+    },
+    "creators": {
+     "items": {
+      "type": "string"
+     },
+     "minItems": 1,
+     "type": "array"
+    },
+    "historical_urls": {
+     "items": {
+      "format": "uri-https",
+      "type": "string"
+     },
+     "type": "array",
+     "uniqueItems": true
+    },
+    "id": {
+     "pattern": "^(FSRI-[A-Z]+-[A-Z0-9-]+|FS-[0-9]{3}|FS-ADS-[0-9]{3})$",
+     "type": "string"
+    },
+    "kind": {
+     "type": "string"
+    },
+    "last_verified": {
+     "$ref": "#/$defs/date"
+    },
+    "license": {
+     "type": "string"
+    },
+    "links": {
+     "items": {
+      "$ref": "#/$defs/link"
+     },
+     "type": "array"
+    },
+    "maturity_label": {
+     "$ref": "#/$defs/bilingual"
+    },
+    "name": {
+     "$ref": "#/$defs/bilingual"
+    },
+    "note": {
+     "$ref": "#/$defs/bilingual"
+    },
+    "order": {
+     "minimum": 0,
+     "type": "integer"
+    },
+    "programme": {
+     "pattern": "^FSRI-PRG-[0-9]{3}$",
+     "type": "string"
+    },
+    "project": {
+     "pattern": "^FSRI-PRJ-[A-Z0-9-]+$",
+     "type": "string"
+    },
+    "publication_status": {
+     "enum": [
+      "PRIVATE",
+      "INTERNAL_RESEARCH",
+      "DRAFT",
+      "WORKING_PAPER",
+      "OWNER_REVIEW",
+      "APPROVED_FOR_PUBLICATION",
+      "PUBLISHED",
+      "SUPERSEDED",
+      "WITHDRAWN",
+      "BLOCKED"
+     ],
+     "type": "string"
+    },
+    "series_id": {
+     "type": "string"
+    },
+    "source_refs": {
+     "items": {
+      "type": "string"
+     },
+     "type": "array",
+     "uniqueItems": true
+    },
+    "status_label": {
+     "$ref": "#/$defs/bilingual"
+    },
+    "summary": {
+     "$ref": "#/$defs/bilingual"
+    },
+    "sync": {
+     "type": "object"
+    },
+    "type": {
+     "const": "publication"
+    },
+    "url": {
+     "$ref": "#/$defs/relurl"
+    },
+    "url_sv": {
+     "$ref": "#/$defs/relurl"
+    },
+    "verbatim": {
+     "items": {
+      "pattern": "^[a-z_]+\\.(en|sv)$",
+      "type": "string"
+     },
+     "type": "array",
+     "uniqueItems": true
+    },
+    "versions": {
+     "items": {
+      "properties": {
+       "doi": {
+        "pattern": "^10\\.5281/zenodo\\.[0-9]+$",
+        "type": "string"
+       },
+       "files": {
+        "items": {
+         "type": "object"
+        },
+        "type": "array"
+       },
+       "latest": {
+        "type": "boolean"
+       },
+       "publication_date": {
+        "$ref": "#/$defs/date"
+       },
+       "recid": {
+        "type": "string"
+       },
+       "title": {
+        "type": "string"
+       },
+       "version": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "recid",
+       "doi",
+       "version",
+       "publication_date",
+       "title",
+       "files"
+      ],
+      "type": "object"
+     },
+     "minItems": 1,
+     "type": "array"
+    }
+   },
+   "required": [
+    "id",
+    "type",
+    "name",
+    "publication_status",
+    "change_category",
+    "source_refs",
+    "last_verified",
+    "series_id",
+    "concept_doi",
+    "versions",
+    "creators",
+    "license"
+   ],
+   "type": "object"
+  },
+  "link": {
+   "additionalProperties": false,
+   "properties": {
+    "label_key": {
+     "pattern": "^[a-z0-9_]+$",
+     "type": "string"
+    },
+    "url": {
+     "$ref": "#/$defs/relurl"
+    },
+    "url_sv": {
+     "$ref": "#/$defs/relurl"
+    }
+   },
+   "required": [
+    "label_key",
+    "url"
+   ],
+   "type": "object"
+  },
+  "relurl": {
+   "minLength": 1,
+   "pattern": "^(https://|[A-Za-z0-9_./#?=-]+$)",
+   "type": "string"
+  }
+ },
+ "$id": "https://fieldshift.org/schemas/publications.schema.json",
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "additionalProperties": false,
+ "properties": {
+  "board": {
+   "type": [
+    "object",
+    "null"
+   ]
+  },
+  "entries": {
+   "items": {
+    "$ref": "#/$defs/entry"
+   },
+   "type": "array"
+  },
+  "generated_by": {
+   "type": "string"
+  },
+  "note": {
+   "type": "string"
+  },
+  "schema": {
+   "pattern": "^fsri-registry/publications/[0-9]+$",
+   "type": "string"
+  },
+  "source_tree": {
+   "type": [
+    "string",
+    "null"
+   ]
+  }
+ },
+ "required": [
+  "schema",
+  "entries"
+ ],
+ "title": "FSRI registry: publications",
+ "type": "object"
+}

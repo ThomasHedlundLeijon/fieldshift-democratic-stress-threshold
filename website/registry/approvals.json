@@ -1,0 +1,5 @@
+{
+ "schema": "fsri-registry/approvals/1",
+ "rule": "Each approval is bound to the SHA-256 of the entry's public content (policy.content_hash). A changed entry needs a new approval. Kinds: OWNER_DECISION (recorded only by the owner with tools/approve_content.py), PUBLISHED_SOURCE_VERBATIM (recorded by tools/record_verbatim_approvals.py only when quotes.py proves every text field is quoted word for word from a published source), AUTOMATED_FLOW (recorded by the sync engine for an active flow).",
+ "approvals": []
+}

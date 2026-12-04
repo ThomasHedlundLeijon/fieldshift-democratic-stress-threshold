@@ -1,0 +1,25 @@
+{
+ "schema": "fsri-registry/site/1",
+ "institute": {"name": "Field Shift Research Institute", "short": "FSRI", "tagline": "Expanding Humanity's Atlas",
+               "domain": "fieldshift.org", "basis": "FSRI-B08, FSRI-B14 (Ä-4)"},
+ "base_url": "https://fieldshift.org/",
+ "languages": {"en": {"suffix": "", "html_lang": "en", "primary": true}, "sv": {"suffix": "_sv", "html_lang": "sv"}},
+ "nav": ["home", "research", "publications", "data_tools", "methodology", "about"],
+ "pages": {
+  "home": "index", "research": "research", "publications": "publications", "data_tools": "data-tools",
+  "methodology": "methodology", "about": "about", "forecasts": "forecasts"
+ },
+ "contact": {"display": "kontakt [at] fieldshift.org", "mailto": "mailto:kontakt@fieldshift.org",
+             "source": "fieldshift-org-2026-12-02"},
+ "repository_url": "https://github.com/ThomasHedlundLeijon/fieldshift-democratic-stress-threshold",
+ "external_allowlist": [
+  {"host": "doi.org", "path_prefix": "/10.5281/zenodo."},
+  {"host": "zenodo.org", "path_prefix": "/records/"},
+  {"host": "github.com", "path_prefix": "/ThomasHedlundLeijon/fieldshift-"},
+  {"host": "thomashedlundleijon.github.io", "path_prefix": "/fieldshift-democratic-stress-threshold/"},
+  {"host": "fieldshift.org", "path_prefix": "/"},
+  {"host": "www.v-dem.net", "path_prefix": "/"}
+ ],
+ "blocked_hosts": ["fieldshift.streamlit.app"],
+ "blocked_reason": {"fieldshift.streamlit.app": "K-1: not an FSRI resource (FSRI-INFRA-001)"}
+}

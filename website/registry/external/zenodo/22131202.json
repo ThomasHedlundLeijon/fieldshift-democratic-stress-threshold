@@ -1,0 +1,87 @@
+{
+ "concept_doi": "10.5281/zenodo.22128982",
+ "concept_recid": "22128982",
+ "creators": [
+  "Hedlund Leijon, Thomas"
+ ],
+ "doi": "10.5281/zenodo.22131202",
+ "files": [
+  {
+   "checksum": "md5:6d36c633bc5fad30a2509177282bc669",
+   "key": "README_ZENODO_UPLOAD_v2.0.txt",
+   "size": 642
+  },
+  {
+   "checksum": "md5:711ce073bd012e3e9a592163f42c63a3",
+   "key": "SHA256_MANIFEST_v2.0.json",
+   "size": 1622
+  },
+  {
+   "checksum": "md5:c13815623ea578fd545a8c3d6e959eb9",
+   "key": "VoteShift_2026_Current_Frozen_Forecast_2026-08-27_0841_Riks_Sentio.pdf",
+   "size": 3342
+  },
+  {
+   "checksum": "md5:63b18bf0fe2fa863b3564b3c2fce4799",
+   "key": "VoteShift_2026_Prospective_Forecast_Ledger_through_2026-08-27_0841.pdf",
+   "size": 3449
+  },
+  {
+   "checksum": "md5:7074d36b17f48e16c48a77fde01f2475",
+   "key": "VoteShift_2026_Prospective_Validation_Protocol_v1.0.docx",
+   "size": 42264
+  },
+  {
+   "checksum": "md5:0afbd0754372da34756108e7d7f833f1",
+   "key": "VoteShift_2026_Prospective_Validation_Protocol_v1.0.pdf",
+   "size": 145520
+  },
+  {
+   "checksum": "md5:a739d8898fd0041b8b369589d2164840",
+   "key": "VoteShift_Forecast_Precision_Ladder_v1.0.svg",
+   "size": 3878
+  },
+  {
+   "checksum": "md5:04b553c39903d5b4af118ed415984094",
+   "key": "VoteShift_RELEASE_LEDGER_through_2026-08-27_0841.csv",
+   "size": 1816
+  },
+  {
+   "checksum": "md5:7bb67ce45d9544318754c8b3da261632",
+   "key": "VoteShift_Release_2026-08-20_party_forecast.csv",
+   "size": 464
+  },
+  {
+   "checksum": "md5:8391b159695d0e92c15dc628fa480164",
+   "key": "VoteShift_Release_2026-08-25_party_forecast.csv",
+   "size": 467
+  },
+  {
+   "checksum": "md5:382d0725fb0e240996c1f04c40b93622",
+   "key": "VoteShift_Release_2026-08-26_party_forecast.csv",
+   "size": 462
+  },
+  {
+   "checksum": "md5:4cef9939c2cc4301f7c94c1edf72257b",
+   "key": "VoteShift_Release_2026-08-27_0841_Riks_Sentio_party_forecast.csv",
+   "size": 465
+  },
+  {
+   "checksum": "md5:0170005e5a56390843dd11bbfd627022",
+   "key": "VoteShift_Release_2026-08-27_party_forecast.csv",
+   "size": 473
+  },
+  {
+   "checksum": "md5:e0cc7c895c2e5d20168950af888644fb",
+   "key": "Zenodo_FILE_INVENTORY_v2.0.csv",
+   "size": 1495
+  }
+ ],
+ "license": "cc-by-4.0",
+ "publication_date": "2026-08-27",
+ "recid": "22131202",
+ "resource_type": "dataset",
+ "status": "published",
+ "title": "VoteShift: Swedish Election Forecast Engine — Prospective Forecast Archive 2026",
+ "version": "2.0"
+}

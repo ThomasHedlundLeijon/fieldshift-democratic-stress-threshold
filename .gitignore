@@ -5,3 +5,7 @@ __pycache__/
 pollshift/data_store/
 site-manifest.json
 quality-gate-report.json
+
+# FSRI Website Engine (FSRI-WEB-AUTOMATION-001): build output and run locks
+_site/
+.fsri-locks/
