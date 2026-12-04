@@ -3,11 +3,92 @@
   {
    "approved_by": "Thomas Hedlund Leijon",
    "change_category": "C",
+   "content_sha256": "a56561a622fd633124f78d8c90486c3544183703282dc3da501d0774bb394710",
+   "date": "2026-12-04",
+   "entry_id": "FS-ADS-007",
+   "kind": "OWNER_DECISION",
+   "reference": "FSRI-B17"
+  },
+  {
+   "approved_by": "Thomas Hedlund Leijon",
+   "change_category": "C",
+   "content_sha256": "4439ef43e1486efc6ce277744e22a8487bf0571b46e436cb791ae215a4b6b326",
+   "date": "2026-12-04",
+   "entry_id": "FS-ADS-009",
+   "kind": "OWNER_DECISION",
+   "reference": "FSRI-B17"
+  },
+  {
+   "approved_by": "Thomas Hedlund Leijon",
+   "change_category": "C",
+   "content_sha256": "cf7b8b4a509ed1421b0ccfeba2c5832cc889601ba37f82e83d686a033ea42e36",
+   "date": "2026-12-04",
+   "entry_id": "FS-ADS-010",
+   "kind": "OWNER_DECISION",
+   "reference": "FSRI-B17"
+  },
+  {
+   "approved_by": "Thomas Hedlund Leijon",
+   "change_category": "A",
+   "content_sha256": "58c2f12065414f88b5b5d535ea6d1487038af3bc883c848b4ad720bb6ed777ff",
+   "date": "2026-12-04",
+   "entry_id": "FSRI-DATA-COUNTRIES",
+   "kind": "OWNER_DECISION",
+   "reference": "FSRI-B17"
+  },
+  {
+   "approved_by": "Thomas Hedlund Leijon",
+   "change_category": "A",
+   "content_sha256": "dcfa933ea50a4ccbc8636193dd9ac526dd045596130b9c8d825961b54b9487cc",
+   "date": "2026-12-04",
+   "entry_id": "FSRI-DATA-COUNTRY-SCORES",
+   "kind": "OWNER_DECISION",
+   "reference": "FSRI-B17"
+  },
+  {
+   "approved_by": "Thomas Hedlund Leijon",
+   "change_category": "A",
+   "content_sha256": "0e8a246751662beda992af70023776fd2d963ef0cac8a6c655705e8da5d694e7",
+   "date": "2026-12-04",
+   "entry_id": "FSRI-DATA-EARLY-WARNING",
+   "kind": "OWNER_DECISION",
+   "reference": "FSRI-B17"
+  },
+  {
+   "approved_by": "Thomas Hedlund Leijon",
+   "change_category": "C",
+   "content_sha256": "c702ac12b39c8dcda8ba88d575bc46dbd3686281e889bfb4bdd5c8c8d63bdfd8",
+   "date": "2026-12-04",
+   "entry_id": "FSRI-PRJ-GIGI",
+   "kind": "OWNER_DECISION",
+   "reference": "FSRI-B17"
+  },
+  {
+   "approved_by": "Thomas Hedlund Leijon",
+   "change_category": "C",
    "content_sha256": "b9fa4909f4b74a225d1636526ed1b5f7f0348b54a57bc156419c089b08a3070d",
    "date": "2026-12-04",
    "entry_id": "FSRI-PRJ-HEXAGON",
    "kind": "OWNER_DECISION",
    "reference": "FSRI-B15"
+  },
+  {
+   "approved_by": "Thomas Hedlund Leijon",
+   "change_category": "A",
+   "content_sha256": "9314a77e64769591765e989f5e68461a1187fe9f3aef1743b9c7bdeb63d5f0a5",
+   "date": "2026-12-04",
+   "entry_id": "FSRI-PROT-HL-DEFINITION",
+   "kind": "OWNER_DECISION",
+   "reference": "FSRI-B17"
+  },
+  {
+   "approved_by": "Thomas Hedlund Leijon",
+   "change_category": "E",
+   "content_sha256": "506201f69c94f50350fbb3e6b19c21e15a7f33150de5bf33f8af93ef4c9e5393",
+   "date": "2026-12-04",
+   "entry_id": "FSRI-PROT-VSWORLD",
+   "kind": "OWNER_DECISION",
+   "reference": "FSRI-B17"
   }
  ],
  "rule": "Each approval is bound to the SHA-256 of the entry's public content (policy.content_hash). A changed entry needs a new approval. Kinds: OWNER_DECISION (recorded only by the owner with tools/approve_content.py), PUBLISHED_SOURCE_VERBATIM (recorded by tools/record_verbatim_approvals.py only when quotes.py proves every text field is quoted word for word from a published source), AUTOMATED_FLOW (recorded by the sync engine for an active flow).",

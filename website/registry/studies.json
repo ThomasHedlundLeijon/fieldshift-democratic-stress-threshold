@@ -65,7 +65,7 @@
    "summary": {"en": "Signal study for the FEWS-PF prototype; protocol locked with a checksum.", "sv": "Signalstudie för prototypen FEWS-PF; protokollet är låst med kontrollsumma."},
    "links": [{"label_key": "link_fews_pf", "url": "fews_pf.html"}],
    "source_refs": ["repo-fews-pf"],
-   "publication_status": "OWNER_REVIEW",
+   "publication_status": "APPROVED_FOR_PUBLICATION",
    "change_category": "C",
    "last_verified": "2026-12-04"
   },
@@ -79,7 +79,7 @@
    "summary": {"en": "Warning-sign indicators shown in the early-warning dashboard.", "sv": "Varningstecken som visas i dashboarden för tidig varning."},
    "links": [{"label_key": "link_dashboard", "url": "dashboard.html", "url_sv": "dashboard_sv.html"}],
    "source_refs": ["repo-dashboard"],
-   "publication_status": "OWNER_REVIEW",
+   "publication_status": "APPROVED_FOR_PUBLICATION",
    "change_category": "C",
    "last_verified": "2026-12-04"
   },
@@ -93,7 +93,7 @@
    "summary": {"en": "Domestic spreaders of disinformation and hate, shown in the early-warning dashboard (V-Party data).", "sv": "Inhemska spridare av desinformation och hat, visade i dashboarden för tidig varning (V-Party-data)."},
    "links": [{"label_key": "link_dashboard", "url": "dashboard.html", "url_sv": "dashboard_sv.html"}],
    "source_refs": ["repo-dashboard"],
-   "publication_status": "OWNER_REVIEW",
+   "publication_status": "APPROVED_FOR_PUBLICATION",
    "change_category": "C",
    "last_verified": "2026-12-04"
   }

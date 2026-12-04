@@ -284,7 +284,7 @@
    },
    "links": [{"label_key": "link_gigi", "url": "gigi.html"}],
    "source_refs": ["repo-gigi"],
-   "publication_status": "OWNER_REVIEW",
+   "publication_status": "APPROVED_FOR_PUBLICATION",
    "change_category": "C",
    "last_verified": "2026-12-04"
   }
