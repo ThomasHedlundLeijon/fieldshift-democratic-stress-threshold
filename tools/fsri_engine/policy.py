@@ -92,6 +92,21 @@ def decide(entry, mode, approvals, policy, quote_ok):
     return Decision(eid, False, False, f"unknown build mode {mode!r}", state)
 
 
+def owner_decision_covers(entry, approvals, policy):
+    """True when a valid OWNER_DECISION approval binds the entry's current content hash.
+
+    Such an approval covers the entry's text as a whole, so an incomplete verbatim claim
+    is not what makes it publishable. Other approval kinds never count here.
+    """
+    eid = entry.get("id", "?")
+    recs = [r for r in approvals.get(eid, []) if r.get("kind") == "OWNER_DECISION"]
+    if not recs:
+        return False
+    ok, _ = _valid_approval(eid, content_hash(entry), entry.get("change_category"),
+                            {eid: recs}, policy, lambda e: (False, "n/a"), entry)
+    return ok
+
+
 def _valid_approval(eid, h, category, approvals, policy, quote_ok, entry):
     recs = approvals.get(eid, [])
     if not recs:

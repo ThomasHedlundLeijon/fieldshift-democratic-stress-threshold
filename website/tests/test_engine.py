@@ -317,6 +317,43 @@ class T05_Blocking(unittest.TestCase):
         self.assertTrue(any("broken link" in i for i in res["checks"]["html"]["items"]))
 
 
+class T05b_OwnerApprovedPartialVerbatim(unittest.TestCase):
+    """An owner decision bound to the content hash covers a partial verbatim claim; quoted fields still must match."""
+
+    class _Reg:
+        def __init__(self, entries):
+            self._e = entries
+
+        def all(self):
+            return iter(self._e)
+
+    def _hexagon(self, **kw):
+        src = next(e for e in read_json(REGISTRY / "projects.json")["entries"] if e["id"] == "FSRI-PRJ-HEXAGON")
+        e = copy.deepcopy(src)
+        e.update(publication_status="APPROVED_FOR_PUBLICATION", **kw)
+        return e
+
+    def test_owner_decision_covers_partial_claim(self):
+        e = self._hexagon()
+        self.assertFalse(quotes.verify_entry(e)[0], "fixture must have an incomplete verbatim claim")
+        r = gate.check_verbatim(self._Reg([e]), owner_approval(e), INACTIVE)
+        self.assertEqual(r["status"], "PASS", r["items"])
+
+    def test_without_owner_decision_still_fails(self):
+        e = self._hexagon()
+        self.assertEqual(gate.check_verbatim(self._Reg([e]), {}, INACTIVE)["status"], "FAIL")
+        ai = owner_approval(e, approved_by="Claude (assessment)")
+        self.assertEqual(gate.check_verbatim(self._Reg([e]), ai, INACTIVE)["status"], "FAIL")
+        stale = owner_approval(e, content_sha256="0" * 64)
+        self.assertEqual(gate.check_verbatim(self._Reg([e]), stale, INACTIVE)["status"], "FAIL")
+
+    def test_wrong_quote_fails_even_with_owner_decision(self):
+        e = self._hexagon()
+        e["summary"] = dict(e["summary"], en=e["summary"]["en"] + " Invented addition.")
+        r = gate.check_verbatim(self._Reg([e]), owner_approval(e), INACTIVE)
+        self.assertEqual(r["status"], "FAIL", r["items"])
+
+
 class T06_Resilience(unittest.TestCase):
     def test_29_external_source_error(self):
         def boom(url):

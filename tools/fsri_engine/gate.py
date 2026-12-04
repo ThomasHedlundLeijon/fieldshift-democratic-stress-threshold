@@ -204,19 +204,35 @@ def check_content(site, generated, legacy, cfg):
     return out
 
 
-def check_verbatim(reg):
-    items, failed, checked = [], [], 0
+def check_verbatim(reg, approvals=None, policy_doc=None):
+    from . import policy as pol
+    approvals = pol.load_approvals() if approvals is None else approvals
+    policy_doc = pol.load_policy() if policy_doc is None else policy_doc
+    items, failed, covered, checked = [], [], [], 0
     for e in reg.all():
         if not e.get("verbatim"):
             continue
         checked += 1
         ok, why = quotes.verify_entry(e)
-        if not ok:
-            target = failed if e.get("publication_status") in ("PUBLISHED", "APPROVED_FOR_PUBLICATION") else items
-            target.append(f"{e['id']}: {why}")
+        if ok:
+            continue
+        if e.get("publication_status") not in ("PUBLISHED", "APPROVED_FOR_PUBLICATION"):
+            items.append(f"{e['id']}: {why}")
+        elif pol.owner_decision_covers(e, approvals, policy_doc):
+            # Text approved as a whole by the owner (hash-bound); the partial verbatim claim
+            # is not the publication basis. Quoted fields that fail word-for-word still FAIL.
+            wrong = quotes.mismatched_fields(e)
+            if wrong:
+                failed.append(f"{e['id']}: quoted fields differ from the source: {wrong}")
+            else:
+                covered.append(f"{e['id']}: {why}")
+        else:
+            failed.append(f"{e['id']}: {why}")
     status = "FAIL" if failed else "PASS"
-    return result(status, f"{checked} entries quote published sources; {len(failed)} published entries fail",
-                  failed + [f"(owner review, expected) {i}" for i in items])
+    return result(status, f"{checked} entries quote published sources; {len(failed)} published entries fail; "
+                          f"{len(covered)} covered by owner decision",
+                  failed + [f"(covered by owner decision) {c}" for c in covered]
+                  + [f"(owner review, expected) {i}" for i in items])
 
 
 def url_matrix(site, allow, ids_index, ids_index_sv):

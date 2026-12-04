@@ -1,5 +1,15 @@
 {
- "schema": "fsri-registry/approvals/1",
+ "approvals": [
+  {
+   "approved_by": "Thomas Hedlund Leijon",
+   "change_category": "C",
+   "content_sha256": "b9fa4909f4b74a225d1636526ed1b5f7f0348b54a57bc156419c089b08a3070d",
+   "date": "2026-12-04",
+   "entry_id": "FSRI-PRJ-HEXAGON",
+   "kind": "OWNER_DECISION",
+   "reference": "FSRI-B15"
+  }
+ ],
  "rule": "Each approval is bound to the SHA-256 of the entry's public content (policy.content_hash). A changed entry needs a new approval. Kinds: OWNER_DECISION (recorded only by the owner with tools/approve_content.py), PUBLISHED_SOURCE_VERBATIM (recorded by tools/record_verbatim_approvals.py only when quotes.py proves every text field is quoted word for word from a published source), AUTOMATED_FLOW (recorded by the sync engine for an active flow).",
- "approvals": []
+ "schema": "fsri-registry/approvals/1"
 }

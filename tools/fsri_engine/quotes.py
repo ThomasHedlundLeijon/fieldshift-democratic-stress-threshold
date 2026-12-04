@@ -73,3 +73,25 @@ def verify_entry(entry):
             if not any(needle in source_text(s) for s in src_ids):
                 return False, f"{entry.get('id')}: {field} not found verbatim in {src_ids}"
     return True, f"{len(fields)} fields verbatim in {src_ids}"
+
+
+def mismatched_fields(entry):
+    """Claimed verbatim fields that are empty or not found word for word in a registered source.
+
+    Unlike verify_entry this does not require every text field to be claimed; it checks only
+    the claims that are made. No registered source means every claim is unsupported.
+    """
+    fields = entry.get("verbatim") or []
+    src_ids = [s for s in entry.get("source_refs", []) if s in _sources()]
+    bad = []
+    for field in fields:
+        value = entry
+        for part in field.split("."):
+            value = value.get(part) if isinstance(value, dict) else None
+        values = value if isinstance(value, list) else [value]
+        if not src_ids or not values or not all(isinstance(v, str) and v.strip() for v in values):
+            bad.append(field)
+            continue
+        if not all(any(normalise(v) in source_text(s) for s in src_ids) for v in values):
+            bad.append(field)
+    return bad
