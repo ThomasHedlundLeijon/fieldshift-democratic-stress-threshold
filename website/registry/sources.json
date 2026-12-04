@@ -1,0 +1,131 @@
+{
+ "schema": "fsri-registry/sources/1",
+ "public_sources": [
+  {
+   "id": "fieldshift-org-2026-12-02",
+   "kind": "snapshot",
+   "path": "website/sources/fieldshift-org-2026-12-02.txt",
+   "sha256": "ca5d4705e2923e750dffeaf820df02606c88cf6e7cc8e86f824bc4995d47dab1",
+   "origin_url": "https://fieldshift.org/",
+   "origin_html_sha256": "cfaf8edc4cd6a31e8471c4e86344ad197a0f7e40b5f3d0df8a14acce60aadae9",
+   "origin_last_modified": "2026-12-02T07:38:00Z",
+   "captured": "2026-12-04",
+   "note": "Visible text of the live Namecheap start page, from the verified FSRI-INFRA-001 phase B backup. The backup itself is kept unchanged outside the repository."
+  },
+  {
+   "id": "repo-dashboard",
+   "kind": "repo",
+   "path": "dashboard.html"
+  },
+  {
+   "id": "repo-dashboard-sv",
+   "kind": "repo",
+   "path": "dashboard_sv.html"
+  },
+  {
+   "id": "repo-pfi",
+   "kind": "repo",
+   "path": "pfi.html"
+  },
+  {
+   "id": "repo-gigi",
+   "kind": "repo",
+   "path": "gigi.html"
+  },
+  {
+   "id": "repo-fews-pf",
+   "kind": "repo",
+   "path": "fews_pf.html"
+  },
+  {
+   "id": "repo-index",
+   "kind": "repo",
+   "path": "index.html"
+  },
+  {
+   "id": "repo-index-sv",
+   "kind": "repo",
+   "path": "index_sv.html"
+  },
+  {
+   "id": "repo-hl-calc",
+   "kind": "repo",
+   "path": "hl_calc.html"
+  },
+  {
+   "id": "repo-voteshift",
+   "kind": "repo",
+   "path": "voteshift.html"
+  },
+  {
+   "id": "repo-capacityshift",
+   "kind": "repo",
+   "path": "capacityshift.html"
+  },
+  {
+   "id": "repo-pollshift",
+   "kind": "repo",
+   "path": "pollshift.html"
+  },
+  {
+   "id": "repo-science",
+   "kind": "repo",
+   "path": "science.html"
+  },
+  {
+   "id": "repo-methodology",
+   "kind": "repo",
+   "path": "docs/methodology_v1.html"
+  },
+  {
+   "id": "repo-methodology-sv",
+   "kind": "repo",
+   "path": "docs/methodology_v1_sv.html"
+  },
+  {
+   "id": "repo-hl-def-sv",
+   "kind": "repo",
+   "path": "docs/hl_mathematical_definition_sv.html"
+  },
+  {
+   "id": "repo-cdrs-v16",
+   "kind": "repo",
+   "path": "docs/cdrs_v16.html"
+  },
+  {
+   "id": "repo-cdrs-v16-en",
+   "kind": "repo",
+   "path": "docs/cdrs_v16_en.html"
+  },
+  {
+   "id": "repo-principle",
+   "kind": "repo",
+   "path": "fieldshift-principle.html"
+  },
+  {
+   "id": "repo-principle-sv",
+   "kind": "repo",
+   "path": "fieldshift-principle-sv.html"
+  }
+ ],
+ "authoritative_sources": [
+  {
+   "id": "vsworld",
+   "kind": "git-committed",
+   "path": "voteshift-world",
+   "reader": "voteshift.py",
+   "rule": "Read only from committed git objects of the given commit, never the working tree, so a half-finished VS-WORLD run can never be read."
+  },
+  {
+   "id": "zenodo",
+   "kind": "external-readonly",
+   "allowlist": "website/registry/zenodo_allowlist.json",
+   "reader": "zenodo.py"
+  },
+  {
+   "id": "research-ledger",
+   "kind": "not-found",
+   "rule": "No FieldShift Research Ledger process or Friday update job was found (local folder, Drive folder FSRI, scheduled tasks; 2026-12-04). The adapter accepts only entries in updates.json that carry an owner approval; nothing is summarised from private documents."
+  }
+ ]
+}

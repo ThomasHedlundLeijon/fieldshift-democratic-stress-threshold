@@ -1,0 +1,32 @@
+{
+ "concept_doi": "10.5281/zenodo.24530793",
+ "concept_recid": "24530793",
+ "creators": [
+  "Hedlund Leijon, Thomas"
+ ],
+ "doi": "10.5281/zenodo.24531159",
+ "files": [
+  {
+   "checksum": "md5:2b0c690352abff6ca8461fce0c99a9fc",
+   "key": "CapacityShift_Casebook_v1.0.pdf",
+   "size": 530939
+  },
+  {
+   "checksum": "md5:194c4f706d480738ac978c165e8cd408",
+   "key": "CapacityShift_Casebook_v2.0_EN.pdf",
+   "size": 530273
+  },
+  {
+   "checksum": "md5:05b838d15a5b8dbf3cc8be88b8facf54",
+   "key": "CapacityShift_Casebook_v2.0_markdown_sv_en.zip",
+   "size": 68135
+  }
+ ],
+ "license": "cc-by-4.0",
+ "publication_date": "2026-11-25",
+ "recid": "24531159",
+ "resource_type": "publication",
+ "status": "published",
+ "title": "CapacityShift Casebook: Six Testable Cases on Formal Opportunity and Realised Capacity / sex prövbara fall (Edition 1 / utgåva 1)",
+ "version": "2.0 (English translation added)"
+}

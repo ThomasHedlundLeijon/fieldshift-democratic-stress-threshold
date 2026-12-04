@@ -1,0 +1,55 @@
+# FSRI Website Engine: build, test and gate (FSRI-WEB-AUTOMATION-001). Checks only; never publishes.
+# The job has read-only permissions and no access to Pages, environments or deployment secrets.
+name: FSRI Website Build
+
+on:
+  pull_request:
+  push:
+    branches: ["infra/**"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: fsri-website-build-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    env:
+      SOURCE_DATE_EPOCH: "1764806400"
+      PYTHONDONTWRITEBYTECODE: "1"
+    steps:
+      # Official actions pinned to full commit SHAs (resolved 2026-12-04 with git ls-remote).
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          persist-credentials: false
+          fetch-depth: 0   # forecast provenance needs the commit that introduced each lock file
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7
+        with:
+          python-version: "3.12"
+      - name: Registry schemas are current
+        run: python -I tools/make_schemas.py --check
+      - name: Offline sync (no network, no writes outside the workspace)
+        run: python -I tools/sync_research_registry.py --dry-run --report sync-report.json
+      - name: Build preview and run the gate
+        env:
+          FSRI_SEPARATION_PATTERN: ${{ secrets.FSRI_SEPARATION_PATTERN }}
+        run: python -I tools/gate_website.py --build preview --site _site --out website-gate-report.json
+      - name: Regression tests
+        env:
+          FSRI_SEPARATION_PATTERN: ${{ secrets.FSRI_SEPARATION_PATTERN }}
+        run: python -I -m unittest discover -s website/tests -v
+      - name: Keep the preview and reports
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
+        with:
+          name: fsri-website-preview-${{ github.sha }}
+          path: |
+            _site/
+            website-gate-report.json
+            sync-report.json
+          retention-days: 30

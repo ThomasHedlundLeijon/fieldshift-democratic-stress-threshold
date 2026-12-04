@@ -1,0 +1,13 @@
+{
+ "schema": "fsri-registry/crosswalk/1",
+ "rule": "FSRI-B07: public study identifiers are never renumbered; each is linked to an FSRI-[DOMAIN]-[NNN] identifier. The pairs below are PROPOSALS (OWNER_REVIEW) until the owner approves them.",
+ "entries": [
+  {"legacy_id": "FS-004", "fsri_id": "FSRI-DEM-001", "status": "OWNER_REVIEW"},
+  {"legacy_id": "FS-ADS-006", "fsri_id": "FSRI-INF-001", "status": "OWNER_REVIEW"},
+  {"legacy_id": "FS-ADS-007", "fsri_id": "FSRI-INF-002", "status": "OWNER_REVIEW"},
+  {"legacy_id": "FS-ADS-008", "fsri_id": "FSRI-INF-003", "status": "OWNER_REVIEW"},
+  {"legacy_id": "FS-ADS-009", "fsri_id": "FSRI-DEM-002", "status": "OWNER_REVIEW"},
+  {"legacy_id": "FS-ADS-010", "fsri_id": "FSRI-DEM-003", "status": "OWNER_REVIEW"},
+  {"legacy_id": "VS-WORLD", "fsri_id": "FSRI-ELE-001", "status": "OWNER_REVIEW"}
+ ]
+}

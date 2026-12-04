@@ -1,0 +1,292 @@
+{
+ "schema": "fsri-registry/projects/1",
+ "note": "Research tracks, theories, models, indices and forecasting systems inside a programme. The evidence label (maturity_label) is the label the owner published for each track; nothing is promoted or demoted here.",
+ "entries": [
+  {
+   "id": "FSRI-PRJ-HL-ASYMMETRY",
+   "type": "project",
+   "programme": "FSRI-PRG-001",
+   "kind": "mathematical-model",
+   "order": 10,
+   "name": {"en": "The asymmetry ratio ℋ = 1.724", "sv": "Asymmetrikvoten ℋ = 1,724"},
+   "maturity_code": "RESULT",
+   "maturity_label": {"en": "FieldShift result", "sv": "FieldShift-resultat"},
+   "summary": {
+    "en": "Summed over two centuries of data, the yearly rises in V-Dem’s liberal democracy index add up to about 1.7 times the yearly falls (109.4 against 63.5, 1789–2024, changes of at least 0.01; 95 % interval 1.53–1.96). A rerun on V-Dem v16 with the published script gives 1.68 (1.58–1.81). This is a ratio of size, not of time: recovery has further to climb.",
+    "sv": "Summerat över två sekler av data blir de årliga uppgångarna i V-Dems index för liberal demokrati ungefär 1,7 gånger så stora som de årliga nedgångarna (109,4 mot 63,5, 1789–2024, förändringar på minst 0,01; 95 % intervall 1,53–1,96). En omkörning på V-Dem v16 med det publicerade skriptet ger 1,68 (1,58–1,81). Det är en kvot mellan storlekar, inte tider: återhämtningen har längre att klättra."
+   },
+   "caveat": {
+    "en": "Caveats: when each erosion episode is instead paired with the recovery that follows, the replication package gives 1.55–1.96 depending on the episode definition, all above 1. The sum partly reflects that the world became more democratic over the period. With Freedom House data the same ratio is 0.97, which means no asymmetry. The result therefore depends on how democracy is measured, and that is an open question.",
+    "sv": "Förbehåll: när varje förfallsepisod i stället paras ihop med återhämtningen som följer ger replikeringspaketet 1,55–1,96 beroende på episoddefinition, alla över 1. Summan speglar delvis att världen blev mer demokratisk under perioden. Med Freedom House-data blir samma kvot 0,97, alltså ingen asymmetri. Resultatet beror därför på hur demokrati mäts, och det är en öppen fråga."
+   },
+   "verbatim": ["name.en", "name.sv", "maturity_label.en", "maturity_label.sv", "summary.en", "summary.sv", "caveat.en", "caveat.sv"],
+   "links": [{"label_key": "link_hl_definition", "url": "docs/hl_mathematical_definition.html", "url_sv": "docs/hl_mathematical_definition_sv.html"},
+             {"label_key": "link_hl_calc", "url": "hl_calc.html"}],
+   "source_refs": ["fieldshift-org-2026-12-02"],
+   "publication_status": "PUBLISHED",
+   "change_category": "C",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "id": "FSRI-PRJ-DEMSHIFT",
+   "type": "project",
+   "programme": "FSRI-PRG-001",
+   "kind": "early-warning-index",
+   "order": 20,
+   "name": {"en": "CDRS Early Warning (DemShift)", "sv": "CDRS Early Warning (DemShift)"},
+   "maturity_code": "RESULT",
+   "maturity_label": {"en": "FieldShift result", "sv": "FieldShift-resultat"},
+   "summary": {
+    "en": "Five dimensions of institutional stress, equally weighted, on a 0–1 scale.",
+    "sv": "Fem dimensioner av institutionell stress, lika viktade, på en skala 0–1."
+   },
+   "verbatim": ["name.en", "maturity_label.en", "maturity_label.sv", "summary.en", "summary.sv"],
+   "links": [{"label_key": "link_dashboard", "url": "dashboard.html", "url_sv": "dashboard_sv.html"},
+             {"label_key": "link_cdrs_v16", "url": "docs/cdrs_v16_en.html", "url_sv": "docs/cdrs_v16.html"}],
+   "source_refs": ["fieldshift-org-2026-12-02"],
+   "publication_status": "PUBLISHED",
+   "change_category": "C",
+   "historical_urls": ["https://fieldshift.org/#demshift"],
+   "last_verified": "2026-12-04"
+  },
+  {
+   "id": "FSRI-PRJ-VOTESHIFT",
+   "type": "project",
+   "programme": "FSRI-PRG-001",
+   "kind": "forecasting-system",
+   "order": 30,
+   "name": {"en": "VoteShift Sweden 2026", "sv": "VoteShift Sweden 2026"},
+   "maturity_code": "RESULT",
+   "maturity_label": {"en": "FieldShift result", "sv": "FieldShift-resultat"},
+   "summary": {
+    "en": "Forecast frozen on 27 August 2026. Average error 1.44 percentage points per party. A retrospective US 2026 test is reported separately and labelled as retrospective.",
+    "sv": "Prognosen frystes den 27 augusti 2026. Genomsnittligt fel 1,44 procentenheter per parti. Ett test i efterhand för USA 2026 redovisas separat och är märkt som efterhandstest."
+   },
+   "verbatim": ["name.en", "maturity_label.en", "maturity_label.sv", "summary.en", "summary.sv"],
+   "links": [{"label_key": "link_voteshift", "url": "voteshift.html"},
+             {"label_key": "link_doi", "url": "https://doi.org/10.5281/zenodo.22131202"}],
+   "source_refs": ["fieldshift-org-2026-12-02"],
+   "publication_status": "PUBLISHED",
+   "change_category": "C",
+   "historical_urls": ["https://fieldshift.org/#voteshift"],
+   "last_verified": "2026-12-04"
+  },
+  {
+   "id": "FSRI-PRJ-VSWORLD",
+   "type": "project",
+   "programme": "FSRI-PRG-001",
+   "kind": "prospective-study",
+   "order": 40,
+   "name": {"en": "VoteShift World", "sv": "VoteShift World"},
+   "maturity_code": "OPEN_QUESTION",
+   "maturity_label": {"en": "Open question", "sv": "Öppen fråga"},
+   "summary": {
+    "en": "Forecasts for national elections worldwide under a locked protocol: at least 30 scored elections, compared with markets and other forecasters. A verdict is expected around 2028.",
+    "sv": "Prognoser för nationella val i hela världen enligt ett låst protokoll: minst 30 utvärderade val, jämförda med marknader och andra prognosmakare. Ett avgörande väntas omkring 2028."
+   },
+   "verbatim": ["name.en", "maturity_label.en", "maturity_label.sv", "summary.en", "summary.sv"],
+   "links": [{"label_key": "link_forecasts", "url": "forecasts.html", "url_sv": "forecasts_sv.html"},
+             {"label_key": "link_voteshift", "url": "voteshift.html"}],
+   "source_refs": ["fieldshift-org-2026-12-02"],
+   "publication_status": "PUBLISHED",
+   "change_category": "C",
+   "historical_urls": ["https://fieldshift.org/#scorecard"],
+   "last_verified": "2026-12-04"
+  },
+  {
+   "id": "FSRI-PRJ-FEWS-PF",
+   "type": "project",
+   "programme": "FSRI-PRG-001",
+   "kind": "research-prototype",
+   "order": 50,
+   "name": {"en": "FEWS-PF", "sv": "FEWS-PF"},
+   "maturity_code": "RESULT_MIXED",
+   "maturity_label": {"en": "FieldShift result · mixed", "sv": "FieldShift-resultat · blandat"},
+   "summary": {
+    "en": "A research prototype that warns of rising government disinformation. The red signal was followed by a marked increase in 16 % of cases, 3.1 times the base rate. The orange signal failed its preregistered criterion, and that is reported.",
+    "sv": "En forskningsprototyp som varnar för ökande desinformation från regeringar. Den röda signalen följdes av en tydlig ökning i 16 % av fallen, 3,1 gånger basnivån. Den orange signalen klarade inte sitt förregistrerade kriterium, och det redovisas."
+   },
+   "verbatim": ["name.en", "maturity_label.en", "maturity_label.sv", "summary.en", "summary.sv"],
+   "links": [{"label_key": "link_fews_pf", "url": "fews_pf.html"}],
+   "source_refs": ["fieldshift-org-2026-12-02"],
+   "publication_status": "PUBLISHED",
+   "change_category": "C",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "id": "FSRI-PRJ-CAPACITYSHIFT",
+   "type": "project",
+   "programme": "FSRI-PRG-001",
+   "kind": "framework",
+   "order": 60,
+   "name": {"en": "CapacityShift", "sv": "CapacityShift"},
+   "maturity_code": "WORKING_HYPOTHESIS",
+   "maturity_label": {"en": "Working hypothesis", "sv": "Arbetshypotes"},
+   "summary": {
+    "en": "The difference between formal power and the real capacity to act, check and correct. The CapacityShift Casebook is archived with a DOI.",
+    "sv": "Skillnaden mellan formell makt och den faktiska förmågan att agera, granska och rätta. CapacityShift Casebook är arkiverad med DOI."
+   },
+   "verbatim": ["name.en", "maturity_label.en", "maturity_label.sv", "summary.en", "summary.sv"],
+   "links": [{"label_key": "link_capacityshift_app", "url": "capacityshift.html"},
+             {"label_key": "link_doi", "url": "https://doi.org/10.5281/zenodo.24531159"}],
+   "source_refs": ["fieldshift-org-2026-12-02"],
+   "publication_status": "PUBLISHED",
+   "change_category": "C",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "id": "FSRI-PRJ-MANDATE-GAP",
+   "type": "project",
+   "programme": "FSRI-PRG-001",
+   "kind": "hypothesis",
+   "order": 70,
+   "name": {"en": "Mandate Gap", "sv": "Mandate Gap"},
+   "maturity_code": "HYPOTHESIS",
+   "maturity_label": {"en": "Hypothesis", "sv": "Hypotes"},
+   "summary": {
+    "en": "An election can change who governs overnight, but the capacity to govern changes slowly. The gap runs from promise to commitment, funding and delivery.",
+    "sv": "Ett val kan byta vem som styr över en natt, men förmågan att styra förändras långsamt. Gapet går från löfte till åtagande, finansiering och leverans."
+   },
+   "verbatim": ["name.en", "maturity_label.en", "maturity_label.sv", "summary.en", "summary.sv"],
+   "source_refs": ["fieldshift-org-2026-12-02"],
+   "publication_status": "PUBLISHED",
+   "change_category": "C",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "id": "FSRI-PRJ-MOVING-MAP",
+   "type": "project",
+   "programme": "FSRI-PRG-001",
+   "kind": "hypothesis",
+   "order": 80,
+   "name": {"en": "Moving Map", "sv": "Moving Map"},
+   "maturity_code": "HYPOTHESIS",
+   "maturity_label": {"en": "Hypothesis", "sv": "Hypotes"},
+   "summary": {
+    "en": "Not only actors move. Our own view, our sense of what is normal and the limit of what is acceptable move too. Moving Map keeps these apart instead of guessing intent.",
+    "sv": "Det är inte bara aktörerna som rör sig. Vår egen bedömning, vår känsla för vad som är normalt och gränsen för vad som är acceptabelt rör sig också. Moving Map håller isär dem i stället för att gissa avsikter."
+   },
+   "verbatim": ["name.en", "maturity_label.en", "maturity_label.sv", "summary.en", "summary.sv"],
+   "source_refs": ["fieldshift-org-2026-12-02"],
+   "publication_status": "PUBLISHED",
+   "change_category": "C",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "id": "FSRI-PRJ-WATER-STAIRCASE",
+   "type": "project",
+   "programme": "FSRI-PRG-001",
+   "kind": "model",
+   "order": 90,
+   "name": {"en": "The Water Staircase", "sv": "Vattentrappan"},
+   "maturity_code": "HYPOTHESIS",
+   "maturity_label": {"en": "Hypothesis", "sv": "Hypotes"},
+   "summary": {
+    "en": "A model of how systems move under rising load: stability, drift, acceleration, edge, fall and a new basin. Tested in simulation, not yet on new real data.",
+    "sv": "En modell för hur system rör sig under ökande belastning: stabilitet, drift, acceleration, kant, fall och en ny bassäng. Prövad i simulering, ännu inte på ny verklig data."
+   },
+   "verbatim": ["name.en", "name.sv", "maturity_label.en", "maturity_label.sv", "summary.en", "summary.sv"],
+   "links": [{"label_key": "link_principle", "url": "fieldshift-principle.html", "url_sv": "fieldshift-principle-sv.html"}],
+   "source_refs": ["fieldshift-org-2026-12-02"],
+   "publication_status": "PUBLISHED",
+   "change_category": "C",
+   "historical_urls": ["https://fieldshift.org/#waterfall"],
+   "last_verified": "2026-12-04"
+  },
+  {
+   "id": "FSRI-PRJ-ECONOSHIFT",
+   "type": "project",
+   "programme": "FSRI-PRG-001",
+   "kind": "domain-transfer-test",
+   "order": 100,
+   "name": {"en": "EconoShift", "sv": "EconoShift"},
+   "maturity_code": "NEGATIVE",
+   "maturity_label": {"en": "Negative result", "sv": "Negativt resultat"},
+   "summary": {
+    "en": "Can the same stress logic warn of economic crises? In a bank-crisis test the extra “memory” term was not robust, and the simple persistence model forecast worse than “next year like this year”. Published as it is.",
+    "sv": "Kan samma stresslogik varna för ekonomiska kriser? I ett bankkristest var det extra ”minnes”-tillägget inte robust, och den enkla persistensmodellen gav sämre prognoser än ”nästa år som i år”. Publicerat som det är."
+   },
+   "verbatim": ["name.en", "maturity_label.en", "maturity_label.sv", "summary.en", "summary.sv"],
+   "source_refs": ["fieldshift-org-2026-12-02"],
+   "publication_status": "PUBLISHED",
+   "change_category": "C",
+   "historical_urls": ["https://fieldshift.org/#domains"],
+   "last_verified": "2026-12-04"
+  },
+  {
+   "id": "FSRI-PRJ-HEXAGON",
+   "type": "project",
+   "programme": "FSRI-PRG-001",
+   "kind": "mathematical-model",
+   "order": 110,
+   "name": {"en": "The Hexagon principle", "sv": "Hexagonens princip"},
+   "maturity_code": "PARTLY_WITHDRAWN",
+   "maturity_label": {"en": "Hypothesis · partly withdrawn", "sv": "Hypotes · delvis tillbakadragen"},
+   "summary": {
+    "en": "The √3 geometry is exact mathematics. Universal numerical collapse thresholds are not supported by the evidence and are kept only as competing candidates to be tested. Several earlier claims have been withdrawn.",
+    "sv": "Geometrin med √3 är exakt matematik. Universella numeriska kollapsgränser stöds inte av underlaget och behålls bara som konkurrerande kandidater att pröva. Flera tidigare påståenden har dragits tillbaka."
+   },
+   "verbatim": ["maturity_label.en", "maturity_label.sv", "summary.en", "summary.sv"],
+   "source_refs": ["fieldshift-org-2026-12-02"],
+   "publication_status": "APPROVED_FOR_PUBLICATION",
+   "change_category": "C",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "id": "FSRI-PRJ-FRACTAL-STATE",
+   "type": "project",
+   "programme": "FSRI-PRG-001",
+   "kind": "theory",
+   "order": 120,
+   "name": {"en": "Fractal State Theory", "sv": "Fractal State Theory"},
+   "maturity_code": "HYPOTHESIS",
+   "maturity_label": {"en": "Hypothesis", "sv": "Hypotes"},
+   "summary": {
+    "en": "A proposed general theory of state changes across domains. Unproven; its reach is exactly what is being tested.",
+    "sv": "En föreslagen allmän teori om tillståndsförändringar i olika domäner. Obevisad; hur långt den räcker är just det som prövas."
+   },
+   "verbatim": ["name.en", "maturity_label.en", "maturity_label.sv", "summary.en", "summary.sv"],
+   "source_refs": ["fieldshift-org-2026-12-02"],
+   "publication_status": "PUBLISHED",
+   "change_category": "C",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "id": "FSRI-PRJ-PF-INDEX",
+   "type": "project",
+   "programme": "FSRI-PRG-001",
+   "kind": "index",
+   "order": 130,
+   "name": {"en": "PF index", "sv": "PF-index"},
+   "maturity_code": "UNLABELLED",
+   "summary": {
+    "en": "How well each country's society can detect, withstand and correct misleading information and influence: index 0–100 from 23 V-Dem indicators in six areas, with rankings, explanations, suggestions for improvement and an early warning of marked declines (study FS-ADS-008).",
+    "sv": "Hur väl varje lands samhälle kan upptäcka, stå emot och rätta vilseledande information och påverkan: index 0–100 från 23 V-Dem-indikatorer i sex områden, med ranking, förklaringar, förslag till förbättringar och tidig varning för påtagliga försämringar (studie FS-ADS-008)."
+   },
+   "verbatim": ["name.en", "name.sv", "summary.en", "summary.sv"],
+   "links": [{"label_key": "link_pfi", "url": "pfi.html"}],
+   "source_refs": ["repo-dashboard", "repo-dashboard-sv", "repo-pfi"],
+   "publication_status": "PUBLISHED",
+   "change_category": "C",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "id": "FSRI-PRJ-GIGI",
+   "type": "project",
+   "programme": "FSRI-PRG-001",
+   "kind": "index",
+   "order": 140,
+   "name": {"en": "GIGI", "sv": "GIGI"},
+   "maturity_code": "UNLABELLED",
+   "summary": {
+    "en": "Gender-gap module published as a research page on GitHub Pages. Its evidence status has not been labelled publicly yet.",
+    "sv": "Modul om könsgap, publicerad som forskningssida på GitHub Pages. Dess beviskraft har ännu inte märkts upp offentligt."
+   },
+   "links": [{"label_key": "link_gigi", "url": "gigi.html"}],
+   "source_refs": ["repo-gigi"],
+   "publication_status": "APPROVED_FOR_PUBLICATION",
+   "change_category": "C",
+   "last_verified": "2026-12-04"
+  }
+ ]
+}

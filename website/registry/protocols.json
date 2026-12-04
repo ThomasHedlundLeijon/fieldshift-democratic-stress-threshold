@@ -1,0 +1,27 @@
+{
+ "schema": "fsri-registry/protocols/1",
+ "entries": [
+  {"id": "FSRI-PROT-VSWORLD", "type": "protocol", "order": 10, "project": "FSRI-PRJ-VSWORLD",
+   "url": "voteshift-world/config/protocol_en.md", "lock_path": "voteshift-world/config/protocol.lock", "locked_file": "voteshift-world/config/protocol.json",
+   "name": {"en": "VS-WORLD protocol", "sv": "VS-WORLD-protokoll"}, "source_refs": [],
+   "publication_status": "APPROVED_FOR_PUBLICATION", "change_category": "E", "last_verified": "2026-12-04"},
+  {"id": "FSRI-PROT-METHODOLOGY-V1", "type": "protocol", "order": 20, "project": "FSRI-PRJ-DEMSHIFT",
+   "url": "docs/methodology_v1.html", "url_sv": "docs/methodology_v1_sv.html",
+   "name": {"en": "FieldShift_Methodology_v1.docx", "sv": "FieldShift metoddokument v1 (FieldShift_Methodology_v1.docx)"},
+   "verbatim": ["name.en", "name.sv"], "source_refs": ["repo-methodology", "repo-methodology-sv"],
+   "publication_status": "PUBLISHED", "change_category": "A", "last_verified": "2026-12-04"},
+  {"id": "FSRI-PROT-HL-DEFINITION", "type": "protocol", "order": 30, "project": "FSRI-PRJ-HL-ASYMMETRY",
+   "url": "docs/hl_mathematical_definition.html", "url_sv": "docs/hl_mathematical_definition_sv.html",
+   "name": {"en": "Mathematical definition of the HL principle and CDRS", "sv": "Matematisk definition av Hedlund-Leijon-principen och CDRS-modellen"},
+   "verbatim": ["name.sv"], "source_refs": ["repo-hl-def-sv"],
+   "publication_status": "APPROVED_FOR_PUBLICATION", "change_category": "A", "last_verified": "2026-12-04"},
+  {"id": "FSRI-PROT-CDRS-V16", "type": "protocol", "order": 40, "project": "FSRI-PRJ-DEMSHIFT",
+   "url": "docs/cdrs_v16_en.html", "url_sv": "docs/cdrs_v16.html",
+   "name": {"en": "CDRS with V-Dem v16", "sv": "CDRS med V-Dem v16"}, "verbatim": ["name.en", "name.sv"],
+   "source_refs": ["repo-cdrs-v16-en", "repo-cdrs-v16"], "publication_status": "PUBLISHED", "change_category": "A", "last_verified": "2026-12-04"},
+  {"id": "FSRI-PROT-PRINCIPLE", "type": "protocol", "order": 50, "project": "FSRI-PRJ-WATER-STAIRCASE",
+   "url": "fieldshift-principle.html", "url_sv": "fieldshift-principle-sv.html",
+   "name": {"en": "The FieldShift Principle and Water Staircase", "sv": "FieldShift-principen och Water Staircase"}, "verbatim": ["name.en", "name.sv"],
+   "source_refs": ["repo-principle", "repo-principle-sv"], "publication_status": "PUBLISHED", "change_category": "A", "last_verified": "2026-12-04"}
+ ]
+}

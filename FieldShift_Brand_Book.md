@@ -82,6 +82,32 @@ Do not:
 - Rotate the logo
 - Use the logo on backgrounds with insufficient contrast (minimum 4.5:1 ratio)
 
+### 3.6 Web Logo Lockup: FieldShift™ / Research Institute / Expanding Humanity's Atlas
+
+*Added 2026-12-04 at the owner's request; name form per FSRI-B16, tagline per FSRI-B08.*
+
+The lockup has three rows, ranked by size. FieldShift™ is the most prominent, RESEARCH INSTITUTE comes second, and the tagline is clearly the smallest.
+
+| Row | Text | Style | Size (relative to the FieldShift word) |
+|---|---|---|---|
+| 1 | FieldShift™ | Serif bold. "Field" light `#f0ece4`, only "Shift" gold `#e8c96e`. ™ discreetly raised | 1 (™: 0.42) |
+| 2 | RESEARCH INSTITUTE | Sans-serif bold capitals, tracked +0.2em, light `#f0ece4` | 0.62 |
+| 3 | Expanding Humanity's Atlas | Serif italic, gold `#e8c96e` | 0.52 |
+
+Variants:
+- **Horizontal** (first choice in wide headers and mastheads): row 1 and row 2 share one line, written "FieldShift™ Research Institute" at size 1, with the tagline below at 0.52.
+- **Stacked dark** (footers, mobile headers, narrow places): three rows on navy.
+- **Stacked light**: the same proportions on paper, with "Field" and RESEARCH INSTITUTE in navy `#0d2247`.
+
+On the website these proportions are CSS tokens in `website/assets/fsri.css`:
+- `--lockup-size`
+- `--lockup-ri-scale: 0.62`
+- `--lockup-tagline-scale: 0.52`
+- `--lockup-ri-color`
+- `--lockup-tagline-color`
+
+Every new use of the lockup takes its sizes from these tokens, never from fixed values.
+
 ---
 
 ## 4. Symbol (The Hexagon Mark)

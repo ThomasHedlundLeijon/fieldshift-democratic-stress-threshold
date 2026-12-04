@@ -1,0 +1,33 @@
+{
+ "schema": "fsri-registry/works/1",
+ "note": "Publications without a DOI (manuscripts, books). Zenodo publications are generated into publications.json by tools/sync_publications.py.",
+ "entries": [
+  {
+   "id": "FSRI-WRK-VITAL-SIGNS", "type": "publication", "kind": "manuscript", "programme": "FSRI-PRG-001",
+   "project": "FSRI-PRJ-DEMSHIFT", "order": 10,
+   "name": {"en": "Democracy’s Vital Signs: Detecting Democratic Breakdown Before It Happens", "sv": "Democracy’s Vital Signs: Detecting Democratic Breakdown Before It Happens"},
+   "status_label": {"en": "Manuscript · earlier data series", "sv": "Manuskript · tidigare dataserie"},
+   "version_label": {"en": "version 10, November 2026", "sv": "version 10, november 2026"},
+   "summary": {"en": "An article introducing the CDRS early-warning index for a general audience: institutional stress rises in the years before democratic breakdown, and the warning can come several years ahead.",
+               "sv": "En artikel som presenterar varningsindexet CDRS för en bred publik: den institutionella stressen stiger åren före ett demokratiskt sammanbrott, och varningen kan komma flera år i förväg."},
+   "citation": {"en": "Hedlund Leijon, T. (2026). Manuscript, not yet archived. The full text and corrected figures will be published here as a preprint with a DOI.",
+                "sv": "Hedlund Leijon, T. (2026). Manuskript, ännu inte arkiverat. Fulltext och rättade figurer publiceras här som preprint med DOI."},
+   "verbatim": ["name.en", "name.sv", "status_label.en", "status_label.sv", "version_label.en", "version_label.sv", "summary.en", "summary.sv", "citation.en", "citation.sv"],
+   "source_refs": ["fieldshift-org-2026-12-02"], "publication_status": "PUBLISHED", "change_category": "C",
+   "historical_urls": ["https://fieldshift.org/#publications"], "last_verified": "2026-12-04"
+  },
+  {
+   "id": "FSRI-WRK-BREAKING-DEMOCRACY", "type": "publication", "kind": "book", "programme": "FSRI-PRG-001",
+   "project": "FSRI-PRJ-DEMSHIFT", "order": 20,
+   "name": {"en": "Breaking Democracy", "sv": "Demonterad demokrati"},
+   "status_label": {"en": "The book · in progress", "sv": "Boken · under arbete"},
+   "subtitle": {"en": "Why Democracies Break in Five Years, Take Eight to Mend – and How to See It Coming", "sv": "Varför demokratier monteras ned på fem år, tar åtta att laga – och hur sprickorna kan upptäckas i tid"},
+   "summary": {"en": "Most democracies today do not fall to tanks in the street. They are taken apart one legal step at a time: a rule rewritten, a judge replaced, a newspaper silenced on a Saturday morning.",
+               "sv": "De flesta demokratier faller i dag inte för stridsvagnar på gatan. De monteras ned ett lagligt steg i taget: en regel skrivs om, en domare byts ut, en tidning tystnar en lördagsmorgon."},
+   "note": {"en": "The book is written by Thomas Hedlund Leijon. Publisher and publication date are not yet set.", "sv": "Boken är skriven av Thomas Hedlund Leijon. Förlag och utgivningsdatum är ännu inte bestämda."},
+   "verbatim": ["name.en", "name.sv", "status_label.en", "status_label.sv", "subtitle.en", "subtitle.sv", "summary.en", "summary.sv", "note.en", "note.sv"],
+   "source_refs": ["fieldshift-org-2026-12-02"], "publication_status": "PUBLISHED", "change_category": "C",
+   "historical_urls": ["https://fieldshift.org/#book"], "last_verified": "2026-12-04"
+  }
+ ]
+}

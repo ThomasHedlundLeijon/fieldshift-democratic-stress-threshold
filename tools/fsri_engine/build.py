@@ -1,0 +1,526 @@
+"""Static build (layers 6-7): registry + content + templates -> _site/ and build-manifest.json.
+
+Deterministic: the same inputs give byte-identical output (no clock, sorted iteration, fixed JSON layout).
+Two modes:
+  preview     - OWNER_REVIEW items are shown with a "Preview" mark and a banner; never deployable.
+  production  - only items with a valid, hash-bound approval; any unapproved interface text blocks the build.
+Legacy public files are copied byte for byte from the committed repository (git show), only if they are listed in
+website/publish_allowlist.json.
+"""
+import json
+import shutil
+import subprocess
+from pathlib import Path
+
+from . import ENGINE_VERSION
+from . import policy as pol
+from . import quotes
+from . import registry as regmod
+from .components import (Ctx, empty, mark_first_mention, wordmark, entry_links, footer, header, kind_badge, link, maturity_badge, page_head,
+                         preview_mark, programme_card, project_card, section, simple_card)
+from .sanitize import esc, site_config
+from .util import CONTENT, LANGS, REGISTRY, ROOT, TEMPLATES, ASSETS, WEBSITE, read_json, run_lock, sha256_bytes, sha256_obj
+
+# Anchors of the former single-page fieldshift.org. Each one still lands on the closest section of the new start page.
+HOME_ANCHORS = {
+    "institute": ("welcome", "start", "brief", "systems", "domains"),
+    "research": ("demshift", "waterfall", "stories", "lab", "lab-exp2"),
+    "forecasts": ("voteshift", "scorecard"),
+    "publications": ("book", "library", "reading"),
+    "tools": ("for-you", "replicate", "open-science"),
+    "principles": ("glossary",),
+    "contact": ("about",),
+}
+GENERATED_STATIC = ("favicon.svg", "robots.txt", "sitemap.xml", "404.html", "build-manifest.json")
+
+FAVICON = ('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><rect width="32" height="32" rx="6" '
+           'fill="#0d2247"/><path d="M9 8h14v3H12.5v4H21v3h-8.5v6H9z" fill="#b8922a"/></svg>\n')
+
+
+def registry_digest():
+    """Digest of every input that shapes the generated pages (registry, content, templates, assets, engine)."""
+    parts = {}
+    for path in sorted(list(REGISTRY.glob("*.json")) + list(CONTENT.glob("*/site.json"))):
+        if path.name == "sync_state.json":
+            continue
+        parts[path.relative_to(WEBSITE).as_posix()] = sha256_bytes(path.read_bytes())
+    for path in sorted(list(TEMPLATES.glob("*")) + list(ASSETS.glob("*"))):
+        parts[path.relative_to(WEBSITE).as_posix()] = sha256_bytes(path.read_bytes())
+    parts["engine"] = ENGINE_VERSION
+    return sha256_obj(parts)
+
+
+class BuildBlocked(RuntimeError):
+    """Raised when a production build would publish something that is not approved."""
+
+
+class Builder:
+    def __init__(self, mode="preview", out=None, git_ref="HEAD"):
+        if mode not in ("preview", "production"):
+            raise ValueError(f"unknown mode {mode}")
+        self.mode = mode
+        self.out = Path(out) if out else ROOT / "_site"
+        self.git_ref = git_ref
+        self.site = site_config()
+        self.text = {lang: read_json(CONTENT / lang / "site.json") for lang in LANGS}
+        self.reg = regmod.load()
+        errors = regmod.check(self.reg)
+        if errors:
+            raise BuildBlocked("registry invalid:\n  " + "\n  ".join(errors))
+        self.policy = pol.load_policy()
+        self.approvals = pol.load_approvals()
+        self.allow = read_json(WEBSITE / "publish_allowlist.json")
+        self.crosswalk = {c["legacy_id"]: c for c in read_json(REGISTRY / "crosswalk.json")["entries"]}
+        self.decisions = {}
+        self.files = {}
+        self.blocked = []
+        self.registry_digest = self._registry_digest()
+
+    # ---------- policy ----------
+    def _registry_digest(self):
+        return registry_digest()
+
+    def decide(self, entry):
+        eid = entry["id"]
+        if eid not in self.decisions:
+            d = pol.decide(entry, self.mode, self.approvals, self.policy, quotes.verify_entry)
+            self.decisions[eid] = d
+            if not d.publish:
+                self.blocked.append({"id": eid, "reason": d.reason})
+        return self.decisions[eid]
+
+    def visible(self, kind, **flt):
+        out = []
+        for e in sorted(self.reg.by_type.get(kind, []), key=lambda x: (x.get("order", 0), x["id"])):
+            if any(e.get(k) != v for k, v in flt.items()):
+                continue
+            d = self.decide(e)
+            if d.publish:
+                out.append((e, d))
+        return out
+
+    def statement(self, sid):
+        e = self.reg.get(sid)
+        if not e:
+            return None, None
+        d = self.decide(e)
+        return (e, d) if d.publish else (None, None)
+
+    def check_content(self):
+        for lang, t in self.text.items():
+            state = t.get("publication_status")
+            if self.mode == "production" and state not in pol.PRODUCTION_STATES:
+                raise BuildBlocked(f"interface text content/{lang}/site.json is {state}: owner approval needed")
+            if self.mode == "production":
+                ui = pol.interface_entry(lang, t)
+                d = pol.decide(ui, "production", self.approvals, self.policy, lambda e: (False, "not verbatim"))
+                if not d.publish:
+                    raise BuildBlocked(f"interface text content/{lang}/site.json ({ui['id']}): {d.reason}")
+            if state in pol.NEVER_PUBLIC:
+                raise BuildBlocked(f"interface text content/{lang}/site.json is {state}")
+
+    # ---------- output ----------
+    def emit(self, rel, data):
+        if isinstance(data, str):
+            data = data.encode("utf-8")
+        if rel in self.files:
+            raise BuildBlocked(f"two outputs claim the same path {rel}")
+        self.files[rel] = data
+
+    def render(self, ctx, title, description, main, alt_path, canonical_path):
+        base = self.site["base_url"]
+        t = ctx.t
+        en_path, sv_path = (canonical_path, alt_path) if ctx.lang == "en" else (alt_path, canonical_path)
+
+        def absolute(p):
+            return base if p == "index.html" else base + p
+
+        def rel(p):
+            return ctx.root + p
+        banner = ""
+        if ctx.preview:
+            banner = f'<div class="preview-banner" role="note"><div class="container">{esc(t["ui"]["preview_banner"])}</div></div>'
+        tpl = (TEMPLATES / "base.html").read_text(encoding="utf-8")
+        values = {
+            "html_lang": esc(self.site["languages"][ctx.lang]["html_lang"]),
+            "title": esc(title if ctx.page_key == "home" else f'{title} | {self.site["institute"]["name"]}'),
+            "description": esc(description), "engine_version": esc(ENGINE_VERSION),
+            "canonical": esc(absolute(canonical_path)), "alt_en": esc(absolute(en_path)),
+            "alt_sv": esc(absolute(sv_path)), "root": esc(ctx.root), "page_key": esc(ctx.page_key),
+            "lang": esc(ctx.lang), "rel_en": esc(rel(en_path)), "rel_sv": esc(rel(sv_path)),
+            "skip": esc(t["ui"]["skip"]), "preview_banner": banner, "header": header(ctx, alt_path),
+            "main": mark_first_mention(main)[0], "footer": footer(ctx),
+        }
+        out = tpl
+        for k, v in values.items():
+            out = out.replace("{{" + k + "}}", v)
+        if "{{" in out:
+            raise BuildBlocked(f"unfilled placeholder in {canonical_path}")
+        return out
+
+    def page(self, page_key, base, builder_fn, title_fn=None):
+        for lang in LANGS:
+            other = "sv" if lang == "en" else "en"
+            path = f"{base}{self.site['languages'][lang]['suffix']}.html"
+            alt = f"{base}{self.site['languages'][other]['suffix']}.html"
+            ctx = Ctx(lang, self.text[lang], page_key, path, self.site, self.mode == "preview",
+                      {"registry_digest": self.registry_digest})
+            title, description, main = builder_fn(ctx)
+            self.emit(path, self.render(ctx, title, description, main, alt, path))
+
+    # ---------- shared fragments ----------
+    def stm(self, ctx, sid, heading_level="h3", with_name=True):
+        e, d = self.statement(sid)
+        if not e:
+            return ""
+        items = ""
+        if e.get("items"):
+            lis = "".join(f"<li>{esc(x)}</li>" for x in ctx.bi(e["items"]))
+            items = f'<ul class="stack">{lis}</ul>'
+        name = f"<{heading_level}>{esc(ctx.bi(e['name']))}{preview_mark(ctx, d)}</{heading_level}>" if with_name else ""
+        return f'<div class="statement" id="{esc(sid.lower())}">{name}<p>{esc(ctx.bi(e["summary"]))}</p>{items}</div>'
+
+    def cards(self, ctx, items, fn):
+        if not items:
+            return empty(ctx)
+        return '<div class="card-grid">' + "".join(fn(ctx, e, d) for e, d in items) + "</div>"
+
+    def forecast_summary_table(self, ctx, full=False):
+        t = ctx.t["pages"]["forecasts"]
+        rows = []
+        for e, d in sorted(self.visible("forecasts"), key=lambda x: (x[0]["election_date"], x[0]["id"])):
+            vs = e["voteshift"]
+            probs = sorted(vs["winner_probs"].items(), key=lambda kv: (-kv[1], kv[0]))
+            prob_txt = ", ".join(f"{esc(k)} {v * 100:.1f} %" for k, v in probs if v >= 0.0005)
+            model = esc(t["fallback"]) if vs.get("kind") == "fallback" else ""
+            outcome = esc(t["outcome_pending"]) if e.get("score") is None else esc(ctx.ui("evidence"))
+            cells = [f'<th scope="row">{esc(ctx.bi(e["name"]))}{preview_mark(ctx, d)}</th>',
+                     f"<td>{esc(e['lock_date'])}</td>", f"<td>{prob_txt}<br><span class=\"meta\">{model}</span></td>",
+                     f"<td>{outcome}</td>"]
+            if full:
+                cells.append(f'<td><code class="hash">{esc(e["lock_sha256"][:16])}…</code></td>')
+            rows.append("<tr>" + "".join(cells) + "</tr>")
+        if not rows:
+            return empty(ctx)
+        heads = [t["country"], t["lock"], t["winner"], t["outcome"]] + ([t["lock_sha"]] if full else [])
+        th = "".join(f'<th scope="col">{esc(h)}</th>' for h in heads)
+        return f'<div class="table-wrap"><table><thead><tr>{th}</tr></thead><tbody>{"".join(rows)}</tbody></table></div>'
+
+    def publication_list(self, ctx):
+        ui = ctx.t["ui"]
+        out = []
+        for e, d in self.visible("publications"):
+            versions = sorted(e["versions"], key=lambda v: (not v.get("latest"), v["recid"]))
+            lis = []
+            for v in versions:
+                tag = ui["latest"] if v.get("latest") else ui["earlier_version"]
+                lis.append(f"<li>{esc(ui['version'])} {esc(v['version'])} · {esc(v['publication_date'])} · "
+                           f"{link(ctx, 'https://doi.org/' + v['doi'], v['doi'])} <span class=\"meta\">({esc(tag)})</span></li>")
+            concept = link(ctx, "https://doi.org/" + e["concept_doi"], e["concept_doi"])
+            cls = "card is-preview" if d.preview_only else "card"
+            out.append(f'<article class="{cls}" id="{esc(e["id"].lower())}"><div class="card-meta">{kind_badge(ctx, e["kind"])}</div>'
+                       f'<h3>{esc(ctx.bi(e["name"]))}{preview_mark(ctx, d)}</h3>'
+                       f'<p>{esc(", ".join(e["creators"]))} · {esc(ui["licence"])}: {esc(e["license"])}</p>'
+                       f'<p>{esc(ui["concept_doi"])}: {concept}</p><ul class="version-list">{"".join(lis)}</ul></article>')
+        return '<div class="stack">' + "".join(out) + "</div>" if out else empty(ctx)
+
+    def works_list(self, ctx):
+        def fn(c, e, d):
+            body = ""
+            if e.get("status_label"):
+                body += f'<p class="eyebrow">{esc(c.bi(e["status_label"]))}</p>'
+            if e.get("version_label"):
+                body += f'<p class="meta">{esc(c.bi(e["version_label"]))}</p>'
+            if e.get("citation"):
+                body += f'<p class="caveat">{esc(c.bi(e["citation"]))}</p>'
+            return simple_card(c, e, d, body)
+        return self.cards(ctx, self.visible("works"), fn)
+
+    def tool_cards(self, ctx):
+        return self.cards(ctx, self.visible("tools"), lambda c, e, d: simple_card(c, e, d))
+
+    # ---------- pages ----------
+    def home(self, ctx):
+        t = ctx.t["pages"]["home"]
+        inst = self.site["institute"]
+        hero = (f'<div class="hero"><div class="container"><p class="eyebrow">{esc(inst["tagline"])}</p>'
+                f'{wordmark("h1")}<p class="lead">{esc(t["intro"])}</p></div></div>')
+        parts = [hero]
+        inst_body = self.stm(ctx, "FSRI-STM-INSTITUTE") + self.stm(ctx, "FSRI-STM-PROGRAMMES")
+        inst_body += self.cards(ctx, self.visible("programmes"), programme_card)
+        parts.append(section("institute", t["programmes_heading"], inst_body, extra_ids=HOME_ANCHORS["institute"]))
+        research = self.cards(ctx, self.visible("projects"), project_card)
+        research += f'<p><a href="{ctx.href(ctx.page_url("research"))}">{esc(ctx.ui("read_more"))}</a></p>'
+        parts.append(section("research", t["research_heading"], research, lead=t["research_lead"],
+                             extra_ids=HOME_ANCHORS["research"]))
+        fc = self.forecast_summary_table(ctx)
+        fc += f'<p><a href="{ctx.href(ctx.page_url("forecasts"))}">{esc(ctx.t["links"]["link_forecasts"])}</a></p>'
+        parts.append(section("forecasts", t["forecasts_heading"], fc, lead=ctx.t["pages"]["forecasts"]["verdict_pending"],
+                             extra_ids=HOME_ANCHORS["forecasts"]))
+        parts.append(section("publications", t["publications_heading"], self.publication_list(ctx) + self.works_list(ctx),
+                             extra_ids=HOME_ANCHORS["publications"]))
+        parts.append(section("tools", t["tools_heading"], self.tool_cards(ctx), extra_ids=HOME_ANCHORS["tools"]))
+        parts.append(section("principles", t["principles_heading"],
+                             self.stm(ctx, "FSRI-STM-RULES") + self.stm(ctx, "FSRI-STM-HOW-WE-WORK"),
+                             extra_ids=HOME_ANCHORS["principles"]))
+        parts.append(section("integrity", t["integrity_heading"],
+                             self.stm(ctx, "FSRI-STM-REGISTRY") + self.stm(ctx, "FSRI-STM-SOURCES")))
+        parts.append(section("contact", t["contact_heading"],
+                             self.stm(ctx, "FSRI-STM-WHO") + self.stm(ctx, "FSRI-STM-CONTACT")
+                             + f'<p>{esc(self.site["contact"]["display"])}</p>', extra_ids=HOME_ANCHORS["contact"]))
+        return t["title"], t["description"], "".join(parts)
+
+    def research(self, ctx):
+        t = ctx.t["pages"]["research"]
+        home = (ctx.t["nav"]["home"], ctx.page_url("index"))
+        parts = [page_head(ctx, t["title"], t["lead"], [home])]
+        parts.append(section("programmes", ctx.t["pages"]["home"]["programmes_heading"],
+                             self.cards(ctx, self.visible("programmes"), programme_card)))
+        parts.append(section("tracks", t["tracks_heading"], self.cards(ctx, self.visible("projects"), project_card)))
+        parts.append(section("studies", t["studies_heading"], self.studies_table(ctx), lead=t["studies_lead"]))
+        return t["title"], t["description"], "".join(parts)
+
+    def studies_table(self, ctx):
+        ui = ctx.t["ui"]
+        rows = []
+        for e, d in self.visible("studies"):
+            xw = self.crosswalk.get(e["id"], {})
+            stage = ctx.t["stages"].get(e.get("study_stage", "UNSTAGED"), "")
+            url = ctx.page_url(f"studies/{e['id'].lower()}")
+            rows.append(f'<tr><th scope="row"><a href="{ctx.href(url)}">{esc(e["id"])}</a>{preview_mark(ctx, d)}</th>'
+                        f'<td>{esc(xw.get("fsri_id", "–"))}</td><td>{esc(stage)}</td>'
+                        f'<td>{esc(ctx.bi(e["summary"]))}</td></tr>')
+        if not rows:
+            return empty(ctx)
+        th = "".join(f'<th scope="col">{esc(h)}</th>' for h in (ui["study_id"], ui["fsri_id"], ui["stage"], ui["evidence"]))
+        return f'<div class="table-wrap"><table><thead><tr>{th}</tr></thead><tbody>{"".join(rows)}</tbody></table></div>'
+
+    def publications(self, ctx):
+        t = ctx.t["pages"]["publications"]
+        home = (ctx.t["nav"]["home"], ctx.page_url("index"))
+        parts = [page_head(ctx, t["title"], None, [home]),
+                 section("archived", t["archived_heading"], self.publication_list(ctx)),
+                 section("works", t["works_heading"], self.works_list(ctx), extra_ids=("book",))]
+        return t["title"], t["description"], "".join(parts)
+
+    def data_tools(self, ctx):
+        t = ctx.t["pages"]["data_tools"]
+        home = (ctx.t["nav"]["home"], ctx.page_url("index"))
+
+        def ds(c, e, d):
+            body = f'<p class="meta">{esc(e.get("format", ""))}</p>' if e.get("format") else ""
+            return simple_card(c, e, d, body)
+        parts = [page_head(ctx, t["title"], None, [home]),
+                 section("tools", t["tools_heading"], self.tool_cards(ctx)),
+                 section("data", t["data_heading"], self.cards(ctx, self.visible("datasets"), ds), extra_ids=("replicate",))]
+        return t["title"], t["description"], "".join(parts)
+
+    def methodology(self, ctx):
+        t = ctx.t["pages"]["methodology"]
+        home = (ctx.t["nav"]["home"], ctx.page_url("index"))
+        principles = self.stm(ctx, "FSRI-STM-PRINCIPLE") + self.stm(ctx, "FSRI-STM-RULES") + self.stm(ctx, "FSRI-STM-HOW-WE-WORK")
+        protocols = self.cards(ctx, self.visible("protocols"), lambda c, e, d: simple_card(c, e, d))
+        order = ("DRAFT", "PILOT", "FROZEN", "PREREGISTERED", "EXECUTED", "RESULTS_REPORTED", "REPLICATED", "PEER_REVIEWED")
+        steps = "".join(f"<li>{esc(ctx.t['stages'][s])}</li>" for s in order)
+        classes = "".join(f"<li>{esc(v)}</li>" for _, v in sorted(t["classes"].items(), key=lambda kv: list(t["classes"]).index(kv[0])))
+        parts = [page_head(ctx, t["title"], None, [home]),
+                 section("principles", t["principles_heading"], principles),
+                 section("protocols", t["protocols_heading"], protocols),
+                 section("lifecycle", t["lifecycle_heading"], f'<ol class="steps">{steps}</ol>'),
+                 section("classes", t["classes_heading"], f'<ul class="stack">{classes}</ul>')]
+        return t["title"], t["description"], "".join(parts)
+
+    def about(self, ctx):
+        t = ctx.t["pages"]["about"]
+        home = (ctx.t["nav"]["home"], ctx.page_url("index"))
+        parts = [page_head(ctx, t["title"], None, [home]),
+                 section("institute", self.site["institute"]["name"], self.stm(ctx, "FSRI-STM-INSTITUTE", with_name=False)),
+                 section("mission", t["mission_heading"], self.stm(ctx, "FSRI-STM-MISSION", with_name=False)),
+                 section("vision", t["vision_heading"], self.stm(ctx, "FSRI-STM-VISION", with_name=False)
+                         + self.stm(ctx, "FSRI-STM-NEXT-MAPS")),
+                 section("principle", t["principle_heading"], self.stm(ctx, "FSRI-STM-PRINCIPLE", with_name=False)),
+                 section("who", t["who_heading"], self.stm(ctx, "FSRI-STM-WHO", with_name=False)
+                         + self.stm(ctx, "FSRI-STM-CONTACT") + f'<p>{esc(self.site["contact"]["display"])}</p>',
+                         extra_ids=("contact",))]
+        return t["title"], t["description"], "".join(parts)
+
+    def forecasts(self, ctx):
+        t = ctx.t["pages"]["forecasts"]
+        home = (ctx.t["nav"]["home"], ctx.page_url("index"))
+        details = []
+        for e, d in sorted(self.visible("forecasts"), key=lambda x: (x[0]["election_date"], x[0]["id"])):
+            vs = e["voteshift"]
+            shares = "".join(
+                f"<tr><th scope=\"row\">{esc(k)}</th><td>{vs['shares'][k]:.1f} %</td>"
+                f"<td>{vs['interval80'][k][0]:.1f}–{vs['interval80'][k][1]:.1f} %</td></tr>"
+                for k in sorted(vs["shares"], key=lambda k: (-vs["shares"][k], k)))
+            base = []
+            for name, b in sorted(e.get("baselines", {}).items()):
+                for item in (b if isinstance(b, list) else [b]):
+                    probs = ", ".join(f"{esc(k)} {v * 100:.1f} %" for k, v in
+                                      sorted(item.get("winner_probs", {}).items(), key=lambda kv: (-kv[1], kv[0])) if v >= 0.0005)
+                    src = f" ({esc(item['source'])})" if item.get("source") else ""
+                    base.append(f"<li><strong>{esc(name)}</strong>{src}: {probs}</li>")
+            commit = e["commit"]
+            commit_link = link(ctx, f"{self.site['repository_url']}/commit/{commit}", commit[:12])
+            lock_link = link(ctx, f"{self.site['repository_url']}/blob/{commit}/{e['url']}", e["url"].rsplit("/", 1)[-1])
+            cls = "card is-preview" if d.preview_only else "card"
+            details.append(
+                f'<article class="{cls}" id="{esc(e["id"].lower())}"><h3>{esc(ctx.bi(e["name"]))}{preview_mark(ctx, d)}</h3>'
+                f'<dl class="facts"><dt>{esc(t["class"])}</dt><dd>{esc(e["forecast_class"])}</dd>'
+                f'<dt>{esc(t["lock"])}</dt><dd>{esc(e["lock_date"])} ({esc(e["locked_utc"])})</dd>'
+                f'<dt>{esc(t["lock_sha"])}</dt><dd><code class="hash">{esc(e["lock_sha256"])}</code></dd>'
+                f'<dt>{esc(t["protocol"])}</dt><dd><code class="hash">{esc(e["protocol_sha256"])}</code></dd>'
+                f'<dt>{esc(t["commit"])}</dt><dd>{commit_link} · {lock_link}</dd>'
+                f'<dt>{esc(t["outcome"])}</dt><dd>{esc(t["outcome_pending"]) if e.get("score") is None else ""}</dd></dl>'
+                + (f'<p class="caveat">{esc(t["fallback"])}</p>' if vs.get("kind") == "fallback" else "")
+                + f'<div class="table-wrap"><table><caption>{esc(t["shares"])}</caption><tbody>{shares}</tbody></table></div>'
+                + (f'<p><strong>{esc(t["baselines"])}</strong></p><ul class="stack">{"".join(base)}</ul>' if base else "")
+                + "</article>")
+        board = read_json(REGISTRY / "forecasts.json").get("board", {}) if (REGISTRY / "forecasts.json").exists() else {}
+        scored = board.get("scored_elections", 0)
+        parts = [page_head(ctx, t["title"], t["lead"], [home]),
+                 section("scorecard", t["scored"], f'<p><strong>{esc(str(scored))}</strong></p><p>{esc(t["verdict_pending"])}</p>'),
+                 section("overview", t["title"], self.forecast_summary_table(ctx, full=True)),
+                 section("locked", t["lock"], '<div class="stack">' + "".join(details) + "</div>" if details else empty(ctx))]
+        return t["title"], t["description"], "".join(parts)
+
+    def programme_page(self, entry, decision):
+        def fn(ctx):
+            home = (ctx.t["nav"]["home"], ctx.page_url("index"))
+            research = (ctx.t["nav"]["research"], ctx.page_url("research"))
+            title = ctx.bi(entry["name"])
+            projects = self.cards(ctx, self.visible("projects", programme=entry["id"]), project_card)
+            studies = [(e, d) for e, d in self.visible("studies") if e.get("programme") == entry["id"]]
+            body = (f'<p class="eyebrow">{esc(ctx.bi(entry["status_label"]))}{preview_mark(ctx, decision)}</p>'
+                    f'<p>{esc(ctx.bi(entry["summary"]))}</p>')
+            parts = [page_head(ctx, title, None, [home, research]), section("overview", title, body),
+                     section("tracks", ctx.t["pages"]["research"]["tracks_heading"], projects)]
+            if studies:
+                parts.append(section("studies", ctx.t["pages"]["research"]["studies_heading"], self.studies_table(ctx)))
+            return title, ctx.bi(entry["summary"])[:300], "".join(parts)
+        return fn
+
+    def study_page(self, entry, decision):
+        def fn(ctx):
+            home = (ctx.t["nav"]["home"], ctx.page_url("index"))
+            research = (ctx.t["nav"]["research"], ctx.page_url("research"))
+            ui = ctx.t["ui"]
+            xw = self.crosswalk.get(entry["id"], {})
+            proj = self.reg.get(entry.get("project", ""))
+            proj_txt = ""
+            if proj and self.decide(proj).publish:
+                proj_txt = f'<dt>{esc(ui["programme"])}</dt><dd>{esc(ctx.bi(proj["name"]))}</dd>'
+            body = (f'<dl class="facts"><dt>{esc(ui["study_id"])}</dt><dd>{esc(entry["id"])}{preview_mark(ctx, decision)}</dd>'
+                    f'<dt>{esc(ui["fsri_id"])}</dt><dd>{esc(xw.get("fsri_id", "–"))}</dd>'
+                    f'<dt>{esc(ui["stage"])}</dt><dd>{esc(ctx.t["stages"].get(entry.get("study_stage", "UNSTAGED"), ""))}</dd>'
+                    f'{proj_txt}</dl><p>{esc(ctx.bi(entry["summary"]))}</p>')
+            return entry["id"], ctx.bi(entry["summary"])[:300], page_head(ctx, entry["id"], None, [home, research]) + section(
+                "study", ui["evidence"], body)
+        return fn
+
+    def not_found(self):
+        ctx = Ctx("en", self.text["en"], "404", "404.html", self.site, self.mode == "preview",
+                  {"registry_digest": self.registry_digest})
+        sv = self.text["sv"]
+        main = (page_head(ctx, "Page not found") +
+                section("not-found", "Page not found",
+                        f'<p><a href="{ctx.href("index.html")}">{esc(ctx.t["nav"]["home"])}</a></p>'
+                        f'<p lang="sv">Sidan finns inte. <a href="{ctx.href("index_sv.html")}">{esc(sv["nav"]["home"])}</a></p>'))
+        self.emit("404.html", self.render(ctx, "Page not found", "Page not found", main, "index_sv.html", "404.html")
+                  .replace('<link rel="canonical" href="https://fieldshift.org/404.html">\n', ""))
+
+    # ---------- legacy ----------
+    def git_bytes(self, path, ref=None):
+        ref = ref or self.git_ref
+        res = subprocess.run(["git", "-C", str(ROOT), "show", f"{ref}:{path}"], capture_output=True)
+        if res.returncode:
+            raise BuildBlocked(f"allowlisted file {path} is not in {ref}: {res.stderr.decode(errors='ignore').strip()}")
+        return res.stdout
+
+    def legacy(self):
+        for path in self.allow["files"]:
+            self.emit(path, self.git_bytes(path))
+        # Archived start pages are the dated versions that were live at the baseline, not later edits.
+        for src, dst in sorted(self.allow["archived_copies"].items()):
+            self.emit(dst, self.git_bytes(src, self.allow["baseline_commit"]))
+
+    # ---------- run ----------
+    def build(self):
+        self.check_content()
+        nav_pages = [("home", "index", self.home), ("research", "research", self.research),
+                     ("publications", "publications", self.publications), ("data_tools", "data-tools", self.data_tools),
+                     ("methodology", "methodology", self.methodology), ("about", "about", self.about),
+                     ("forecasts", "forecasts", self.forecasts)]
+        for key, base, fn in nav_pages:
+            self.page(key, base, fn)
+        for e, d in self.visible("programmes"):
+            self.page("research", f"programmes/{e['slug']}", self.programme_page(e, d))
+        for e, d in self.visible("studies"):
+            self.page("research", f"studies/{e['id'].lower()}", self.study_page(e, d))
+        self.not_found()
+        self.emit("assets/fsri.css", (ASSETS / "fsri.css").read_bytes())
+        self.emit("assets/fsri.js", (ASSETS / "fsri.js").read_bytes())
+        self.emit("favicon.svg", FAVICON)
+        generated_pages = sorted(p for p in self.files if p.endswith(".html") and p != "404.html")
+        self.legacy()
+        base = self.site["base_url"]
+        urls = "".join(f"<url><loc>{esc(base if p == 'index.html' else base + p)}</loc></url>\n" for p in generated_pages)
+        self.emit("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n'
+                  f'<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{urls}</urlset>\n')
+        self.emit("robots.txt", f"User-agent: *\nAllow: /\nSitemap: {base}sitemap.xml\n")
+        manifest = self.manifest(generated_pages)
+        self.emit("build-manifest.json", json.dumps(manifest, ensure_ascii=False, indent=1, sort_keys=True) + "\n")
+        self.write()
+        return manifest
+
+    def manifest(self, generated_pages):
+        files = {p: {"sha256": sha256_bytes(b), "bytes": len(b)} for p, b in sorted(self.files.items())}
+        digest = sha256_bytes("".join(f"{p}\t{v['sha256']}\n" for p, v in files.items()).encode())
+        return {
+            "schema": "fsri-build-manifest/1", "engine_version": ENGINE_VERSION, "mode": self.mode,
+            "deployable": self.mode == "production", "registry_digest": self.registry_digest,
+            "legacy_ref": self.git_ref, "artifact_digest": digest,
+            "artifact_digest_rule": "sha256 over 'path<TAB>sha256<LF>' for every file except build-manifest.json, sorted by path",
+            "generated_pages": generated_pages, "files": files,
+            "decisions": {k: {"publish": v.publish, "preview_only": v.preview_only, "state": v.state, "reason": v.reason}
+                          for k, v in sorted(self.decisions.items())},
+            "withheld": sorted(self.blocked, key=lambda x: x["id"]),
+        }
+
+    def write(self):
+        out = self.out
+        if out.exists():
+            if not (out / "build-manifest.json").exists() and any(out.iterdir()):
+                raise BuildBlocked(f"{out} exists and is not a previous build; refusing to overwrite")
+            shutil.rmtree(out)
+        for rel, data in sorted(self.files.items()):
+            target = out / rel
+            target.parent.mkdir(parents=True, exist_ok=True)
+            target.write_bytes(data)
+
+
+def build(mode="preview", out=None, git_ref="HEAD"):
+    with run_lock("build"):
+        return Builder(mode, out, git_ref).build()
+
+
+def verify_artifact(site_dir):
+    """Recompute every file hash and the artifact digest of a built site. Returns a list of problems."""
+    site_dir = Path(site_dir)
+    man = read_json(site_dir / "build-manifest.json")
+    problems = []
+    on_disk = sorted(p.relative_to(site_dir).as_posix() for p in site_dir.rglob("*") if p.is_file())
+    on_disk = [p for p in on_disk if p != "build-manifest.json"]
+    listed = sorted(man["files"])
+    for p in sorted(set(on_disk) - set(listed)):
+        problems.append(f"unlisted file {p}")
+    for p in sorted(set(listed) - set(on_disk)):
+        problems.append(f"missing file {p}")
+    for p in sorted(set(listed) & set(on_disk)):
+        if sha256_bytes((site_dir / p).read_bytes()) != man["files"][p]["sha256"]:
+            problems.append(f"changed file {p}")
+    digest = sha256_bytes("".join(f"{p}\t{v['sha256']}\n" for p, v in sorted(man["files"].items())).encode())
+    if digest != man["artifact_digest"]:
+        problems.append("artifact digest mismatch")
+    return problems
