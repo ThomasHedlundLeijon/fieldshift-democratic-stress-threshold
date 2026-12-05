@@ -1,0 +1,31 @@
+{
+ "schema": "fsri-monitor-config/1",
+ "mission": "FSRI-INFRA-001, phase J (section 14) and section 34",
+ "rule": "Expected values change only through a reviewed commit. The monitor reads public endpoints only; it never writes, deploys or changes DNS.",
+ "domain": {
+  "apex": "fieldshift.org",
+  "www": "www.fieldshift.org",
+  "expected_a": ["68.65.123.195"],
+  "expected_a_after_migration": ["185.199.108.153", "185.199.109.153", "185.199.110.153", "185.199.111.153"],
+  "dns_phase": "pre-migration",
+  "min_certificate_days": 14
+ },
+ "pages": {
+  "base": "https://fieldshift-research-institute.github.io/fieldshift-democratic-stress-threshold/",
+  "paths": ["", "index_sv.html", "dashboard.html", "dashboard_sv.html", "voteshift.html"]
+ },
+ "legacy_redirects": {
+  "note": "K-4: old Pages addresses under the owner's user site must point to the same path at the organisation.",
+  "base": "https://thomashedlundleijon.github.io/fieldshift-democratic-stress-threshold/",
+  "paths": ["", "dashboard.html", "index_sv.html"]
+ },
+ "dois": ["10.5281/zenodo.22128983", "10.5281/zenodo.22131202", "10.5281/zenodo.24530794", "10.5281/zenodo.24531159"],
+ "forbidden_links": {
+  "note": "K-1: this address belongs to another user and must never be linked from FSRI pages.",
+  "hosts": ["fieldshift.streamlit.app"]
+ },
+ "voteshift": {
+  "path": "voteshift-world",
+  "warn_after_days": 21
+ }
+}
