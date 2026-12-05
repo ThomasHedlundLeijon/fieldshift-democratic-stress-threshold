@@ -268,7 +268,8 @@ def url_matrix(site, allow, ids_index, ids_index_sv):
     for f, arch in sorted(allow["archived_copies"].items()):
         rows.append({"old": f"https://fieldshift.org/{f} (2026-12-02 version)", "new": arch,
                      "kind": "archived copy", "ok": (site / arch).is_file()})
-        rows.append({"old": f"https://fieldshift.org/{f}", "new": f, "kind": "regenerated", "ok": (site / f).is_file()})
+        kind = "kept live start page (FSRI-B20)" if f in allow.get("kept_start_pages", {}).get("files", []) else "regenerated"
+        rows.append({"old": f"https://fieldshift.org/{f}", "new": f, "kind": kind, "ok": (site / f).is_file()})
     for a in LEGACY_ANCHORS:
         rows.append({"old": f"https://fieldshift.org/#{a}", "new": f"index.html#{a}", "kind": "anchor",
                      "ok": a in ids_index})
@@ -358,6 +359,10 @@ def run(site_dir, protected_before=None):
     checks.update(check_content(site, generated, legacy, site_config()))
     checks["verbatim"] = check_verbatim(reg)
     checks["name_form"] = check_name_form(site, generated, legacy, allow)
+    for kept in allow.get("kept_start_pages", {}).get("files", []):
+        # FSRI-B20: kept start pages are not generated, so their anchors are read here for the URL matrix.
+        if kept not in ids and (site / kept).is_file():
+            ids[kept] = parse(site / kept).ids
     url_res, rows = url_matrix(site, allow, ids.get("index.html", set()), ids.get("index_sv.html", set()))
     checks["url_compatibility"] = url_res
     checks["research_integrity"] = check_integrity(protected_before if protected_before is not None else protected_hashes(), site)
