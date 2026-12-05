@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-alt-sv="index_sv.html" data-alt-en="index.html">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -17,8 +17,6 @@
 <meta name="twitter:card" content="summary">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <meta name="theme-color" content="#13202A">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Condensed:wght@500;600;700&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&family=IBM+Plex+Mono:wght@400;500&display=swap">
 <style>body{margin:0}img{max-width:100%}[hidden]{display:none!important}/* FSRI-B18 logo lockup (brand book 3.6): FieldShift™ 1 : RESEARCH INSTITUTE 0.62 : tagline 0.52; ™ 0.42 of the word.
    Light pages use the stacked-light colours (navy), dark pages the stacked-dark colours. Sizes come from the tokens. */
 :root{--lockup-size:clamp(1.05rem,.95rem + .5vw,1.3rem);--lockup-ri-scale:.62;--lockup-tagline-scale:.52;--lockup-word:#0d2247;--lockup-ri-color:#0d2247;--lockup-shift:#e8c96e;--lockup-tagline-color:#e8c96e}
@@ -32,6 +30,8 @@
 .lockup-tag{font-style:italic;font-weight:400;font-size:calc(var(--lockup-size) * var(--lockup-tagline-scale));color:var(--lockup-tagline-color);margin-top:.2em;letter-spacing:.01em}
 .lockup--xl{--lockup-size:clamp(2.2rem,1.4rem + 3.6vw,3.8rem)}
 @media (max-width:640px){.lockup--h .lockup-h-ri{display:block;font-family:system-ui,-apple-system,"Segoe UI",Arial,sans-serif;font-size:calc(var(--lockup-ri-scale) * 1em);text-transform:uppercase;letter-spacing:.2em;color:var(--lockup-ri-color);margin-top:.25em}}
+.skip-link{position:absolute;left:-9999px;top:8px;z-index:100;background:var(--surface);color:var(--ink);padding:8px 14px;border:2px solid var(--accent);border-radius:6px;text-decoration:none}.skip-link:focus{left:12px}
+main:focus{outline:none}
 </style>
 <style>
 /* Layout: an instrument panel for democracy. Long readable page, sticky section nav, one signature chart (the asymmetry) and one gauge (the CDRS zones). */
@@ -362,8 +362,10 @@ section.alt .vizbox{background:var(--bg)}
 .photo-row{display:grid;gap:22px;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr))}
 footer .grid{align-items:start}
 </style>
+<script>/* FSRI-B20: a historical ?lang= opens the page of that language, anchor kept. */(function(){var q=new URLSearchParams(location.search).get("lang"),d=document.documentElement.dataset,sv=/index_sv\.html$/.test(location.pathname);if(q==="sv"&&!sv){location.replace(d.altSv+location.hash)}else if(q==="en"&&sv){location.replace(d.altEn+location.hash)}})();</script>
 </head>
 <body>
+<a class="skip-link" href="#top"><span lang="en">Skip to content</span><span lang="sv">Hoppa till innehållet</span></a>
 <header class="top">
   <div class="wrap bar">
     <a class="brand" href="#top" aria-label="FieldShift Research Institute, fieldshift.org">
@@ -399,7 +401,7 @@ footer .grid{align-items:start}
   </div>
 </header>
 
-<main id="top">
+<main id="top" tabindex="-1">
 
 <!-- HERO -->
 <section class="hero">
@@ -853,7 +855,7 @@ footer .grid{align-items:start}
 </section>
 
 <!-- VOTESHIFT -->
-<section id="voteshift">
+<span id="forecasts" class="anchor-alias" aria-hidden="true"></span><section id="voteshift">
   <div class="wrap grid g2" style="align-items:start">
     <div class="stack">
       <p class="eyebrow"><span lang="en">VoteShift · election forecasts</span><span lang="sv">VoteShift · valprognoser</span></p>
@@ -1270,7 +1272,7 @@ Upphovsperson(er) och datum:
 </section>
 
 <!-- FOR YOU -->
-<section id="for-you" class="alt">
+<span id="tools" class="anchor-alias" aria-hidden="true"></span><section id="for-you" class="alt">
   <div class="wrap stack" style="gap:28px">
     <div class="stack prose">
       <p class="eyebrow"><span lang="en">For you</span><span lang="sv">För dig</span></p>
@@ -1484,7 +1486,7 @@ Upphovsperson(er) och datum:
 </section>
 
 <!-- GLOSSARY -->
-<section id="glossary" class="alt">
+<span id="principles" class="anchor-alias" aria-hidden="true"></span><section id="glossary" class="alt">
   <div class="wrap stack" style="gap:24px">
     <div class="stack prose"><p class="eyebrow"><span lang="en">Glossary</span><span lang="sv">Ordlista</span></p><h2><span lang="en">The words, in plain language</span><span lang="sv">Orden, på vanlig svenska</span></h2></div>
     <dl class="gloss">
@@ -1643,7 +1645,7 @@ Upphovsperson(er) och datum:
   </div>
 </section>
 
-<section id="about">
+<span id="contact" class="anchor-alias" aria-hidden="true"></span><section id="about">
   <div class="wrap grid g2" style="align-items:start">
     <div class="stack">
       <p class="eyebrow"><span lang="en">About</span><span lang="sv">Om</span></p>

@@ -329,11 +329,20 @@ def check_integrity(before, site):
             problems.append(f"{e['id']}: lock checksum not shown on forecasts.html")
     text = " ".join((site / p).read_text(encoding="utf-8").lower() for p in ("index.html", "index_sv.html", "forecasts.html",
                                                                             "forecasts_sv.html") if (site / p).exists())
+    for allowed in B04_REVIEWED_NEGATIONS:
+        text = text.replace(allowed, " ")
     for phrase in ("best in the world", "bäst i världen", "world's best", "världens bästa"):
         if phrase in text:
             problems.append(f"FSRI-B04: forbidden claim '{phrase}'")
     return result("FAIL" if problems else "PASS",
                   f"{len(entries)} committed locks verified; {len(before)} protected files unchanged", problems)
+
+
+# FSRI-B04 forbids claiming to be the best in the world. These exact sentences, on the start pages kept under
+# FSRI-B20, deny that claim; they are reviewed and stripped before the scan. Any other wording still fails.
+B04_REVIEWED_NEGATIONS = (
+    'påstår inte att det finns universella kollapslagar, en "punkt utan återvändo" eller att det är världens bästa prognosmakare.',
+)
 
 
 def run(site_dir, protected_before=None):
@@ -353,7 +362,8 @@ def run(site_dir, protected_before=None):
     checks["html"] = html_res
     checks["parity"] = check_parity(pages, ids)
     allow = read_json(WEBSITE / "publish_allowlist.json")
-    legacy = allow["files"] + sorted(allow["archived_copies"].values())
+    kept_pages = set(allow.get("kept_start_pages", {}).get("files", []))
+    legacy = [f for f in allow["files"] if f not in kept_pages] + sorted(allow["archived_copies"].values())
     generated = [p for p in man["files"] if p not in set(legacy)]
     from .sanitize import site_config
     checks.update(check_content(site, generated, legacy, site_config()))

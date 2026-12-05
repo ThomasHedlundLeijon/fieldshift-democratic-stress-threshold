@@ -110,10 +110,13 @@ await load(url("index.html"), 1440);
 await send("Input.dispatchKeyEvent", { type: "keyDown", key: "Tab", code: "Tab", windowsVirtualKeyCode: 9 });
 await send("Input.dispatchKeyEvent", { type: "keyDown", key: "Enter", code: "Enter", windowsVirtualKeyCode: 13, text: "\r" });
 await sleep(100);
-report.keyboard.skip_link_target = await evalJS("document.activeElement.id || document.activeElement.tagName");
+// The target is the <main> element (id "main" on generated pages, "top" on the kept start page, FSRI-B20).
+report.keyboard.skip_link_target = await evalJS("document.activeElement.tagName === 'MAIN' ? 'main' : (document.activeElement.id || document.activeElement.tagName)");
 if (report.keyboard.skip_link_target !== "main") fail(`skip link moves focus to ${report.keyboard.skip_link_target}, not main`);
 
-await load(url("index.html"), 375);
+// The mobile menu is an engine component. The kept live start page (FSRI-B20) has a scrolling section bar
+// instead, so the menu is checked on a generated page.
+await load(url("research.html"), 375);
 const menu = {};
 menu.toggle_visible = await evalJS("getComputedStyle(document.querySelector('.nav-toggle')).display !== 'none'");
 menu.nav_hidden_before = await evalJS("getComputedStyle(document.getElementById('site-nav')).display === 'none'");
