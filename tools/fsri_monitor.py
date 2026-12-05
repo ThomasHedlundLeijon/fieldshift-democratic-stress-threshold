@@ -1,0 +1,178 @@
+"""FSRI external monitor (FSRI-INFRA-001, phase J / section 34). Standard library only, read-only.
+
+Checks public endpoints and the repository itself against website/ops/monitor.json:
+  domain      HTTPS on the apex answers 200 with a valid certificate that is not about to expire;
+              www answers; the A records match the expected phase (configuration drift)
+  pages       the GitHub Pages site of the organisation answers 200 on the listed paths
+  legacy      the K-4 redirect pages on the old addresses point to the same path at the organisation
+  doi         each DOI resolves (doi.org redirects to Zenodo)
+  links       no tracked HTML file links to a forbidden host (K-1)
+  voteshift   age of the last commit under voteshift-world/ (warning only; scientific runs are not judged here)
+
+It never writes to the network, never deploys, never changes DNS and never retries in a loop: each request
+is made once with a timeout. Statuses: PASS, WARN, FAIL, BLOCKED. Exit code 1 only on FAIL.
+
+Usage: python -I tools/fsri_monitor.py [--out report.json] [--summary summary.md] [--offline]
+"""
+import argparse
+import datetime as dt
+import json
+import socket
+import ssl
+import subprocess
+import sys
+import urllib.error
+import urllib.request
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+CONFIG = ROOT / "website" / "ops" / "monitor.json"
+UA = "fsri-monitor/1 (+https://fieldshift.org)"
+TIMEOUT = 20
+
+
+class NoRedirect(urllib.request.HTTPRedirectHandler):
+    def redirect_request(self, *a, **k):
+        return None
+
+
+def fetch(url, follow=True, limit=200_000):
+    """One request, no retries. Returns (status, final_url, headers, body_text) or (None, error, {}, "")."""
+    opener = urllib.request.build_opener() if follow else urllib.request.build_opener(NoRedirect)
+    req = urllib.request.Request(url, headers={"User-Agent": UA})
+    try:
+        with opener.open(req, timeout=TIMEOUT) as r:
+            return r.status, r.geturl(), dict(r.headers), r.read(limit).decode("utf-8", "replace")
+    except urllib.error.HTTPError as e:
+        return e.code, url, dict(e.headers or {}), ""
+    except Exception as e:  # network, TLS, timeout
+        return None, f"{type(e).__name__}: {e}", {}, ""
+
+
+def cert_days(host):
+    ctx = ssl.create_default_context()
+    with socket.create_connection((host, 443), timeout=TIMEOUT) as s:
+        with ctx.wrap_socket(s, server_hostname=host) as t:
+            exp = dt.datetime.strptime(t.getpeercert()["notAfter"], "%b %d %H:%M:%S %Y %Z").replace(tzinfo=dt.timezone.utc)
+    return (exp - dt.datetime.now(dt.timezone.utc)).days
+
+
+def doh_a(name):
+    st, _, _, body = fetch(f"https://dns.google/resolve?name={name}&type=A")
+    if st != 200:
+        return None
+    return sorted(a["data"] for a in json.loads(body).get("Answer", []) if a.get("type") == 1)
+
+
+def check(name, status, detail, evidence=None):
+    return {"check": name, "status": status, "detail": detail, "evidence": evidence or {}}
+
+
+def domain_checks(cfg):
+    d, out = cfg["domain"], []
+    st, final, _, _ = fetch(f"https://{d['apex']}/")
+    out.append(check("domain.https", "PASS" if st == 200 else "FAIL", f"https://{d['apex']}/ -> {st}", {"final": final}))
+    try:
+        days = cert_days(d["apex"])
+        out.append(check("domain.certificate", "PASS" if days >= d["min_certificate_days"] else "FAIL",
+                         f"certificate valid {days} more days", {"days": days}))
+    except Exception as e:
+        out.append(check("domain.certificate", "FAIL", f"{type(e).__name__}: {e}"))
+    st, final, _, _ = fetch(f"https://{d['www']}/")
+    out.append(check("domain.www", "PASS" if st == 200 else "FAIL", f"https://{d['www']}/ -> {st}", {"final": final}))
+    a = doh_a(d["apex"])
+    expected = sorted(d["expected_a"] if d["dns_phase"] == "pre-migration" else d["expected_a_after_migration"])
+    if a is None:
+        out.append(check("domain.dns_drift", "BLOCKED", "DNS-over-HTTPS lookup failed"))
+    else:
+        out.append(check("domain.dns_drift", "PASS" if a == expected else "FAIL",
+                         f"A {a} (expected {expected}, phase {d['dns_phase']})", {"a": a, "expected": expected}))
+    return out
+
+
+def pages_checks(cfg):
+    p, out = cfg["pages"], []
+    for path in p["paths"]:
+        st, final, _, body = fetch(p["base"] + path)
+        out.append(check(f"pages.{path or 'index'}", "PASS" if st == 200 and "<html" in body.lower() else "FAIL",
+                         f"{p['base'] + path} -> {st}"))
+    return out
+
+
+def legacy_checks(cfg):
+    lr, base, out = cfg["legacy_redirects"], cfg["pages"]["base"], []
+    for path in lr["paths"]:
+        st, _, _, body = fetch(lr["base"] + path, follow=False)
+        target = base + path
+        ok = st == 200 and f"url={target}" in body
+        out.append(check(f"legacy.{path or 'index'}", "PASS" if ok else "FAIL",
+                         f"{lr['base'] + path} -> {st}, points to {'the organisation' if ok else 'something else'}"))
+    return out
+
+
+def doi_checks(cfg):
+    out = []
+    for doi in cfg["dois"]:
+        st, _, hdr, _ = fetch(f"https://doi.org/{doi}", follow=False)
+        loc = hdr.get("Location") or hdr.get("location") or ""
+        ok = st in (301, 302, 303, 307, 308) and "zenodo.org" in loc
+        out.append(check(f"doi.{doi}", "PASS" if ok else "FAIL", f"doi.org -> {st} {loc[:80]}"))
+    return out
+
+
+def tracked(pattern):
+    res = subprocess.run(["git", "-C", str(ROOT), "ls-files", pattern], capture_output=True, text=True)
+    return [ROOT / p for p in res.stdout.split("\n") if p]
+
+
+def link_checks(cfg):
+    hits = []
+    for f in tracked("*.html"):
+        text = f.read_text(encoding="utf-8", errors="ignore")
+        for host in cfg["forbidden_links"]["hosts"]:
+            if host in text:
+                hits.append(f"{f.relative_to(ROOT).as_posix()}: {host}")
+    return [check("links.forbidden_hosts", "FAIL" if hits else "PASS",
+                  f"{len(hits)} tracked HTML files link to a forbidden host", {"hits": hits})]
+
+
+def voteshift_checks(cfg):
+    v = cfg["voteshift"]
+    res = subprocess.run(["git", "-C", str(ROOT), "log", "-1", "--format=%cI", "--", v["path"]],
+                         capture_output=True, text=True)
+    if not res.stdout.strip():
+        return [check("voteshift.last_commit", "BLOCKED", "no history available (shallow clone?)")]
+    when = dt.datetime.fromisoformat(res.stdout.strip())
+    age = (dt.datetime.now(dt.timezone.utc) - when).days
+    return [check("voteshift.last_commit", "WARN" if age > v["warn_after_days"] else "PASS",
+                  f"last commit under {v['path']}/ is {age} days old", {"date": when.isoformat(), "days": age})]
+
+
+def main(argv=None):
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--out")
+    ap.add_argument("--summary")
+    ap.add_argument("--offline", action="store_true", help="only the repository checks")
+    a = ap.parse_args(argv)
+    cfg = json.loads(CONFIG.read_text(encoding="utf-8"))
+    checks = link_checks(cfg) + voteshift_checks(cfg)
+    if not a.offline:
+        checks = domain_checks(cfg) + pages_checks(cfg) + legacy_checks(cfg) + doi_checks(cfg) + checks
+    order = ["PASS", "WARN", "BLOCKED", "FAIL"]
+    overall = max((c["status"] for c in checks), key=order.index)
+    report = {"schema": "fsri-monitor/1", "generated_utc": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"),
+              "overall": overall, "checks": checks}
+    for c in checks:
+        print(f"{c['status']:8} {c['check']:34} {c['detail']}")
+    print(f"OVERALL  {overall}")
+    if a.out:
+        Path(a.out).write_text(json.dumps(report, indent=1, ensure_ascii=False), encoding="utf-8")
+    if a.summary:
+        rows = "\n".join(f"| {c['status']} | `{c['check']}` | {c['detail']} |" for c in checks)
+        Path(a.summary).write_text(f"## FSRI monitor: {overall}\n\n| Status | Check | Detail |\n|---|---|---|\n{rows}\n",
+                                   encoding="utf-8")
+    return 1 if overall == "FAIL" else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

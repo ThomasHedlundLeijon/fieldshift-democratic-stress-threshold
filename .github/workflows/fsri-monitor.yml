@@ -1,0 +1,43 @@
+# FSRI external monitor (FSRI-INFRA-001, phase J / section 34).
+# Daily read-only check of public endpoints: HTTPS and certificate of fieldshift.org, DNS drift against the
+# expected phase, the organisation's Pages site, the K-4 redirects, DOI resolution, forbidden links (K-1) and
+# the age of the last VS-WORLD commit. It has no secrets, cannot write to the repository, never deploys and
+# never changes DNS. A FAIL makes the run fail, and GitHub notifies the owner. One request per check, no retries.
+name: FSRI Monitor
+
+on:
+  schedule:
+    - cron: "43 5 * * *"   # daily 05:43 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: fsri-monitor
+  cancel-in-progress: true
+
+jobs:
+  monitor:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7
+        with:
+          python-version: "3.12"
+      - name: Monitor tests (offline)
+        run: python -I -m unittest discover -s website/tests -p test_fsri_monitor.py -v
+      - name: Monitor
+        run: python -I tools/fsri_monitor.py --out fsri-monitor-report.json --summary "$GITHUB_STEP_SUMMARY"
+      - name: Keep the report
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
+        with:
+          name: fsri-monitor-report
+          path: fsri-monitor-report.json
+          retention-days: 90
+          if-no-files-found: warn
