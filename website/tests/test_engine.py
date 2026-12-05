@@ -31,6 +31,7 @@ from fsri_engine.util import LockBusy, REGISTRY, WEBSITE, read_json, run_lock, s
 import release  # noqa: E402
 
 BASELINE_MAIN = read_json(WEBSITE / "publish_allowlist.json")["baseline_commit"]
+KEPT_START_PAGES = set(read_json(WEBSITE / "publish_allowlist.json").get("kept_start_pages", {}).get("files", []))
 LOCAL_EVIDENCE = os.environ.get("FSRI_LOCAL_EVIDENCE") == "1"
 TMP = None
 SITE = None
@@ -98,7 +99,8 @@ class T01_Identity(unittest.TestCase):
         for p in ("index.html", "index_sv.html", "about.html", "about_sv.html"):
             html = page(p)
             self.assertIn("FieldShift Research Institute", html, p)
-            self.assertIn("Expanding Humanity&#x27;s Atlas", html, p)
+            # Generated pages escape the apostrophe; the kept start pages (FSRI-B20) write it plainly.
+            self.assertTrue("Expanding Humanity&#x27;s Atlas" in html or "Expanding Humanity's Atlas" in html, p)
 
 
 class T02_Structure(unittest.TestCase):
@@ -107,6 +109,8 @@ class T02_Structure(unittest.TestCase):
         self.assertEqual(nav, ["home", "research", "publications", "data_tools", "methodology", "about"])
         for lang in ("", "_sv"):
             for base in ("index", "research", "publications", "data-tools", "methodology", "about"):
+                if f"{base}{lang}.html" in KEPT_START_PAGES:
+                    continue  # FSRI-B20: the live start page keeps its own section bar
                 html = page(f"{base}{lang}.html")
                 nav_html = html.split('id="site-nav"', 1)[1].split("</nav>", 1)[0]
                 self.assertEqual(nav_html.count('aria-current="page"'), 1, f"{base}{lang}")

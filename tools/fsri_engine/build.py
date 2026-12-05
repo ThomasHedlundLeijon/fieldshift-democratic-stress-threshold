@@ -448,11 +448,16 @@ class Builder:
     # ---------- run ----------
     def build(self):
         self.check_content()
+        # FSRI-B20: the start pages are kept byte for byte from the repository when the allowlist says so,
+        # and the engine then generates no start page of its own.
+        kept = set(self.allow.get("kept_start_pages", {}).get("files", []))
         nav_pages = [("home", "index", self.home), ("research", "research", self.research),
                      ("publications", "publications", self.publications), ("data_tools", "data-tools", self.data_tools),
                      ("methodology", "methodology", self.methodology), ("about", "about", self.about),
                      ("forecasts", "forecasts", self.forecasts)]
         for key, base, fn in nav_pages:
+            if f"{base}.html" in kept:
+                continue
             self.page(key, base, fn)
         for e, d in self.visible("programmes"):
             self.page("research", f"programmes/{e['slug']}", self.programme_page(e, d))
@@ -465,7 +470,8 @@ class Builder:
         generated_pages = sorted(p for p in self.files if p.endswith(".html") and p != "404.html")
         self.legacy()
         base = self.site["base_url"]
-        urls = "".join(f"<url><loc>{esc(base if p == 'index.html' else base + p)}</loc></url>\n" for p in generated_pages)
+        urls = "".join(f"<url><loc>{esc(base if p == 'index.html' else base + p)}</loc></url>\n"
+                       for p in sorted(kept) + generated_pages)
         self.emit("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n'
                   f'<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{urls}</urlset>\n')
         self.emit("robots.txt", f"User-agent: *\nAllow: /\nSitemap: {base}sitemap.xml\n")
